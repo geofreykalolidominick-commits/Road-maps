@@ -291,6 +291,7 @@
     const MAX_MULTI_PLAYERS = 6;
     const QUESTION_DURATION_SECONDS = 90;
     const LOCAL_SESSION_KEY = "sixseven_active_session_v1";
+    const SUBSCRIBER_ONLY_MESSAGE = "Oops, this subject is reserved for Sixseven Subscribers only";
 
     const MD3_DEFAULT_SUBJECTS = [
       { id: "surgery", label: "Surgery" },
@@ -342,8 +343,15 @@
       MD5: {}
     };
 
+    function cleanTopicLabel(rawTitle, fallbackIndex = 0) {
+      const base = String(rawTitle || "").trim();
+      const stripped = base.replace(/^\s*\d+\s*[.)\-:]\s*/, "").trim();
+      return stripped || base || `Topic ${fallbackIndex + 1}`;
+    }
+
     function getTopicTitle(topicObj, fallbackIndex = 0) {
-      return topicObj?.topic || topicObj?.name || topicObj?.title || `Topic ${fallbackIndex + 1}`;
+      const raw = topicObj?.topic || topicObj?.name || topicObj?.title || `Topic ${fallbackIndex + 1}`;
+      return cleanTopicLabel(raw, fallbackIndex);
     }
 
     function getQuestionPoints(item, colIndex = 0) {
@@ -354,34 +362,17 @@
       return defaults[colIndex] ?? 10;
     }
 
-    function buildStarterTopicsForSubject(subjectLabel) {
-      const pointLevels = [10, 20, 30, 40, 50];
-      return [1, 2, 3, 4].map((tNum) => ({
-        topic: `${subjectLabel} — Topic ${tNum}`,
-        name: `${subjectLabel} — Topic ${tNum}`,
-        questions: pointLevels.map((pts) => ({
-          pts,
-          q: `Edit this ${subjectLabel} (${pts} marks) question in ${subjectLabel.toLowerCase().replace(/[^a-z0-9]+/g, "_")}.json under "Topic ${tNum}".`,
-          options: [
-            `A) Primary ${subjectLabel} option A`,
-            `B) Primary ${subjectLabel} option B`,
-            `C) Primary ${subjectLabel} option C`,
-            `D) Primary ${subjectLabel} option D`
-          ],
-          correct: 0,
-          hint: `Clinical cue for ${subjectLabel} (${pts} marks).`,
-          explanation: `Explanation for ${subjectLabel} (${pts} marks).`
-        }))
-      }));
+    function hasQuestionsForSubject(subjectId) {
+      const bankList = QUESTION_BANK[subjectId];
+      return Array.isArray(bankList) && bankList.some((t) => Array.isArray(t?.questions) && t.questions.length > 0);
     }
 
     function getTopicsForSubject(subjectId) {
-      const subjObj = SUBJECTS.find((s) => s.id === subjectId) || SUBJECTS[0];
       const bankList = QUESTION_BANK[subjectId];
       if (Array.isArray(bankList) && bankList.length > 0) {
         return bankList;
       }
-      return buildStarterTopicsForSubject(subjObj ? subjObj.label : "Subject");
+      return [];
     }
 
     function getRevisionSubjectsForYear(yearCode) {
@@ -677,6 +668,7 @@
 
     function isMyTurnToPick() {
       if (state.gameOver || state.page !== "board") return false;
+      if (!hasQuestionsForSubject(state.selectedSubject)) return false;
       if (state.activeLock) return false;
       if (state.mode === "1p") return true;
       return Number(state.currentTurn) === Number(mySeat);
@@ -740,9 +732,21 @@
     }
 
     function renderBoard() {
+      els.boardRows.innerHTML = "";
+
+      if (!hasQuestionsForSubject(state.selectedSubject)) {
+        const notice = document.createElement("div");
+        notice.className = "status-line";
+        notice.style.padding = "20px 14px";
+        notice.style.textAlign = "center";
+        notice.style.fontSize = "1rem";
+        notice.textContent = SUBSCRIBER_ONLY_MESSAGE;
+        els.boardRows.appendChild(notice);
+        return;
+      }
+
       const topics = getTopicsForSubject(state.selectedSubject);
       const canPick = isMyTurnToPick();
-      els.boardRows.innerHTML = "";
 
       topics.forEach((topic, rIdx) => {
         const row = document.createElement("div");
@@ -753,7 +757,7 @@
         label.textContent = getTopicTitle(topic, rIdx);
         row.appendChild(label);
 
-        (topic.questions || []).forEach((item, cIdx) => {
+        (topic.questions || []).slice(0, 5).forEach((item, cIdx) => {
           const pts = getQuestionPoints(item, cIdx);
           const key = `${state.selectedSubject}_${rIdx}-${cIdx}`;
           const isUsed = Boolean(state.used[key]);
@@ -1036,7 +1040,11 @@
         els.roomStatusText.textContent = "Select Multiple Player to auto-generate a 4-digit room code and sync devices (2–6 players).";
       }
 
-      if (state.gameOver) {
+      if (!hasQuestionsForSubject(state.selectedSubject)) {
+        els.boardBanner.className = "board-banner waiting";
+        els.boardBannerText.textContent = SUBSCRIBER_ONLY_MESSAGE;
+        els.boardBannerRule.textContent = "Subscribers Only";
+      } else if (state.gameOver) {
         els.boardBanner.className = "board-banner";
         els.boardBannerText.textContent = `${subjLabel} match finished! Review the board or open menu to reset.`;
         els.boardBannerRule.textContent = "Game Over";
