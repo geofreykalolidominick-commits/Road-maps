@@ -1,0 +1,2333 @@
+[
+  {
+    "topic": "Anatomy External ear",
+    "name": "Anatomy External ear",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which nerve supplies sensory innervation to the concha and posterior wall of the external auditory canal?",
+        "options": [
+          "A) Auriculotemporal nerve (V3)",
+          "B) Auricular branch of vagus nerve (Arnold's nerve / CN X)",
+          "C) Greater auricular nerve (C2, C3)",
+          "D) Lesser occipital nerve (C2)"
+        ],
+        "correct": 1,
+        "hint": "This nerve is also known as Arnold's or Alderman's nerve.",
+        "explanation": "According to the sources, the concha and posterior wall/floor of the external auditory canal are supplied by the auricular branch of the vagus nerve (Arnold's nerve)."
+      },
+      {
+        "pts": 20,
+        "q": "Which cartilage-free gap between the root of the helix and the tragus is utilized when making an endaural incision for mastoid surgery?",
+        "options": [
+          "A) Fissure of Santorini",
+          "B) Notch of Rivinus",
+          "C) Incisura terminalis",
+          "D) Suprameatal triangle"
+        ],
+        "correct": 2,
+        "hint": "It is filled by fibrous tissue between the cartilage of the helix and tragus.",
+        "explanation": "The sources state that the cartilage-free gap between the root of helix and tragus is called the incisura terminalis and is utilized in making an endaural incision."
+      },
+      {
+        "pts": 30,
+        "q": "A patient develops a parotid abscess following an external auditory canal infection. Through which anatomical dehiscences in the anterior cartilaginous wall of the canal can infection spread directly to the parotid gland?",
+        "options": [
+          "A) Foramen of Huschke",
+          "B) Fissures of Santorini",
+          "C) Petrotympanic fissure",
+          "D) Incisura terminalis"
+        ],
+        "correct": 1,
+        "hint": "These are natural gaps in the anterior cartilaginous canal wall.",
+        "explanation": "The sources specify that the dehiscences in the cartilage of the anterior wall of the external auditory canal are called fissures of Santorini, allowing infection to travel between the ear canal and parotid gland."
+      },
+      {
+        "pts": 40,
+        "q": "A patient with acute mastoiditis exhibits 'sagging' of the posterosuperior wall of the deep external auditory canal. This sign occurs because the posterosuperior wall is directly related to which structure?",
+        "options": [
+          "A) Temporomandibular joint",
+          "B) Middle cranial fossa",
+          "C) Mastoid antrum",
+          "D) Infratemporal fossa"
+        ],
+        "correct": 2,
+        "hint": "It is a large air-containing space communicating with the middle ear attic.",
+        "explanation": "The posterosuperior part of the deep canal near the tympanic membrane is related to the mastoid antrum; sagging of this area is noted in acute mastoiditis."
+      },
+      {
+        "pts": 50,
+        "q": "A 45-year-old patient with herpes zoster oticus (Ramsay Hunt syndrome) presents with facial palsy and vesicular eruptions over the concha. Which sensory nerve carries these viral eruptions from the geniculate ganglion?",
+        "options": [
+          "A) Sensory fibers of CN VII distributed along the auricular branch of vagus",
+          "B) Lesser occipital nerve (C2)",
+          "C) Greater auricular nerve (C2, C3)",
+          "D) Auriculotemporal nerve (V3)"
+        ],
+        "correct": 0,
+        "hint": "CN VII sensory fibers travel alongside Arnold's nerve to the concha and posterior TM.",
+        "explanation": "The sources note that sensory supply to part of the concha is by the facial nerve through the nervus intermedius/auricular branch of vagus, providing the anatomical basis for herpetic eruptions in Ramsay Hunt syndrome."
+      }
+    ]
+  },
+  {
+    "topic": "Anatomy Inner ear",
+    "name": "Anatomy Inner ear",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How many total openings do the three semicircular canals make into the vestibule of the inner ear?",
+        "options": [
+          "A) 3 openings",
+          "B) 5 openings",
+          "C) 6 openings",
+          "D) 4 openings"
+        ],
+        "correct": 1,
+        "hint": "The nonampullated ends of two canals unite to form a crus commune.",
+        "explanation": "The nonampullated ends of the posterior and superior semicircular canals unite to form the crus commune; thus, the 3 canals open into the vestibule by 5 openings."
+      },
+      {
+        "pts": 20,
+        "q": "Which inner ear fluid fills the membranous labyrinth, is rich in potassium (K+) ions, and resembles intracellular fluid?",
+        "options": [
+          "A) Cortilymph",
+          "B) Perilymph",
+          "C) Endolymph",
+          "D) Cerebrospinal fluid"
+        ],
+        "correct": 2,
+        "hint": "It is secreted by the stria vascularis and dark cells.",
+        "explanation": "Endolymph fills the entire membranous labyrinth and resembles intracellular fluid, being rich in potassium (K+) ions."
+      },
+      {
+        "pts": 30,
+        "q": "On cross-section of the cochlear duct (scala media), which vascularized epithelial structure forms its outer wall and is concerned with endolymph secretion?",
+        "options": [
+          "A) Reissner's membrane",
+          "B) Basilar membrane",
+          "C) Tectorial membrane",
+          "D) Stria vascularis"
+        ],
+        "correct": 3,
+        "hint": "It contains specialized secretory cells on the spiral ligament.",
+        "explanation": "The cochlear duct is bounded laterally by the stria vascularis, which contains vascular epithelium concerned with the secretion of endolymph."
+      },
+      {
+        "pts": 40,
+        "q": "Higher frequency sound waves are perceived at the basal coil of the cochlea, whereas lower frequencies are perceived at the apex. What structural gradient of the basilar membrane explains this tonotopic localization?",
+        "options": [
+          "A) The basilar membrane increases in length from the basal coil to the apical coil",
+          "B) The basilar membrane is stiffest and widest at the apex",
+          "C) The stria vascularis is absent in the basal coil",
+          "D) Reissner's membrane is restricted only to the basal turn"
+        ],
+        "correct": 0,
+        "hint": "Length and compliance change along the spiral lamina.",
+        "explanation": "The length of the basilar membrane increases as we proceed from the basal coil to the apical coil, causing higher frequencies to be heard at the basal coil and lower ones at the apical coil."
+      },
+      {
+        "pts": 50,
+        "q": "Which statement accurately contrasts inner hair cells with outer hair cells in the organ of Corti according to the sources?",
+        "options": [
+          "A) Outer hair cells receive 95% of afferent fibers and transduce main auditory signals",
+          "B) Inner hair cells form a single row, receive 95% of afferent cochlear fibers, and are more resistant to noise damage",
+          "C) Inner hair cells are cylindrical and arranged in 3 to 4 rows",
+          "D) Outer hair cells develop earlier in embryonic life than inner hair cells"
+        ],
+        "correct": 1,
+        "hint": "Inner hair cells are flask-shaped and form a single row.",
+        "explanation": "Inner hair cells form a single row, are richly supplied by 95% of afferent cochlear fibers, and are more resistant to noise/ototoxic damage compared to outer hair cells."
+      }
+    ]
+  },
+  {
+    "topic": "Anatomy Larynx, Pharynx",
+    "name": "Anatomy Larynx, Pharynx",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which cartilage of the larynx is the only one that forms a complete signet-like ring around the airway?",
+        "options": [
+          "A) Thyroid cartilage",
+          "B) Epiglottis",
+          "C) Cricoid cartilage",
+          "D) Arytenoid cartilage"
+        ],
+        "correct": 2,
+        "hint": "It has an expanded posterior lamina and a narrow anterior arch.",
+        "explanation": "The cricoid cartilage is the only laryngeal cartilage forming a complete ring around the airway."
+      },
+      {
+        "pts": 20,
+        "q": "What is the potential anatomical gap located between the thyropharyngeus and cricopharyngeus parts of the inferior pharyngeal constrictor called?",
+        "options": [
+          "A) Fossa of Rosenmüller",
+          "B) Killian's dehiscence",
+          "C) Sinus of Morgagni",
+          "D) Paraglottic space"
+        ],
+        "correct": 1,
+        "hint": "Also known as the 'gateway of tears' during esophagoscopy.",
+        "explanation": "Between the thyropharyngeus and cricopharyngeus parts of the inferior constrictor muscle exists a potential gap called Killian's dehiscence, which is a common site for pharyngeal pouch herniation."
+      },
+      {
+        "pts": 30,
+        "q": "A patient with carcinoma of the pyriform sinus experiences severe ipsilateral ear pain (referred otalgia). Which nerve running submucosally in the lateral wall of the pyriform sinus mediates this pain?",
+        "options": [
+          "A) Glossopharyngeal nerve (CN IX)",
+          "B) Recurrent laryngeal nerve",
+          "C) Internal branch of the superior laryngeal nerve",
+          "D) Greater auricular nerve"
+        ],
+        "correct": 2,
+        "hint": "This nerve is easily accessible in the lateral wall for local anesthesia.",
+        "explanation": "The internal laryngeal nerve runs submucosally in the lateral wall of the pyriform sinus, through which pain is referred to the ear in carcinoma of the pyriform sinus."
+      },
+      {
+        "pts": 40,
+        "q": "The pre-epiglottic space of Boyer is an important potential space in laryngeal oncology. What structures form its anterior and superior boundaries?",
+        "options": [
+          "A) Upper thyroid cartilage and thyrohyoid membrane anteriorly; hyoepiglottic ligament superiorly",
+          "B) Cricoid cartilage anteriorly; conus elasticus superiorly",
+          "C) Quadrangular membrane anteriorly; aryepiglottic fold superiorly",
+          "D) Epiglottic petiole anteriorly; hyoid bone superiorly"
+        ],
+        "correct": 0,
+        "hint": "It is filled with fat and bounded behind by the infrahyoid epiglottis.",
+        "explanation": "The pre-epiglottic space of Boyer is bounded by the upper part of the thyroid cartilage and thyrohyoid membrane in front, and the hyoepiglottic ligament above."
+      },
+      {
+        "pts": 50,
+        "q": "Which nerve provides motor innervation to the cricothyroid muscle, and from which branchial arch nerve does it originate?",
+        "options": [
+          "A) Recurrent laryngeal nerve derived from the 6th branchial arch",
+          "B) External branch of the superior laryngeal nerve derived from the 4th branchial arch",
+          "C) Internal branch of the superior laryngeal nerve derived from the 3rd branchial arch",
+          "D) Glossopharyngeal nerve derived from the 3rd branchial arch"
+        ],
+        "correct": 1,
+        "hint": "Superior laryngeal nerve is the 4th arch nerve.",
+        "explanation": "The superior laryngeal nerve is the 4th branchial arch nerve; its external laryngeal branch supplies motor innervation to the cricothyroid muscle."
+      }
+    ]
+  },
+  {
+    "topic": "Anatomy Middle ear",
+    "name": "Anatomy Middle ear",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What structure causes the prominent rounded bony bulge on the medial wall of the middle ear cavity known as the promontory?",
+        "options": [
+          "A) Lateral semicircular canal",
+          "B) Basal coil of the cochlea",
+          "C) Processus cochleariformis",
+          "D) Facial nerve canal"
+        ],
+        "correct": 1,
+        "hint": "It represents the first turn of the acoustic organ.",
+        "explanation": "The medial wall of the middle ear presents a rounded bulge called the promontory, which is produced by the basal coil of the cochlea."
+      },
+      {
+        "pts": 20,
+        "q": "Which middle ear intratympanic muscle develops from the second branchial arch and is innervated by a branch of the facial nerve (CN VII)?",
+        "options": [
+          "A) Tensor tympani",
+          "B) Stapedius",
+          "C) Tensor veli palatini",
+          "D) Salpingopharyngeus"
+        ],
+        "correct": 1,
+        "hint": "Its tendon attaches to the neck of the stapes to dampen loud sounds.",
+        "explanation": "The stapedius muscle is a second branchial arch muscle supplied by a branch of CN VII, whereas tensor tympani develops from the first arch (CN V3)."
+      },
+      {
+        "pts": 30,
+        "q": "The processus cochleariformis on the medial wall of the middle ear serves as a turning point for the tensor tympani tendon and marks the anatomical level of which structure?",
+        "options": [
+          "A) Second genu of the facial nerve",
+          "B) Stylomastoid foramen",
+          "C) Geniculate ganglion and first genu of the facial nerve",
+          "D) Otic ganglion"
+        ],
+        "correct": 2,
+        "hint": "It demarcates the start of the tympanic segment of CN VII.",
+        "explanation": "The processus cochleariformis demarcates the geniculate ganglion and first genu of the facial nerve, marking the level where the tympanic segment begins."
+      },
+      {
+        "pts": 40,
+        "q": "What are the anatomical boundaries of the facial recess, which allows surgical access to the middle ear during intact canal wall mastoidectomy?",
+        "options": [
+          "A) Bounded medially by the facial nerve, laterally by the chorda tympani, and superiorly by the fossa incudis",
+          "B) Bounded medially by the promontory and laterally by the scutum",
+          "C) Bounded superiorly by the tegmen tympani and inferiorly by the jugular bulb",
+          "D) Bounded anteriorly by the carotid canal and posteriorly by the pyramid"
+        ],
+        "correct": 0,
+        "hint": "A window created through posterior tympanotomy.",
+        "explanation": "The facial recess is bounded medially by the facial nerve, laterally by the chorda tympani, and superiorly by the fossa incudis."
+      },
+      {
+        "pts": 50,
+        "q": "Which path does the chorda tympani nerve take as it traverses the tympanic cavity, and what functional fibers does it carry?",
+        "options": [
+          "A) Runs medial to the long process of incus; carries general sensation from the pinna",
+          "B) Runs on the medial surface of the TM between the handle of malleus and long process of incus; carries taste from anterior 2/3 of tongue and secretomotor fibers to submandibular/sublingual glands",
+          "C) Runs through the oval window; carries motor fibers to tensor tympani",
+          "D) Passes above the lateral semicircular canal; carries secretomotor fibers to lacrimal gland"
+        ],
+        "correct": 1,
+        "hint": "It enters via posterior canaliculus and leaves via petrotympanic fissure.",
+        "explanation": "Chorda tympani passes between the handle of malleus and long process of incus on the medial surface of the TM, carrying taste from the anterior two-thirds of the tongue and secretomotor fibers to the submandibular and sublingual glands."
+      }
+    ]
+  },
+  {
+    "topic": "Anatomy Salivary gland",
+    "name": "Anatomy Salivary gland",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the name of the main excretory duct of the submandibular salivary gland?",
+        "options": [
+          "A) Stensen's duct",
+          "B) Wharton's duct",
+          "C) Duct of Rivinus",
+          "D) Bartholin's duct"
+        ],
+        "correct": 1,
+        "hint": "Stensen's belongs to the parotid gland.",
+        "explanation": "Wharton's duct is the main excretory duct of the submandibular salivary gland."
+      },
+      {
+        "pts": 20,
+        "q": "Why are salivary calculi (sialolithiasis) fifty times more common in the submandibular gland compared to the parotid gland?",
+        "options": [
+          "A) Submandibular duct is shorter and wider",
+          "B) Submandibular saliva is more mucoid, alkaline, and rich in calcium and phosphate salts",
+          "C) Parotid gland lacks a connective tissue capsule",
+          "D) Submandibular gland is innervated by the hypoglossal nerve"
+        ],
+        "correct": 1,
+        "hint": "Consider the biochemical viscosity and mineral concentration of its secretion.",
+        "explanation": "Submandibular gland calculi are 50 times more frequent than in the parotid because submandibular salivary secretions are more mucoid and rich in calcium and magnesium phosphates."
+      },
+      {
+        "pts": 30,
+        "q": "A patient develops gustatory sweating and flushing over the cheek while eating following parotidectomy. What condition is this, and which nerve is involved?",
+        "options": [
+          "A) Ramsay Hunt syndrome involving the chorda tympani nerve",
+          "B) Frey's syndrome (auriculotemporal nerve syndrome) involving misdirected parasympathetic fibers",
+          "C) Crocodile tears syndrome involving the greater petrosal nerve",
+          "D) Mikulicz disease involving the glossopharyngeal nerve"
+        ],
+        "correct": 1,
+        "hint": "Regenerating secretomotor axons grow down cutaneous sheaths.",
+        "explanation": "Frey's syndrome (auriculotemporal nerve syndrome) follows injury to auriculotemporal nerve fibers; regenerating parasympathetic secretomotor fibers misdirect to cutaneous sweat glands of the cheek."
+      },
+      {
+        "pts": 40,
+        "q": "Trace the correct parasympathetic secretomotor pathway to the parotid gland from the brainstem to the target gland:",
+        "options": [
+          "A) Superior salivary nucleus -> CN VII -> Chorda tympani -> Submandibular ganglion -> Auriculotemporal nerve",
+          "B) Inferior salivary nucleus -> CN IX -> Tympanic branch -> Tympanic plexus -> Lesser petrosal nerve -> Otic ganglion -> Auriculotemporal nerve",
+          "C) Edinger-Westphal nucleus -> CN III -> Ciliary ganglion -> Short ciliary nerves",
+          "D) Inferior salivary nucleus -> CN X -> Greater petrosal nerve -> Sphenopalatine ganglion"
+        ],
+        "correct": 1,
+        "hint": "It passes through Jacobson's nerve and the otic ganglion.",
+        "explanation": "The secretomotor path to parotid is: Inferior salivary nucleus -> CN IX -> Tympanic branch (Jacobson's) -> Tympanic plexus -> Lesser petrosal nerve -> Otic ganglion -> Auriculotemporal nerve -> Parotid gland."
+      },
+      {
+        "pts": 50,
+        "q": "A 50-year-old female presents with bilateral painless parotid enlargement, xerostomia, and xerophthalmia without systemic connective tissue disease. What is the diagnosis and its historical name?",
+        "options": [
+          "A) Secondary Sjogren's syndrome (Plummer-Vinson syndrome)",
+          "B) Primary Sjogren's syndrome (Benign lymphoepithelial lesion of parotid or Mikulicz's disease)",
+          "C) Acute suppurative parotitis (Stensen's duct obstruction)",
+          "D) Sialadenosis secondary to diabetes mellitus"
+        ],
+        "correct": 1,
+        "hint": "Also known as Sicca syndrome involving salivary and lacrimal glands.",
+        "explanation": "Primary Sjogren's syndrome consists of xerostomia and xerophthalmia due to involvement of salivary and lacrimal glands, historically known as benign lymphoepithelial lesion of parotid or Mikulicz's disease."
+      }
+    ]
+  },
+  {
+    "topic": "Chronic otitis media",
+    "name": "Chronic otitis media",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which type of tympanic membrane perforation is classically associated with safe or benign (tubotympanic) chronic suppurative otitis media?",
+        "options": [
+          "A) Attic perforation",
+          "B) Posterosuperior marginal perforation",
+          "C) Central perforation",
+          "D) Total marginal perforation"
+        ],
+        "correct": 2,
+        "hint": "Squamous epithelium does not invade the middle ear in this type.",
+        "explanation": "Tubotympanic CSOM involves the anteroinferior middle ear cleft and is associated with a central perforation, carrying no risk of serious bone erosion."
+      },
+      {
+        "pts": 20,
+        "q": "Which aerobic microorganism is most commonly isolated from pus culture in chronic suppurative otitis media?",
+        "options": [
+          "A) Streptococcus pneumoniae",
+          "B) Pseudomonas aeruginosa",
+          "C) Haemophilus influenzae",
+          "D) Moraxella catarrhalis"
+        ],
+        "correct": 1,
+        "hint": "A Gram-negative opportunistic pathogen common in chronic ear discharge.",
+        "explanation": "Common aerobic organisms in CSOM culture are Pseudomonas aeruginosa, Proteus, E. coli, and Staphylococcus aureus."
+      },
+      {
+        "pts": 30,
+        "q": "A patient presents with scanty, foul-smelling ear discharge and a posterosuperior marginal perforation. Why are all marginal perforations classified as 'unsafe or dangerous'?",
+        "options": [
+          "A) Stratified squamous epithelium from the EAC can grow into the middle ear by immigration and form a cholesteatoma",
+          "B) They inevitably lead to total bilateral sensorineural hearing loss within days",
+          "C) They cause immediate facial nerve transection in all cases",
+          "D) They cannot be treated with any surgical procedure"
+        ],
+        "correct": 0,
+        "hint": "Immigration of skin across the bony annulus leads to keratin accumulation.",
+        "explanation": "Stratified squamous epithelium from the external auditory canal can grow into the middle ear in any marginal perforation by immigration and form a cholesteatoma; thus all marginal perforations are considered dangerous."
+      },
+      {
+        "pts": 40,
+        "q": "How is 'inactive mucosal' chronic otitis media defined under the modern classification system?",
+        "options": [
+          "A) Active purulent discharge with a central perforation and mucosal swelling",
+          "B) Permanent perforation of pars tensa where squamous epithelium and mucosa have fused across the edge, but middle ear mucosa is dry and not inflamed",
+          "C) Retraction pocket of pars flaccida containing foul debris",
+          "D) Totally healed membrane with middle ear fluid"
+        ],
+        "correct": 1,
+        "hint": "The perforation is permanent, but there is no active infection.",
+        "explanation": "Inactive mucosal COM is defined as a permanent perforation of pars tensa where outer squamous epithelium and inner mucosa have fused across its edge, but middle ear mucosa is not inflamed and there is no discharge."
+      },
+      {
+        "pts": 50,
+        "q": "What is the main advantage and primary risk of a Canal Wall Up (intact canal wall) mastoidectomy compared to a Canal Wall Down procedure for cholesteatoma?",
+        "options": [
+          "A) Advantage: Creates a large open cavity; Risk: Higher facial nerve injury rate",
+          "B) Advantage: Retains posterior bony meatal wall avoiding an open cavity; Risk: High incidence of residual or recurrent cholesteatoma",
+          "C) Advantage: Requires no follow-up; Risk: Causes total labyrinthine destruction",
+          "D) Advantage: Obliterates the Eustachian tube; Risk: Prevents hearing reconstruction"
+        ],
+        "correct": 1,
+        "hint": "It avoids an open mastoid bowl but hides residual disease behind bone.",
+        "explanation": "Canal wall up procedures retain the posterior bony meatal wall intact, avoiding an open cavity, but have a very high incidence of residual or recurrent cholesteatoma requiring long-term follow-up."
+      }
+    ]
+  },
+  {
+    "topic": "Facial nerve palsy",
+    "name": "Facial nerve palsy",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What clinical sign describes the upward and outward rolling of the eyeball when a patient with facial nerve palsy attempts to close the affected eye?",
+        "options": [
+          "A) Hitzelberger's sign",
+          "B) Bell's phenomenon",
+          "C) Gelle's sign",
+          "D) Browne's sign"
+        ],
+        "correct": 1,
+        "hint": "Named after the physician who described idiopathic facial paralysis.",
+        "explanation": "On attempting to close the eye in facial palsy, the eyeball turns up and out, known as Bell's phenomenon."
+      },
+      {
+        "pts": 20,
+        "q": "Which intratemporal segment of the facial nerve is the shortest and narrowest (0.61–0.68 mm), making it most susceptible to ischemic compression?",
+        "options": [
+          "A) Meatal segment",
+          "B) Labyrinthine segment",
+          "C) Tympanic segment",
+          "D) Mastoid segment"
+        ],
+        "correct": 1,
+        "hint": "Extends from the fundus of the meatus to the geniculate ganglion.",
+        "explanation": "The labyrinthine segment is the narrowest (0.61–0.68 mm) and shortest (4.0 mm) segment of the nerve, where edema or inflammation easily compresses the nerve."
+      },
+      {
+        "pts": 30,
+        "q": "A patient presents with acute facial paralysis, loss of taste on the anterior two-thirds of the tongue, and hyperacusis (absent stapedial reflex), but lacrimation is preserved. Where is the lesion located?",
+        "options": [
+          "A) Suprageniculate (proximal to geniculate ganglion)",
+          "B) Suprastapedial (between geniculate ganglion and nerve to stapedius)",
+          "C) Infrastapedial / Suprachordal",
+          "D) Infrachordal (at stylomastoid foramen)"
+        ],
+        "correct": 1,
+        "hint": "Lacrimation via GSPN is intact, but stapedius nerve and chorda tympani are lost.",
+        "explanation": "Suprastapedial lesions cause loss of stapedial reflex and taste, but preserve lacrimation because secretomotor fibers to lacrimal gland leave at the geniculate ganglion."
+      },
+      {
+        "pts": 40,
+        "q": "Ramsay Hunt syndrome (herpes zoster oticus) presents with facial palsy and vesicular eruptions. Which virus causes this syndrome, and which additional cranial nerves are commonly involved?",
+        "options": [
+          "A) Herpes simplex virus type 1; involving CN II and CN IV",
+          "B) Varicella zoster virus; involving CN V and CN VIII (causing facial numbness, vertigo, and hearing loss)",
+          "C) Epstein-Barr virus; involving CN IX and CN XII",
+          "D) Cytomegalovirus; involving CN VI and CN XI"
+        ],
+        "correct": 1,
+        "hint": "The virus causes herpes zoster and varicella (chickenpox).",
+        "explanation": "Ramsay Hunt syndrome is caused by Varicella zoster virus; involvement of CN V and CN VIII can cause facial anesthesia, giddiness, and hearing impairment."
+      },
+      {
+        "pts": 50,
+        "q": "A trauma patient following a motor vehicle accident presents with immediate-onset facial paralysis, profound sensorineural hearing loss, and vertigo. Which type of temporal bone fracture is present, and what is the proper management?",
+        "options": [
+          "A) Longitudinal fracture; conservative medical observation with steroids",
+          "B) Transverse fracture; surgical exploration for nerve decompression or repair",
+          "C) Longitudinal fracture; immediate myringotomy",
+          "D) Transverse fracture; conservative management for 6 months"
+        ],
+        "correct": 1,
+        "hint": "Transverse fractures cross the bony labyrinth and facial canal.",
+        "explanation": "Facial palsy occurs in 50% of transverse fractures. Immediate-onset paralysis indicates nerve transection or severe compression requiring surgical exploration (decompression or nerve repair), whereas delayed onset is treated conservatively."
+      }
+    ]
+  },
+  {
+    "topic": "Hearing rehabilitation",
+    "name": "Hearing rehabilitation",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "According to the WHO classification, a pure tone average hearing threshold of 56 to 70 dB HL is classified as what degree of hearing loss?",
+        "options": [
+          "A) Moderate hearing loss",
+          "B) Moderately severe hearing loss",
+          "C) Severe hearing loss",
+          "D) Profound hearing loss"
+        ],
+        "correct": 1,
+        "hint": "Moderate is 41–55 dB; severe is 71–90 dB.",
+        "explanation": "WHO (1980) classifies hearing loss as: Mild (26–40 dB), Moderate (41–55 dB), Moderately severe (56–70 dB), Severe (71–90 dB), and Profound (>90 dB)."
+      },
+      {
+        "pts": 20,
+        "q": "What is the biological process by which a titanium fixture of a Bone-Anchored Hearing Aid (BAHA) directly bonds with surrounding skull bone over 2 to 6 months?",
+        "options": [
+          "A) Osteonecrosis",
+          "B) Osseointegration",
+          "C) Fibrous encapsulation",
+          "D) Ankylosis"
+        ],
+        "correct": 1,
+        "hint": "Direct structural and functional connection between living bone and implant.",
+        "explanation": "The titanium fixture surgically embedded in skull bone bonds with surrounding tissue in a process called osseointegration, taking 2 to 6 months."
+      },
+      {
+        "pts": 30,
+        "q": "In a patient with single-sided deafness (unilateral profound SNHL), how does a Bone-Anchored Hearing Aid (BAHA) placed on the deaf side restore auditory perception?",
+        "options": [
+          "A) It regenerates damaged hair cells in the deaf cochlea",
+          "B) It collects sound on the deaf side and transmits vibrations through skull bone to the healthy contralateral cochlea, eliminating the head-shadow effect",
+          "C) It amplifies acoustic signals into the external auditory canal of the deaf ear",
+          "D) It directly stimulates the vestibular nerve to restore hearing"
+        ],
+        "correct": 1,
+        "hint": "Sound travels via transcranial bone conduction to the opposite normal ear.",
+        "explanation": "In single-sided deafness, the BAHA fixed on the deaf side collects sound waves and transmits them via bone conduction to the healthy contralateral cochlea, eliminating the head-shadow effect."
+      },
+      {
+        "pts": 40,
+        "q": "A child with bilateral profound sensorineural hearing loss is evaluated for a cochlear implant. Which imaging study is mandatory to confirm that the cochlea is patent for electrode insertion?",
+        "options": [
+          "A) MRI of the parotid gland",
+          "B) High-resolution CT scan of the temporal bone",
+          "C) Plain X-ray of the mastoid (Schuller's view)",
+          "D) Ultrasound of the neck"
+        ],
+        "correct": 1,
+        "hint": "Cross-sectional bone imaging of the inner ear.",
+        "explanation": "A CT scan of the inner ear/temporal bone is taken to check that the cochlea is accessible and electrodes can be inserted during cochlear implantation."
+      },
+      {
+        "pts": 50,
+        "q": "What is the fundamental operational difference between a conventional air-conduction hearing aid and a cochlear implant system?",
+        "options": [
+          "A) Hearing aids convert sound into electrical current; cochlear implants amplify mechanical sound waves",
+          "B) Hearing aids amplify acoustic sound to stimulate surviving hair cells; cochlear implants bypass damaged hair cells and directly stimulate auditory nerve fibers electrically",
+          "C) Hearing aids require osseointegration; cochlear implants sit inside the external ear canal",
+          "D) Hearing aids are used only for profound deafness; cochlear implants are used for conductive loss"
+        ],
+        "correct": 1,
+        "hint": "One relies on surviving sensory hair cells; the other bypasses them entirely.",
+        "explanation": "A hearing aid uses surviving hair cells by amplifying sound, whereas a cochlear implant stimulates the auditory system directly with electrical impulses, bypassing non-functioning hair cells."
+      }
+    ]
+  },
+  {
+    "topic": "Middle ear effusion by FN.",
+    "name": "Middle ear effusion by FN.",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What type of tympanogram curve is characteristically obtained on impedance audiometry in a patient with otitis media with effusion (glue ear)?",
+        "options": [
+          "A) Type A curve",
+          "B) Type B curve (flat curve with reduced compliance)",
+          "C) Type Ad curve",
+          "D) Type As curve"
+        ],
+        "correct": 1,
+        "hint": "Fluid in the middle ear restricts drum movement across all pressures.",
+        "explanation": "Presence of fluid in otitis media with effusion is indicated on impedance audiometry by reduced compliance and a flat curve (Type B tympanogram)."
+      },
+      {
+        "pts": 20,
+        "q": "Which otoscopic finding is pathognomonic for fluid behind an intact, semi-transparent tympanic membrane?",
+        "options": [
+          "A) Bulging yellow spot on pars flaccida",
+          "B) Appearance of fluid level or air bubbles",
+          "C) Pulsatile reddish mass",
+          "D) Marginal perforation with cholesteatoma flakes"
+        ],
+        "correct": 1,
+        "hint": "Visible especially after performing Valsalva maneuver.",
+        "explanation": "Fluid level and air bubbles may be seen through the tympanic membrane when fluid is thin and the drum is transparent."
+      },
+      {
+        "pts": 30,
+        "q": "In performing a myringotomy for fluid evacuation, in which quadrant of the tympanic membrane is the incision safely placed to avoid damaging middle ear structures?",
+        "options": [
+          "A) Posterosuperior quadrant",
+          "B) Anteroinferior quadrant",
+          "C) Posteroinferior quadrant",
+          "D) Pars flaccida"
+        ],
+        "correct": 1,
+        "hint": "Away from the incudostapedial joint and chorda tympani nerve.",
+        "explanation": "Myringotomy is performed in the anteroinferior quadrant of the tympanic membrane to avoid injury to the ossicles and chorda tympani."
+      },
+      {
+        "pts": 40,
+        "q": "An adult presenting with unilateral persistent middle ear effusion must undergo careful examination of which nasopharyngeal anatomical area to rule out underlying malignancy?",
+        "options": [
+          "A) Torus tubarius",
+          "B) Fossa of Rosenmüller",
+          "C) Rathke's pouch",
+          "D) Killian's dehiscence"
+        ],
+        "correct": 1,
+        "hint": "A recess above and behind the Eustachian tubal elevation.",
+        "explanation": "The fossa of Rosenmüller in the lateral wall of the nasopharynx is the commonest site for origin of nasopharyngeal carcinoma, which blocks the Eustachian tube causing unilateral effusion."
+      },
+      {
+        "pts": 50,
+        "q": "A 6-year-old child diagnosed with chronic otitis media with effusion has failed conservative medical therapy for 12 weeks. What is the surgical procedure of choice, and what is its primary objective?",
+        "options": [
+          "A) Radical mastoidectomy to obliterate the middle ear",
+          "B) Myringotomy with fluid aspiration and insertion of a grommet (ventilation tube) to equalize pressure and restore middle ear ventilation",
+          "C) Cortical mastoidectomy to remove all air cells",
+          "D) Stapedectomy to mobilize the ossicles"
+        ],
+        "correct": 1,
+        "hint": "A small collar-button tube inserted into the drum.",
+        "explanation": "Myringotomy with aspiration of fluid and insertion of a grommet is indicated for persistent effusion beyond 12 weeks to ventilate the middle ear and prevent recurrence."
+      }
+    ]
+  },
+  {
+    "topic": "Noise induced hearing loss",
+    "name": "Noise induced hearing loss",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "At which specific audiometric frequency does the characteristic acoustic dip or notch classically appear in early noise-induced hearing loss?",
+        "options": [
+          "A) 1000 Hz",
+          "B) 2000 Hz",
+          "C) 4000 Hz (4 kHz)",
+          "D) 8000 Hz"
+        ],
+        "correct": 2,
+        "hint": "It corresponds to the vulnerable basal turn area of the basilar membrane.",
+        "explanation": "The audiogram in noise-induced hearing loss shows a typical notch at 4 kHz (4000 Hz), both for air and bone conduction."
+      },
+      {
+        "pts": 20,
+        "q": "Which sensory receptor cells in the organ of Corti are damaged first by chronic occupational exposure to loud noise?",
+        "options": [
+          "A) Inner hair cells in the apical turn of the cochlea",
+          "B) Outer hair cells in the basal turn of the cochlea",
+          "C) Deiters' supporting cells in the middle turn",
+          "D) Spiral ganglion cells in Rosenthal's canal"
+        ],
+        "correct": 1,
+        "hint": "Outer hair cells are more fragile than inner hair cells.",
+        "explanation": "Noise-induced hearing loss causes damage to hair cells starting in the basal turn of the cochlea; outer hair cells are affected before inner hair cells."
+      },
+      {
+        "pts": 30,
+        "q": "According to the 5 dB time-intensity rule for occupational noise, if the maximum permitted daily exposure for 90 dBA noise is 8 hours, what is the maximum permitted exposure time for 95 dBA noise?",
+        "options": [
+          "A) 6 hours",
+          "B) 4 hours",
+          "C) 2 hours",
+          "D) 1 hour"
+        ],
+        "correct": 1,
+        "hint": "Any rise of 5 dB reduces permitted exposure time by half.",
+        "explanation": "Under the 5 dB rule, a 5 dB rise in noise level reduces permitted exposure time to half: 90 dBA allows 8 hours, so 95 dBA permits 4 hours."
+      },
+      {
+        "pts": 40,
+        "q": "What histopathological mechanism differentiates acute acoustic trauma (single sound >140 dB) from chronic noise-induced hearing loss (NIHL)?",
+        "options": [
+          "A) Acoustic trauma causes direct mechanical tearing of Reissner's membrane and hair cell rupture; NIHL causes progressive metabolic vasospasm and hair cell degeneration",
+          "B) Acoustic trauma causes ossicular fixation; NIHL causes tympanic membrane rupture",
+          "C) Acoustic trauma causes stapes footplate dislocation; NIHL causes endolymphatic hydrops",
+          "D) Acoustic trauma affects inner hair cells only; NIHL affects outer hair cells only"
+        ],
+        "correct": 0,
+        "hint": "Impulse noise mechanically disrupts tissue; chronic noise causes vascular anoxia.",
+        "explanation": "Single intense impulse noise (>140 dB) mechanically damages organ of Corti and tears Reissner's membrane, whereas chronic lower noise causes cochlear vasospasm, anoxia, and progressive hair cell degeneration."
+      },
+      {
+        "pts": 50,
+        "q": "A factory worker exposed to 98 dBA noise daily presents with high-pitched tinnitus and speech difficulty in noise. What combination of hearing protection provides attenuation greater than 40 dB?",
+        "options": [
+          "A) Cotton wool ear plugs alone",
+          "B) Standard ear muffs alone",
+          "C) Combination of ear plugs and ear muffs together",
+          "D) Custom canal caps alone"
+        ],
+        "correct": 2,
+        "hint": "Cotton wool provides 5 dB, plugs 15–30 dB, muffs 30–40 dB.",
+        "explanation": "Cotton wool provides 5 dB, ear plugs provide 15–30 dB, ear muffs provide 30–40 dB, while ear plugs + muffs combined provide attenuation greater than 40 dB."
+      }
+    ]
+  },
+  {
+    "topic": "Otitis media",
+    "name": "Otitis media",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common bacterial organism isolated in acute suppurative otitis media (AOM)?",
+        "options": [
+          "A) Pseudomonas aeruginosa",
+          "B) Streptococcus pneumoniae",
+          "C) Staphylococcus aureus",
+          "D) Escherichia coli"
+        ],
+        "correct": 1,
+        "hint": "Followed closely by non-typable Haemophilus influenzae.",
+        "explanation": "The most common organisms causing acute otitis media are Streptococcus pneumoniae and Haemophilus influenzae."
+      },
+      {
+        "pts": 20,
+        "q": "In which clinical stage of acute suppurative otitis media does the patient experience intense, throbbing earache, high fever, and a bulging tympanic membrane with a yellow spot on its summit?",
+        "options": [
+          "A) Stage of tubal occlusion",
+          "B) Stage of presuppuration",
+          "C) Stage of suppuration",
+          "D) Stage of resolution"
+        ],
+        "correct": 2,
+        "hint": "Pus is under high tension in the middle ear cavity.",
+        "explanation": "In the stage of suppuration, pus forms under tension in the middle ear, causing severe earache, high fever, and a bulging tympanic membrane with a yellow spot on its summit."
+      },
+      {
+        "pts": 30,
+        "q": "What is the recommended first-line oral antibacterial drug and standard duration of treatment for acute suppurative otitis media?",
+        "options": [
+          "A) Oral Ciprofloxacin for 3 days",
+          "B) Oral Amoxicillin for 10 to 14 days",
+          "C) Oral Erythromycin for 5 days",
+          "D) Oral Metronidazole for 7 days"
+        ],
+        "correct": 1,
+        "hint": "Antibiotics must be continued for a minimum of 10 days to prevent fluid retention.",
+        "explanation": "Amoxicillin is the first-line antibiotic, and antibacterial therapy must be continued for a minimum of 10 days until the drum regains normal appearance and hearing recovers."
+      },
+      {
+        "pts": 40,
+        "q": "A child recovering from measles develops rapid, profuse, foul ear discharge. Otoscopy shows rapid destruction of the entire tympanic membrane and ossicles. What is this entity and its causative pathogen?",
+        "options": [
+          "A) Otitis media with effusion caused by Moraxella catarrhalis",
+          "B) Acute necrotizing otitis media caused by Beta-hemolytic streptococcus",
+          "C) Tuberculous otitis media caused by Mycobacterium tuberculosis",
+          "D) Otomycosis caused by Aspergillus niger"
+        ],
+        "correct": 1,
+        "hint": "Occurs during exanthematous fevers like measles and scarlet fever.",
+        "explanation": "Acute necrotizing otitis media is seen in children with measles, scarlet fever, or influenza; causative organism is Beta-hemolytic streptococcus, leading to rapid destruction of TM and ossicles."
+      },
+      {
+        "pts": 50,
+        "q": "What are the three specific clinical indications for performing myringotomy in acute suppurative otitis media?",
+        "options": [
+          "A) TM retraction, tinnitus, and mild hearing loss",
+          "B) Bulging drum with severe pain, incomplete resolution despite antibiotics with persistent conductive deafness, and persistent effusion beyond 12 weeks",
+          "C) Dry central perforation, normal hearing, and absence of pain",
+          "D) Presence of cholesteatoma, facial nerve paralysis, and vertigo"
+        ],
+        "correct": 1,
+        "hint": "Includes bulging drum under tension and failure to resolve on medical therapy.",
+        "explanation": "Myringotomy is indicated when: (i) drum is bulging with acute pain, (ii) there is incomplete resolution despite antibiotics when drum remains full with conductive loss, and (iii) there is persistent effusion beyond 12 weeks."
+      }
+    ]
+  },
+  {
+    "topic": "Otosclerosis",
+    "name": "Otosclerosis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the characteristic pure tone audiometric finding in bone conduction threshold testing that is pathognomonic for stapedial otosclerosis?",
+        "options": [
+          "A) Acoustic dip at 4000 Hz",
+          "B) Carhart's notch with maximum dip at 2000 Hz",
+          "C) Flat bone conduction curve across all frequencies",
+          "D) High-frequency steep drop at 8000 Hz"
+        ],
+        "correct": 1,
+        "hint": "It shows a dip in bone conduction curve maximum at 2 kHz.",
+        "explanation": "Carhart's notch is a characteristic pure tone audiometric finding in otosclerosis showing a dip in bone conduction curve maximum at 2000 Hz (5 dB at 500 Hz, 10 dB at 1000 Hz, 15 dB at 2000 Hz, and 5 dB at 4000 Hz)."
+      },
+      {
+        "pts": 20,
+        "q": "What is the name of the reddish or flamingo-pink vascular hue seen on the promontory through an intact tympanic membrane in active otosclerosis?",
+        "options": [
+          "A) Hitzelberger's sign",
+          "B) Schwartze sign",
+          "C) Brown's sign",
+          "D) Gelle's sign"
+        ],
+        "correct": 1,
+        "hint": "It indicates an active otosclerotic focus with hypervascularity.",
+        "explanation": "Schwartze sign (flamingo-pink sign) is a reddish hue seen on the promontory through the tympanic membrane in 2% of cases, indicating an active focus with increased vascularity."
+      },
+      {
+        "pts": 30,
+        "q": "A patient with otosclerosis reports that they can hear and understand spoken conversation much better in noisy surroundings (such as on a bus or near machinery). What is this phenomenon called?",
+        "options": [
+          "A) Paracusis Willisiana",
+          "B) Recruitment phenomenon",
+          "C) Diplacusis",
+          "D) Autophony"
+        ],
+        "correct": 0,
+        "hint": "In noisy places, normal speakers raise their voice above the noise level.",
+        "explanation": "Paracusis Willisiana is the ability of an otosclerotic patient to hear speech better in noisy surroundings because normal people raise their voice above the background noise."
+      },
+      {
+        "pts": 40,
+        "q": "What result is obtained on Gelle's tuning fork test in a patient with fixed stapedial otosclerosis?",
+        "options": [
+          "A) Gelle's test is positive because increased air pressure decreases hearing",
+          "B) Gelle's test is negative because increasing EAC air pressure produces no change in hearing threshold",
+          "C) Gelle's test shows lateralization of sound to the opposite ear",
+          "D) Gelle's test shows prolonged bone conduction compared to the examiner"
+        ],
+        "correct": 1,
+        "hint": "The stapedial footplate is already fixed in the oval window.",
+        "explanation": "In Gelle's test, increasing air pressure in the external canal with Siegel's speculum causes no change in hearing when the stapes is fixed, making Gelle's test negative in otosclerosis."
+      },
+      {
+        "pts": 50,
+        "q": "A 32-year-old female presents with bilateral progressive sensorineural hearing loss without stapedial fixation. A diagnosis of pure cochlear otosclerosis is established. What medical therapy is indicated to promote recalcification and arrest the active focus?",
+        "options": [
+          "A) High-dose oral Prednisolone for 6 months",
+          "B) Oral Sodium Fluoride in moderately large doses",
+          "C) Intravenous Amphotericin B",
+          "D) Oral Amoxicillin-clavulanic acid"
+        ],
+        "correct": 1,
+        "hint": "It aids in maturation and inactivation of active spongiotic bone.",
+        "explanation": "Surgery has no role in pure cochlear otosclerosis; oral sodium fluoride is given in moderately large doses to promote recalcification and inactivation of the active otosclerotic focus."
+      }
+    ]
+  },
+  {
+    "topic": "Physiology of hearing",
+    "name": "Physiology of hearing",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the principal acoustic function of the middle ear transformer mechanism (impedance matching)?",
+        "options": [
+          "A) To equalize atmospheric pressure across the tympanic membrane",
+          "B) To overcome sound reflection and energy loss when sound moves from air to cochlear fluid",
+          "C) To absorb high-frequency sounds before they reach the organ of Corti",
+          "D) To amplify vestibular reflexes during head movement"
+        ],
+        "correct": 1,
+        "hint": "Without it, 99.9% of sound energy is reflected at the air-fluid boundary.",
+        "explanation": "The impedance matching mechanism converts air-conducted sound of greater amplitude/lesser force into lesser amplitude/greater force to prevent 99.9% energy loss at the fluid-filled cochlear boundary."
+      },
+      {
+        "pts": 20,
+        "q": "What is the effective hydraulic areal ratio provided by the difference between the functional area of the tympanic membrane and the stapes footplate?",
+        "options": [
+          "A) 1.3 to 1",
+          "B) 5 to 1",
+          "C) 14:1 to 17:1",
+          "D) 50 to 1"
+        ],
+        "correct": 2,
+        "hint": "Functional TM area is 45–55 mm² while stapes footplate is 3.2 mm².",
+        "explanation": "The ratio between the effective vibratory area of the tympanic membrane (45–55 mm²) and stapes footplate area (3.2 mm²) gives an effective hydraulic areal ratio of 14:1 to 17:1."
+      },
+      {
+        "pts": 30,
+        "q": "According to von Bekesy's travelling wave theory of hearing, how are sound frequencies localized along the basilar membrane?",
+        "options": [
+          "A) High frequencies produce peak vibration at the basal coil; low frequencies peak near the apex",
+          "B) Low frequencies peak at the basal coil; high frequencies peak at the apex",
+          "C) All sound frequencies cause equal displacement along the entire basilar membrane",
+          "D) High frequencies travel exclusively through Reissner's membrane"
+        ],
+        "correct": 0,
+        "hint": "The basilar membrane increases in length and compliance towards the apex.",
+        "explanation": "Under von Bekesy's travelling wave theory, higher frequencies produce maximum wave amplitude at the basal turn of the cochlea, while lower frequencies travel progressively towards the apex."
+      },
+      {
+        "pts": 40,
+        "q": "What total potential difference exists across the hair cell membrane between the endolymphatic space (+80 mV) and the intracellular space of hair cells (-80 mV)?",
+        "options": [
+          "A) 0 mV",
+          "B) +80 mV",
+          "C) -80 mV",
+          "D) 160 mV"
+        ],
+        "correct": 3,
+        "hint": "Sum of the positive endolymphatic potential and negative resting intracellular potential.",
+        "explanation": "The scala media endolymph has a positive potential of +80 mV (endolymphatic potential) and the hair cell interior has -80 mV, creating a total potential difference of 160 mV across the membrane."
+      },
+      {
+        "pts": 50,
+        "q": "Why is the acoustic phase differential between the oval and round windows essential for normal cochlear fluid movement?",
+        "options": [
+          "A) It causes both windows to move inward simultaneously during inspiration",
+          "B) It ensures that when compression strikes the oval window, the round window is in rarefaction, preventing wave cancellation",
+          "C) It prevents endolymph from leaking into the tympanic cavity",
+          "D) It increases the speed of sound transmission in perilymph to 344 m/s"
+        ],
+        "correct": 1,
+        "hint": "If sound hit both windows equally simultaneously, perilymph could not displace.",
+        "explanation": "Phase differential (achieved by ossicular routing to the oval window and air cushion over the round window) ensures compression at the oval window corresponds to rarefaction at the round window, preventing wave cancellation."
+      }
+    ]
+  },
+  {
+    "topic": "Physiology of nose and paranasal sinuses",
+    "name": "Physiology of nose and paranasal sinuses",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which structural feature of the nasal mucosa in the middle and inferior turbinates acts as an efficient 'radiator' to warm cold inspired air to 37°C?",
+        "options": [
+          "A) Olfactory neuroepithelium",
+          "B) Cavernous venous sinusoids (erectile tissue)",
+          "C) Ciliated pseudostratified goblet cells",
+          "D) Squamous cell keratin layers"
+        ],
+        "correct": 1,
+        "hint": "Large vascular spaces that dilate and engorge to regulate air temperature.",
+        "explanation": "The nasal mucosa over the turbinates contains rich cavernous venous spaces or sinusoids that control blood flow, functioning as a radiator to warm inspired air to near body temperature (37°C)."
+      },
+      {
+        "pts": 20,
+        "q": "What is the normal time duration of the physiological nasal cycle in human beings?",
+        "options": [
+          "A) 10 to 20 minutes",
+          "B) 1 to 2 hours",
+          "C) 2.5 to 4 hours",
+          "D) 12 to 24 hours"
+        ],
+        "correct": 2,
+        "hint": "Rhythmic cyclical congestion and decongestion controlling airflow.",
+        "explanation": "The nasal mucosa undergoes rhythmic cyclical congestion and decongestion called the nasal cycle, which varies every 2.5 to 4 hours."
+      },
+      {
+        "pts": 30,
+        "q": "How does the mucociliary clearance mechanism transport the mucous blanket in the maxillary sinus?",
+        "options": [
+          "A) Cilia beat downwards towards a dependent surgical antrostomy in the inferior meatus",
+          "B) Cilia beat continuously towards the natural ostium in the middle meatus, regardless of gravity or surgical openings",
+          "C) Cilia move mucus randomly across all walls without direction",
+          "D) Mucus is cleared exclusively by gravity when stooping forward"
+        ],
+        "correct": 1,
+        "hint": "Clearance is genetically predetermined towards the primary natural opening.",
+        "explanation": "Mucociliary transport in the maxillary sinus carries mucus from all walls toward the natural ostium in the middle meatus; inferior meatal antrostomy does not alter this natural ciliary direction."
+      },
+      {
+        "pts": 40,
+        "q": "How does ventilation of the paranasal sinuses compare with pulmonary ventilation during the respiratory cycle?",
+        "options": [
+          "A) Sinuses fill during inspiration and empty during expiration",
+          "B) Sinuses empty of air during inspiration (negative pressure) and fill with air during expiration (positive pressure with eddies)",
+          "C) Sinuses maintain constant static air pressure throughout respiration",
+          "D) Sinuses exchange gas only during forced coughing"
+        ],
+        "correct": 1,
+        "hint": "Sinus ventilation is described as paradoxical relative to the lungs.",
+        "explanation": "Ventilation of sinuses is paradoxical: negative pressure during inspiration pulls air out of sinuses, whereas positive pressure during expiration creates eddies that fill the sinuses with air."
+      },
+      {
+        "pts": 50,
+        "q": "A patient with complete bilateral nasal packing following septoplasty exhibits elevated arterial pCO2, lowered pO2, and sleep apnoea spells. What reflex connection mediates these changes?",
+        "options": [
+          "A) Nasopulmonary reflex",
+          "B) Oculocardiac reflex",
+          "C) Stapedial reflex",
+          "D) Gustatory reflex"
+        ],
+        "correct": 0,
+        "hint": "Nasal obstruction increases lower airway resistance via autonomic neural links.",
+        "explanation": "Nasal function and pulmonary resistance are linked by nasobronchial and nasopulmonary reflexes; acute nasal obstruction causes increased pulmonary resistance and lowering of pO2."
+      },
+      {
+        "pts": 10,
+        "q": "What physical barrier in the anterior nasal vestibule provides the first line of defense against coarse airborne dust particles (>10 µm)?",
+        "options": [
+          "A) Olfactory cilia",
+          "B) Vibrissae (nasal hairs)",
+          "C) Cavernous venous plexus",
+          "D) Seromucous glands"
+        ],
+        "correct": 1,
+        "hint": "Stiff hairs lining the skin-lined entrance of nostrils.",
+        "explanation": "Vibrissae (stiff hairs in the nasal vestibule) filter out large airborne particles (>10 μm) during inspiration."
+      },
+      {
+        "pts": 20,
+        "q": "What are the two distinct layers of the respiratory mucous blanket that cover the nasal ciliated epithelium?",
+        "options": [
+          "A) Lipid layer and keratin layer",
+          "B) Outer thick viscous gel layer and inner thin fluid sol layer",
+          "C) Serous layer and arterial layer",
+          "D) Cellular layer and cartilage layer"
+        ],
+        "correct": 1,
+        "hint": "Cilia beat in the watery lower phase to move the sticky upper phase.",
+        "explanation": "The mucous blanket has two layers: an outer viscous 'gel' layer that traps debris and an inner low-viscosity 'sol' layer in which cilia beat freely."
+      },
+      {
+        "pts": 30,
+        "q": "To what temperature and relative humidity does the rich vascular submucosal plexus of the nose condition inspired air before it reaches the nasopharynx?",
+        "options": [
+          "A) 20°C and 30% relative humidity",
+          "B) 37°C (body temperature) and 95%–100% relative humidity",
+          "C) 45°C and 10% relative humidity",
+          "D) 0°C and 50% relative humidity"
+        ],
+        "correct": 1,
+        "hint": "Adjusts air to internal body temperature and near complete saturation.",
+        "explanation": "The nose functions as an air conditioner, warming inspired air to body temperature (31°C to 37°C) and humidifying it to 95%–100% relative humidity."
+      },
+      {
+        "pts": 40,
+        "q": "Which environmental condition severely impairs or paralyzes nasal mucociliary beat frequency (ciliostasis)?",
+        "options": [
+          "A) Ambient temperature of 30°C and isotonic saline solution",
+          "B) Dry unhumidified air, extreme cold (<10°C), hypertonic solutions, and cigarette smoke",
+          "C) High ambient oxygen levels",
+          "D) Gentle exercise"
+        ],
+        "correct": 1,
+        "hint": "Drying of mucosa and noxious chemical agents arrest ciliary movement.",
+        "explanation": "Ciliary activity is inhibited or arrested by dry air, temperatures below 10°C, extremes of pH, hypertonic/hypotonic fluids, and toxic pollutants like tobacco smoke."
+      },
+      {
+        "pts": 50,
+        "q": "Trace the correct neural transduction pathway for olfactory sensation from the nasal cavity to the brain stem/cortex:",
+        "options": [
+          "A) Odorant binds G-protein receptor on olfactory cilia -> cAMP increases -> Na+/Ca2+ influx depolarizes bipolar neuron -> unmyelinated axons pass cribriform plate to synapse in olfactory bulb",
+          "B) Trigeminal nerve (V1) -> Superior orbital fissure -> Thalamus",
+          "C) Facial nerve -> Geniculate ganglion -> Temporal lobe",
+          "D) Glossopharyngeal nerve -> Solitary tract -> Cerebellum"
+        ],
+        "correct": 0,
+        "hint": "Uses G-protein coupled receptors on specialized bipolar cell cilia.",
+        "explanation": "Olfactory signal transduction: Odorant binds G-protein coupled receptor on cilia -> activates adenylyl cyclase -> cAMP opens cation channels -> depolarization of bipolar olfactory neuron -> signal travels via CN I unmyelinated axons through cribriform plate to olfactory bulb."
+      }
+    ]
+  },
+  {
+    "topic": "Prac. section",
+    "name": "Prac. section",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Why is a 512 Hz tuning fork preferred over lower frequency forks (such as 128 Hz) for routine clinical hearing tests?",
+        "options": [
+          "A) Lower frequency forks produce excessive bone vibration felt as touch rather than sound and have shorter tone decay",
+          "B) 512 Hz is the only frequency that produces bone conduction",
+          "C) 512 Hz tests vestibular function rather than cochlear function",
+          "D) Lower frequency forks damage the tympanic membrane"
+        ],
+        "correct": 0,
+        "hint": "It avoids false tactile vibrations and fits within the speech frequency range.",
+        "explanation": "The 512 Hz tuning fork is ideal because it falls within the speech range, provides optimum tone decay, and avoids false tactile vibration sensations caused by lower frequencies."
+      },
+      {
+        "pts": 20,
+        "q": "During clinical nasal examination, Little's area on the anteroinferior septum is inspected. Which vascular plexus is located here?",
+        "options": [
+          "A) Woodruff's plexus",
+          "B) Kiesselbach's plexus",
+          "C) Haller's plexus",
+          "D) Citadel's plexus"
+        ],
+        "correct": 1,
+        "hint": "Formed by four anastomosing arteries on the anterior septum.",
+        "explanation": "Little's area is situated on the anteroinferior nasal septum and contains Kiesselbach's plexus, the commonest site for anterior epistaxis."
+      },
+      {
+        "pts": 30,
+        "q": "During otoscopy of a patient with suspected glomus jugulare, air pressure in the ear canal is raised using a Siegel's speculum. The tumor pulsates vigorously and then blanches. What sign is this?",
+        "options": [
+          "A) Rising sun sign",
+          "B) Hitzelberger's sign",
+          "C) Brown's pulsation sign",
+          "D) Lyre's sign"
+        ],
+        "correct": 2,
+        "hint": "Pressure above systolic level causes blanching of the vascular mass.",
+        "explanation": "Brown's pulsation sign occurs when raising external canal pressure with Siegel's speculum causes the intratympanic glomus tumor to pulsate vigorously and then blanch."
+      },
+      {
+        "pts": 40,
+        "q": "On anterior rhinoscopy, a smooth pale mass is identified in the middle meatus. Which physical probing finding differentiates a nasal polyp from a hypertrophied middle turbinate?",
+        "options": [
+          "A) A nasal polyp is firm, tender, and bleeds profusely on touch",
+          "B) A nasal polyp is soft, non-tender, insensitive, and a probe can be passed all around it",
+          "C) A hypertrophied turbinate is pedunculated and mobile",
+          "D) A hypertrophied turbinate is completely translucent to light"
+        ],
+        "correct": 1,
+        "hint": "Turbinates are firm/bony, tender, pink, and attached laterally.",
+        "explanation": "A simple nasal polyp is soft, pale, insensitive, non-bleeding, and probe-passable all around, whereas a hypertrophied turbinate is firm (bony), pink, tender, and attached laterally."
+      },
+      {
+        "pts": 50,
+        "q": "How is the Stenger test executed clinically to detect non-organic unilateral hearing loss (malingering)?",
+        "options": [
+          "A) Identical tones are presented to both ears simultaneously; the sound is perceived only in the ear receiving higher intensity",
+          "B) Caloric water is irrigated into the ear canal to induce nystagmus",
+          "C) A tuning fork is placed on the patient's chin to test speech discrimination",
+          "D) Pure tone thresholds are measured in a hyperbaric chamber"
+        ],
+        "correct": 0,
+        "hint": "Uses the principle that only the louder of two identical simultaneous sounds is heard.",
+        "explanation": "Stenger test presents identical tones of two intensities to both ears simultaneously; the patient perceives sound only in the ear receiving the louder tone. If malingering unilateral deafness, they deny hearing anything at all."
+      }
+    ]
+  },
+  {
+    "topic": "Non-fungal Rhinosinusitis",
+    "name": "Non-fungal Rhinosinusitis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which paranasal sinus is most frequently infected in acute bacterial rhinosinusitis?",
+        "options": [
+          "A) Frontal sinus",
+          "B) Maxillary sinus",
+          "C) Sphenoid sinus",
+          "D) Posterior ethmoid sinus"
+        ],
+        "correct": 1,
+        "hint": "Its ostium lies high on its medial wall, hindering gravity drainage.",
+        "explanation": "The maxillary sinus is the most commonly involved sinus in acute bacterial rhinosinusitis, followed by ethmoid, frontal, and sphenoid."
+      },
+      {
+        "pts": 20,
+        "q": "A patient presents with severe frontal headache that starts upon waking, peaks around mid-day, and subsides towards evening. What condition classically exhibits this diurnal periodicity ('office headache')?",
+        "options": [
+          "A) Acute maxillary sinusitis",
+          "B) Acute frontal sinusitis",
+          "C) Acute sphenoiditis",
+          "D) Chronic ethmoiditis"
+        ],
+        "correct": 1,
+        "hint": "Headache follows the diurnal pattern of sinus secretions standing and draining.",
+        "explanation": "Acute frontal sinusitis classically causes severe frontal pain with characteristic periodicity (office headache): coming on waking, reaching peak by mid-day, and decreasing as the sinus drains in upright posture."
+      },
+      {
+        "pts": 30,
+        "q": "What fundamental pathological cycle maintains chronic non-fungal rhinosinusitis when acute infection fails to resolve?",
+        "options": [
+          "A) Destruction of ciliated epithelium -> pooling of mucus -> ostial block -> persistent infection and mucosal polypoid change",
+          "B) Hypertrophy of vibrissae -> arterial thrombosis -> bone necrosis",
+          "C) Squamous cell carcinoma transformation -> lymph node necrosis",
+          "D) Loss of olfactory nerve fibers -> excessive CSF production"
+        ],
+        "correct": 0,
+        "hint": "Impaired drainage and lost cilia lead to mucus stagnation.",
+        "explanation": "Acute infection destroys normal ciliated epithelium, causing stagnation of secretions, ostial blockage, mucosal swelling/polypoid change, and a self-perpetuating vicious cycle of chronic sinusitis."
+      },
+      {
+        "pts": 40,
+        "q": "Which anatomical key region in the lateral nasal wall receives drainage from the anterior group of sinuses (maxillary, frontal, and anterior ethmoids)?",
+        "options": [
+          "A) Superior meatus",
+          "B) Osteomeatal complex in the middle meatus",
+          "C) Inferior meatus",
+          "D) Sphenoethmoidal recess"
+        ],
+        "correct": 1,
+        "hint": "Contains the uncinate process, ethmoid infundibulum, and hiatus semilunaris.",
+        "explanation": "The osteomeatal complex in the middle meatus is the key area where ostia of the anterior group of sinuses (maxillary, frontal, anterior ethmoids) drain; obstruction here leads to multisinusitis."
+      },
+      {
+        "pts": 50,
+        "q": "In performing a classical Caldwell-Luc operation for refractory chronic maxillary sinusitis, where is the initial surgical incision placed and where is the nasoantral window created?",
+        "options": [
+          "A) External skin incision over cheek; window in superior meatus",
+          "B) Sublabial incision in gingivolabial sulcus; window in inferior meatus",
+          "C) Lynch incision near medial canthus; window in sphenoid sinus",
+          "D) Trans-septal incision; window in frontal recess"
+        ],
+        "correct": 1,
+        "hint": "Entry is through the canine fossa; counter-drainage is into the lower meatus.",
+        "explanation": "Caldwell-Luc involves a sublabial incision from lateral incisor to second molar to enter the canine fossa, followed by creating a counter-opening (nasoantral window) in the inferior meatus (<1.5 cm)."
+      }
+    ]
+  },
+  {
+    "topic": "Fungal rhinosinusitis",
+    "name": "Fungal rhinosinusitis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which genus of fungus is most commonly isolated in non-invasive fungal ball and allergic fungal rhinosinusitis?",
+        "options": [
+          "A) Candida albicans",
+          "B) Aspergillus species (A. fumigatus, A. flavus, A. niger)",
+          "C) Histoplasma capsulatum",
+          "D) Cryptococcus neoformans"
+        ],
+        "correct": 1,
+        "hint": "Dry hot climates act as a predisposing factor for this spore-forming mold.",
+        "explanation": "Aspergillus species (A. fumigatus, A. flavus, A. niger) are the most frequent offenders in both fungal ball and allergic fungal rhinosinusitis."
+      },
+      {
+        "pts": 20,
+        "q": "What pathognomonic microscopic structures are present alongside non-invasive hyphae in the thick 'allergic mucin' of Allergic Fungal Rhinosinusitis (AFRS)?",
+        "options": [
+          "A) Mikulicz cells and Russell bodies",
+          "B) Eosinophils and Charcot-Leyden crystals",
+          "C) Psammoma bodies and Reed-Sternberg cells",
+          "D) Schaumann's bodies and Langhans giant cells"
+        ],
+        "correct": 1,
+        "hint": "Breakdown products of eosinophils in allergic mucin.",
+        "explanation": "Allergic fungal sinusitis features thick allergic mucin containing dense eosinophils, Charcot-Leyden crystals, and non-invasive fungal hyphae without mucosal invasion."
+      },
+      {
+        "pts": 30,
+        "q": "A diabetic patient with ketoacidosis develops rapidly progressive facial pain, black necrotic eschar on the inferior turbinate and hard palate, and proptosis. What fungal condition is this?",
+        "options": [
+          "A) Fungal ball of maxillary sinus",
+          "B) Rhinocerebral Mucormycosis",
+          "C) Rhinosporidiosis",
+          "D) Allergic fungal sinusitis"
+        ],
+        "correct": 1,
+        "hint": "Fungal hyphae invade blood vessels causing ischemic vascular necrosis.",
+        "explanation": "Rhinocerebral mucormycosis is an acute fulminant fungal infection in diabetics; vascular invasion causes endothelial damage, thrombosis, and ischemic necrosis presenting as a black eschar."
+      },
+      {
+        "pts": 40,
+        "q": "What characteristic finding on CT scan of paranasal sinuses helps distinguish a non-invasive fungal ball from chronic invasive fungal sinusitis?",
+        "options": [
+          "A) Fungal ball shows a hyperdense intramural mass without bone erosion; invasive form shows opacification with aggressive bone destruction and soft tissue invasion",
+          "B) Fungal ball shows total destruction of the skull base",
+          "C) Invasive fungal sinusitis never involves the maxillary sinus",
+          "D) Fungal ball shows air-fluid levels that shift with posture"
+        ],
+        "correct": 0,
+        "hint": "Non-invasive forms show hyperdense sludge inside an expanded sinus without tissue invasion.",
+        "explanation": "CT scan in fungal ball shows a hyperdense mass within the sinus without mucosal/bone erosion; chronic invasive fungal sinusitis exhibits soft tissue opacification with bone erosion and direct extension."
+      },
+      {
+        "pts": 50,
+        "q": "What is the recommended systemic pharmacological regimen following surgical debridement for Chronic Invasive Fungal Rhinosinusitis?",
+        "options": [
+          "A) Oral Penicillin V for 7 days",
+          "B) Intravenous Amphotericin B (total 2–3 g), followed by oral Itraconazole for 12 months",
+          "C) Oral Dapsone for 3 years",
+          "D) Topical Ketoconazole cream applied to anterior nares"
+        ],
+        "correct": 1,
+        "hint": "Begins with IV polyene antifungal followed by extended oral azole therapy.",
+        "explanation": "Chronic invasive fungal sinusitis requires surgical excision of involved tissue followed by IV Amphotericin B (2–3 g total dose) and subsequent oral Itraconazole therapy for 12 months monitored by serial CT/MRI."
+      },
+      {
+        "pts": 10,
+        "q": "What is the most common non-invasive form of fungal rhinosinusitis seen in immunocompetent individuals?",
+        "options": [
+          "A) Acute fulminant mucormycosis",
+          "B) Mycetoma (Fungal ball)",
+          "C) Chronic invasive fungal sinusitis",
+          "D) Granulomatous invasive fungal sinusitis"
+        ],
+        "correct": 1,
+        "hint": "A dense tangle of hyphae filling a single sinus cavity without mucosal invasion.",
+        "explanation": "A fungal ball (mycetoma) is the most common non-invasive fungal disease, occurring in an immunocompetent patient where dense fungal hyphae accumulate in a single sinus (usually maxillary)."
+      },
+      {
+        "pts": 20,
+        "q": "What characteristic finding on non-contrast CT of the paranasal sinuses is classic for a sinus fungal ball?",
+        "options": [
+          "A) Complete air filling with normal bony margins",
+          "B) Hyperdense intraluminal mass with metallic microcalcifications (double density sign) without bone erosion",
+          "C) Osteolytic destruction of the anterior sinus wall",
+          "D) Smooth air-fluid level shifting on head tilt"
+        ],
+        "correct": 1,
+        "hint": "Heavy metal deposits within fungal hyphae produce high attenuation on CT.",
+        "explanation": "CT scan of a fungal ball shows a hyperdense mass filling the sinus cavity with central punctate calcifications (metallic double density sign) without mucosal invasion."
+      },
+      {
+        "pts": 30,
+        "q": "Which major criteria form part of the Bent and Kuhn diagnostic consensus for Allergic Fungal Rhinosinusitis (AFRS)?",
+        "options": [
+          "A) Type 1 IgE-mediated hypersensitivity, nasal polyposis, hyperattenuating allergic mucin with Charcot-Leyden crystals, and non-invasive hyphae on stain",
+          "B) Total absence of IgE, bone destruction, and fungal tissue invasion",
+          "C) Immunosuppression, neutropenia, and vascular thrombosis",
+          "D) Positive blood cultures for Candida albicans"
+        ],
+        "correct": 0,
+        "hint": "Combines clinical allergy, polyps, unique CT mucin features, and non-invasive hyphae.",
+        "explanation": "Bent and Kuhn major criteria include: (1) Type 1 hypersensitivity, (2) Nasal polyposis, (3) Characteristic CT findings, (4) Allergic mucin containing eosinophils/Charcot-Leyden crystals, and (5) Fungal stain demonstrating non-invasive hyphae."
+      },
+      {
+        "pts": 40,
+        "q": "What distinctive histological feature characterizes Rhinocerebral Mucormycosis on tissue biopsy?",
+        "options": [
+          "A) Thin, septate hyphae branching at 45-degree acute angles",
+          "B) Broad, non-septate ribbon-like hyphae branching at 90-degree right angles with angioinvasion and tissue necrosis",
+          "C) Intracellular acid-fast bacilli in macrophages",
+          "D) Encapsulated budding yeast cells"
+        ],
+        "correct": 1,
+        "hint": "The organism invades blood vessel walls causing tissue infarction.",
+        "explanation": "Mucormycosis (Zygomycosis) demonstrates broad, non-septate, ribbon-like hyphae branching at right (90°) angles, with prominent vascular invasion, thrombosis, and tissue infarction."
+      },
+      {
+        "pts": 50,
+        "q": "What are the three essential components in the immediate management of acute fulminant invasive fungal rhinosinusitis?",
+        "options": [
+          "A) Oral antihistamines, warm saline rinses, and steam inhalation",
+          "B) Radical surgical debridement of necrotic tissue, IV systemic antifungal therapy (Amphotericin B), and correction of underlying immunosuppression/ketoacidosis",
+          "C) Long-term oral corticosteroids alone",
+          "D) Topical antifungal ear drops and outpatient observation"
+        ],
+        "correct": 1,
+        "hint": "Requires emergency surgery, aggressive intravenous polyene therapy, and metabolic control.",
+        "explanation": "Acute invasive fungal sinusitis is a medical emergency requiring: (1) urgent surgical debridement of devitalized tissue, (2) systemic IV Amphotericin B, and (3) reversal of underlying predisposing factors (e.g. diabetic ketoacidosis)."
+      }
+    ]
+  },
+  {
+    "topic": "Sinonasal polyp",
+    "name": "Sinonasal polyp",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which triad of clinical conditions constitutes Samter's triad?",
+        "options": [
+          "A) Nasal polyps, biliary colic, and eczema",
+          "B) Nasal polyps, bronchial asthma, and aspirin intolerance",
+          "C) Conductive deafness, cleft palate, and micrognathia",
+          "D) Epistaxis, telangiectasia, and hemophilia"
+        ],
+        "correct": 1,
+        "hint": "Thirty-six percent of patients with aspirin sensitivity exhibit this combination.",
+        "explanation": "Samter's triad consists of nasal polyps, bronchial asthma, and aspirin intolerance (sensitivity)."
+      },
+      {
+        "pts": 20,
+        "q": "How do Antrochoanal polyps differ from Ethmoidal polyps regarding age of onset, laterality, and direction of growth?",
+        "options": [
+          "A) Antrochoanal: children/young adults, single, unilateral, grows posteriorly; Ethmoidal: adults, multiple, bilateral, grows anteriorly",
+          "B) Antrochoanal: elderly adults, multiple, bilateral, grows anteriorly; Ethmoidal: infants, single, unilateral",
+          "C) Antrochoanal: arises from frontal sinus; Ethmoidal: arises from inferior turbinate",
+          "D) Antrochoanal: always malignant; Ethmoidal: always congenital"
+        ],
+        "correct": 0,
+        "hint": "Antrochoanal polyps arise from the maxillary sinus and track towards the choana.",
+        "explanation": "Antrochoanal polyps occur in children/young adults, are solitary and unilateral, arising from the maxillary antrum and growing posteriorly into the choana. Ethmoidal polyps occur in adults, are multiple, bilateral, and grow anteriorly."
+      },
+      {
+        "pts": 30,
+        "q": "What are the three distinct anatomical components of a fully formed Antrochoanal (Killian's) polyp?",
+        "options": [
+          "A) Frontal, ethmoidal, and sphenoidal parts",
+          "B) Antral (thin stalk), Choanal (round globular), and Nasal (flattened side-to-side) parts",
+          "C) Cutaneous, mucosal, and osseous parts",
+          "D) Superior, middle, and inferior parts"
+        ],
+        "correct": 1,
+        "hint": "Originates inside the antrum near the accessory ostium and prolapses out.",
+        "explanation": "An antrochoanal polyp consists of three parts: (1) Antral part (thin stalk in maxillary sinus), (2) Choanal part (round globular mass in choana), and (3) Nasal part (flattened mass in nasal cavity)."
+      },
+      {
+        "pts": 40,
+        "q": "A 6-year-old child presents with multiple bilateral nasal polyps. Which inherited pediatric metabolic disorder must be investigated immediately?",
+        "options": [
+          "A) Osteogenesis imperfecta",
+          "B) Cystic fibrosis (mucoviscidosis)",
+          "C) Otosclerosis",
+          "D) Hereditary hemorrhagic telangiectasia"
+        ],
+        "correct": 1,
+        "hint": "Abnormal mucus composition in 20% of affected children leads to polyposis.",
+        "explanation": "Twenty percent of children with cystic fibrosis develop nasal polyps due to abnormal viscous mucus; multiple polyps in a child are invariably associated with cystic fibrosis."
+      },
+      {
+        "pts": 50,
+        "q": "A 55-year-old patient presents with a unilateral, fleshy, red nasal mass that bleeds on touch. Why must ALL polyps removed surgically be sent for histopathological examination?",
+        "options": [
+          "A) To verify the patient's blood group",
+          "B) Because simple nasal polyps can masquerade or coexist with underlying sinonasal malignancy (or inverted papilloma)",
+          "C) To measure endolymphatic potassium concentration",
+          "D) To confirm the presence of Aspergillus spores in all cases"
+        ],
+        "correct": 1,
+        "hint": "A red, friable, bleeding mass in older patients aroused suspicion of cancer.",
+        "explanation": "Simple polyps can masquerade an underlying malignancy or inverted papilloma, especially in patients over 40 years; hence all excised polyps must be sent for histology."
+      }
+    ]
+  },
+  {
+    "topic": "Epistaxis",
+    "name": "Epistaxis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which four arterial branches anastomose on the anteroinferior nasal septum to form Kiesselbach's plexus in Little's area?",
+        "options": [
+          "A) Anterior ethmoidal, septal branch of sphenopalatine, greater palatine, and septal branch of superior labial arteries",
+          "B) Internal carotid, vertebral, basilar, and posterior cerebral arteries",
+          "C) Ascending pharyngeal, lingual, facial, and occipital arteries",
+          "D) Inferior labial, middle meningeal, deep temporal, and lacrimal arteries"
+        ],
+        "correct": 0,
+        "hint": "Plexus supplied by both internal and external carotid branches.",
+        "explanation": "Kiesselbach's plexus in Little's area is formed by the anastomosis of 4 arteries: anterior ethmoidal (ICA), sphenopalatine, greater palatine, and septal branch of superior labial (ECA)."
+      },
+      {
+        "pts": 20,
+        "q": "Where is Woodruff's plexus located, and why is it clinically significant in elderly patients?",
+        "options": [
+          "A) On the anterior nasal tip; common site for furuncles",
+          "B) Inferior to the posterior end of the inferior turbinate; common site for severe posterior venous epistaxis",
+          "C) In the cribriform plate; common site for CSF leaks",
+          "D) In the tonsillar fossa; source of post-tonsillectomy bleed"
+        ],
+        "correct": 1,
+        "hint": "Venous plexus located posteriorly on the lateral wall.",
+        "explanation": "Woodruff's plexus is a venous plexus situated inferior to the posterior end of the inferior turbinate, acting as the common site for posterior epistaxis in older adults."
+      },
+      {
+        "pts": 30,
+        "q": "What is the recommended first-aid posture and technique (Trotter's method) for controlling active bleeding from Little's area?",
+        "options": [
+          "A) Patient lies flat on their back with head tilted back for 20 minutes",
+          "B) Patient sits leaning slightly forward over a basin, breathes through mouth, and pinches the soft part of the nose for 5 minutes",
+          "C) Patient performs vigorous blowing of the nose while standing",
+          "D) Patient drinks ice-cold water while tilting head back"
+        ],
+        "correct": 1,
+        "hint": "Prevents swallowing of blood while compressing Kiesselbach's plexus.",
+        "explanation": "In Trotter's method, the patient sits leaning forward over a basin (spitting out blood), breathes through the mouth, and pinches the soft part of the nose for 5 minutes to compress Kiesselbach's plexus."
+      },
+      {
+        "pts": 40,
+        "q": "In refractory posterior epistaxis where conservative packing fails, what modern endoscopic procedure has superseded Caldwell-Luc maxillary artery ligation?",
+        "options": [
+          "A) Transnasal Endoscopic Sphenopalatine Artery Ligation (TESPAL)",
+          "B) Cortical mastoidectomy",
+          "C) External carotid artery ligation at the hyoid level",
+          "D) Submucous resection of the hard palate"
+        ],
+        "correct": 0,
+        "hint": "Directly clips the sphenopalatine artery as it exits its foramen.",
+        "explanation": "Transnasal Endoscopic Sphenopalatine Artery Ligation (TESPAL) clips the sphenopalatine artery at its exit from the foramen under endoscopic control, replacing open maxillary artery ligation."
+      },
+      {
+        "pts": 50,
+        "q": "Why can severe epistaxis originating from the anterior or posterior ethmoidal arteries NOT be managed by interventional radiological embolization?",
+        "options": [
+          "A) Ethmoidal arteries are too large for vascular clips",
+          "B) Ethmoidal arteries arise from the ophthalmic artery (Internal Carotid system); embolization risks stroke or blindness",
+          "C) Ethmoidal arteries do not carry blood",
+          "D) Ethmoidal arteries are only present in children"
+        ],
+        "correct": 1,
+        "hint": "They arise from the ophthalmic branch of the Internal Carotid Artery.",
+        "explanation": "Ethmoidal arteries originate from the ophthalmic artery (internal carotid system); interventional embolization is contraindicated due to risk of retrograde stroke or blindness. Surgical ligation via external ethmoid (Lynch) incision is required."
+      }
+    ]
+  },
+  {
+    "topic": "Sinonasal cancer final",
+    "name": "Sinonasal cancer final",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common histological type of malignant neoplasm involving the paranasal sinuses and nasal cavity?",
+        "options": [
+          "A) Adenocarcinoma",
+          "B) Squamous cell carcinoma",
+          "C) Malignant melanoma",
+          "D) Esthesioneuroblastoma"
+        ],
+        "correct": 1,
+        "hint": "Accounts for nearly 80% of all sinonasal malignancies.",
+        "explanation": "Squamous cell carcinoma accounts for nearly 80% of all malignant tumors of the paranasal sinuses and nasal cavity, with the maxillary sinus being the most common site."
+      },
+      {
+        "pts": 20,
+        "q": "What is Ohngren's line, and what is its prognostic significance in maxillary sinus carcinoma?",
+        "options": [
+          "A) Line between nostrils; divides nasal tip from septum",
+          "B) Imaginary plane from medial canthus to angle of mandible; tumors superior/posterior (suprastructure) have poorer prognosis than those inferior/anterior (infrastructure)",
+          "C) Horizontal line across orbital roof; separates ethmoid from frontal sinus",
+          "D) Vertical line along posterior wall of pharynx"
+        ],
+        "correct": 1,
+        "hint": "Extends from medial eye canthus to mandibular angle.",
+        "explanation": "Ohngren's line extends from the medial canthus of the eye to the angle of mandible. Suprastructural tumors (posterosuperior to plane) have poorer prognosis due to early orbital and cranial base invasion."
+      },
+      {
+        "pts": 30,
+        "q": "Occupational exposure to hardwood dust in the furniture industry is strongly associated with which specific histological cancer of the ethmoid sinuses?",
+        "options": [
+          "A) Adenocarcinoma",
+          "B) Osteosarcoma",
+          "C) Schneiderian papilloma",
+          "D) Glomus jugulare"
+        ],
+        "correct": 0,
+        "hint": "Glandular malignancy arising in the upper nasal cavity.",
+        "explanation": "Workers in the woodworking and furniture industry have a high risk of developing adenocarcinoma of the ethmoids and upper nasal cavity."
+      },
+      {
+        "pts": 40,
+        "q": "A 70-year-old male presents with unilateral nasal obstruction and a red, lobulated, firm mass arising from the lateral nasal wall. Histology reveals invagination of epithelium into underlying stroma. What is this tumor and its key clinical concern?",
+        "options": [
+          "A) Antrochoanal polyp; zero risk of recurrence",
+          "B) Inverted papilloma (Schneiderian papilloma); high recurrence rate and 10–15% risk of malignant transformation to squamous cell carcinoma",
+          "C) Rhinoscleroma; treated with Dapsone",
+          "D) Adenoid cystic carcinoma; treated with ear drops alone"
+        ],
+        "correct": 1,
+        "hint": "Epithelial ribbons grow downwards into stroma (endophytic growth).",
+        "explanation": "Inverted papilloma (Schneiderian papilloma) grows inward into stroma; it requires complete surgical resection because of high local recurrence and 10–15% association with squamous cell carcinoma."
+      },
+      {
+        "pts": 50,
+        "q": "How does Lederman's classification divide the sinonasal complex using Sebileau's horizontal lines?",
+        "options": [
+          "A) Suprastructure (ethmoid/frontal/sphenoid/olfactory area), Mesostructure (maxillary sinus/respiratory nose), Infrastructure (alveolar process)",
+          "B) Superior, middle, and inferior turbinates",
+          "C) Anterior, middle, and posterior cranial fossae",
+          "D) Orbital, nasal, and oral cavities"
+        ],
+        "correct": 0,
+        "hint": "Two horizontal lines pass through orbital floors and antral floors.",
+        "explanation": "Lederman's classification uses horizontal lines through orbital floors and antral floors to create: Suprastructure (ethmoids/sphenoid/frontal/olfactory region), Mesostructure (maxillary sinus/respiratory nose), and Infrastructure (alveolar process)."
+      }
+    ]
+  },
+  {
+    "topic": "Paragangliomas",
+    "name": "Paragangliomas",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "From which embryonic cell line do paragangliomas (glomus tumors) originate, and what is their characteristic microscopic architectural arrangement?",
+        "options": [
+          "A) Keratinocytes forming keratin pearls",
+          "B) Neural crest-derived paraganglionic cells arranged in clusters (Zellballen) in vascular stroma",
+          "C) Fibroblasts arranged in storiform pattern",
+          "D) Lymphocytes forming germinal centers"
+        ],
+        "correct": 1,
+        "hint": "Cell clusters called 'Zellballen' surrounded by rich capillary networks.",
+        "explanation": "Paragangliomas consist of neural crest-derived paraganglionic cells arranged in characteristic nests or clusters called 'Zellballen' within a highly vascular fibrous stroma."
+      },
+      {
+        "pts": 20,
+        "q": "How does a Glomus Tympanicum tumor differ from a Glomus Jugulare tumor regarding its site of origin?",
+        "options": [
+          "A) Glomus tympanicum arises on the promontory along Jacobson's nerve; Glomus jugulare arises from the dome of the jugular bulb",
+          "B) Glomus tympanicum arises from the carotid body; Glomus jugulare arises from the vagus nerve",
+          "C) Glomus tympanicum arises in the parotid gland; Glomus jugulare arises in the thyroid gland",
+          "D) Glomus tympanicum arises from Arnold's nerve; Glomus jugulare arises from CN V3"
+        ],
+        "correct": 0,
+        "hint": "Jacobson's nerve is the tympanic branch of CN IX on the promontory.",
+        "explanation": "Glomus tympanicum arises on the middle ear promontory along Jacobson's nerve (CN IX tympanic branch); Glomus jugulare arises from paraganglia in the dome of the jugular bulb."
+      },
+      {
+        "pts": 30,
+        "q": "Which parameters constitute the 'Rule of 10s' for head and neck paragangliomas according to the sources?",
+        "options": [
+          "A) 10% in children, 10% in lungs, 10% malignant",
+          "B) 10% familial, 10% multicentric, and up to 10% functional (catecholamine-secreting)",
+          "C) 10 mm diameter, 10-year survival, 10 cranial nerves",
+          "D) 10% curable, 10% painful, 10% fatal"
+        ],
+        "correct": 1,
+        "hint": "Consider genetic inheritance, multiple primary sites, and endocrine activity.",
+        "explanation": "Under the Rule of 10s for paragangliomas: 10% are familial, 10% are multicentric, and up to 10% are functional (secrete catecholamines)."
+      },
+      {
+        "pts": 40,
+        "q": "What physical palpation characteristic differentiates a Carotid Body Tumor (carotid paraganglioma) at the carotid bifurcation from a enlarged cervical lymph node?",
+        "options": [
+          "A) It is mobile in the vertical direction but fixed laterally",
+          "B) It is mobile laterally from side to side, but cannot be moved vertically in a cephalocaudal direction",
+          "C) It is completely fixed in all directions and non-pulsatile",
+          "D) It shrinks immediately upon swallowing"
+        ],
+        "correct": 1,
+        "hint": "It is attached within the carotid bifurcation (Lyre's sign on angiography).",
+        "explanation": "A carotid body tumor is located at the bifurcation of the common carotid artery; characteristically, it is mobile laterally (side-to-side) but fixed vertically (cephalocaudal direction)."
+      },
+      {
+        "pts": 50,
+        "q": "Why is preoperative open incisional biopsy or needle aspiration strictly contraindicated in suspected glomus tumors or carotid body tumors?",
+        "options": [
+          "A) Biopsy causes immediate total loss of vision",
+          "B) The tumor is extremely vascular and biopsy risks profuse uncontrollable hemorrhage and vessel injury",
+          "C) The tumor converts to carcinoma upon contact with air",
+          "D) Biopsy destroys the facial nerve in 100% of cases"
+        ],
+        "correct": 1,
+        "hint": "The lesion consists of glomus cell nests in a hypervascular plexus.",
+        "explanation": "Preoperative biopsy is never performed in glomus or carotid body tumors because they are hypervascular and bleed profusely; clinical and radiological features (CT/MRI/Angiography) suffice for diagnosis."
+      }
+    ]
+  },
+  {
+    "topic": "Epistaxis Deus and Tida",
+    "name": "Epistaxis Deus and Tida",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which systemic cardiovascular condition is the most frequent cause of spontaneous posterior epistaxis in elderly patients?",
+        "options": [
+          "A) Rheumatic fever",
+          "B) Hypertension and arteriosclerosis",
+          "C) Aortic regurgitation",
+          "D) Deep vein thrombosis"
+        ],
+        "correct": 1,
+        "hint": "High systemic blood pressure causes rupture of sclerotic posterior vessels.",
+        "explanation": "Hypertension and arteriosclerosis are major general/systemic causes of epistaxis in older adults, typically causing severe posterior bleeding from sclerotic vessels."
+      },
+      {
+        "pts": 20,
+        "q": "A patient presenting with recurrent severe epistaxis is found to have multiple punctate red lesions on the lips, tongue, and nasal mucosa, with a family history of similar bleeding. What hereditary condition is this?",
+        "options": [
+          "A) Osler-Weber-Rendu disease (Hereditary Hemorrhagic Telangiectasia)",
+          "B) Wegener's granulomatosis",
+          "C) Hemophilia A",
+          "D) Christmas disease"
+        ],
+        "correct": 0,
+        "hint": "Autosomal dominant disorder involving thin-walled arteriovenous malformations.",
+        "explanation": "Hereditary hemorrhagic telangiectasia (Osler-Weber-Rendu disease) is an autosomal dominant disorder causing multiple mucosal telangiectasias and recurrent epistaxis."
+      },
+      {
+        "pts": 30,
+        "q": "How does a inflatable double-balloon nasal catheter control both posterior and anterior epistaxis simultaneously?",
+        "options": [
+          "A) Posterior balloon (10 mL) occludes the choana; anterior balloon (30 mL) compresses the nasal cavity",
+          "B) Both balloons are inflated with 100 mL of hot water",
+          "C) Posterior balloon compresses the lacrimal sac; anterior balloon blocks the vestibule only",
+          "D) Balloons function by delivering liquid nitrogen freeze therapy"
+        ],
+        "correct": 0,
+        "hint": "Posterior bulb sits in nasopharynx; anterior bulb sits in nasal vault.",
+        "explanation": "Dual-balloon epistaxis catheters have a posterior balloon inflated with ~10 mL saline to seat against the choana and an anterior balloon inflated with ~30 mL to pack the nasal cavity."
+      },
+      {
+        "pts": 40,
+        "q": "A patient with refractory anterosuperior epistaxis above the level of the middle turbinate requires surgical ligation. Through which surgical approach are the anterior and posterior ethmoidal arteries exposed?",
+        "options": [
+          "A) Caldwell-Luc sublabial approach",
+          "B) External ethmoid (Lynch) incision medial to the inner canthus of the eye",
+          "C) Trans-antral approach through canine fossa",
+          "D) Intraoral soft palate incision"
+        ],
+        "correct": 1,
+        "hint": "Extranasal incision placed in the medial orbital wall region.",
+        "explanation": "Anterosuperior bleeding from ethmoidal vessels (internal carotid system) is controlled by exposing and ligating anterior and posterior ethmoidal arteries in the medial orbital wall via a Lynch incision."
+      },
+      {
+        "pts": 50,
+        "q": "What is the clinical definition and mechanism of 'vicarious menstruation' presenting as epistaxis?",
+        "options": [
+          "A) Epistaxis occurring as a result of nasal trauma during childbirth",
+          "B) Paroxysmal nasal bleeding occurring predictably at the time of monthly menstruation due to vascular response of nasal mucosa to hormonal fluctuations",
+          "C) Bleeding from the uterus during endoscopic sinus surgery",
+          "D) Epistaxis caused by systemic iron overload"
+        ],
+        "correct": 1,
+        "hint": "Nasal mucosa contains erectile tissue responsive to female sex hormones.",
+        "explanation": "Vicarious menstruation refers to extrauterine bleeding (most commonly epistaxis) occurring periodically during the time of normal menstruation due to nasal mucosal vascular response to hormonal changes."
+      }
+    ]
+  },
+  {
+    "topic": "Examination of the nose",
+    "name": "Examination of the nose",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which instrument is standardly used to perform anterior rhinoscopy in routine clinical practice?",
+        "options": [
+          "A) St. Clair Thompson mirror",
+          "B) Thudichum nasal speculum",
+          "C) Jobson Horne probe",
+          "D) Luc forceps"
+        ],
+        "correct": 1,
+        "hint": "A handheld metallic speculum with two U-shaped blades.",
+        "explanation": "Thudichum nasal speculum is the standard instrument used to retract the nostril during anterior rhinoscopy to inspect the vestibule, septum, and nasal cavity."
+      },
+      {
+        "pts": 20,
+        "q": "What simple bedside clinical test utilizes a cold polished metallic plate to assess bilateral nasal airway patency?",
+        "options": [
+          "A) Cottle's test",
+          "B) Glatzel's mirror (spatula) test",
+          "C) Rinne test",
+          "D) Caloric test"
+        ],
+        "correct": 1,
+        "hint": "Exhaled moisture condenses on the cold metal surface.",
+        "explanation": "Glatzel's mirror (cold spatula) test assesses nasal obstruction by measuring the area of moisture condensation exhaled from each nostril onto a cold metallic surface."
+      },
+      {
+        "pts": 30,
+        "q": "How is Cottle's test performed, and what positive finding indicates dynamic internal nasal valve collapse?",
+        "options": [
+          "A) Pressing the nasal tip downwards; positive if pain increases",
+          "B) Pulling the cheek laterally while the patient inspires; positive if nasal breathing improves",
+          "C) Irrigating warm water into the nostril; positive if coughing occurs",
+          "D) Spraying a vasoconstrictor into the meatus; positive if bleeding stops"
+        ],
+        "correct": 1,
+        "hint": "Lateral traction on the cheek opens the narrow nasal valve region.",
+        "explanation": "Cottle's test is performed by pulling the cheek laterally to open the internal nasal valve; improvement in nasal airway obstruction during inspiration constitutes a positive test."
+      },
+      {
+        "pts": 40,
+        "q": "During anterior rhinoscopy, which anatomical area on the anteroinferior cartilaginous nasal septum is routinely inspected as the primary source of anterior epistaxis?",
+        "options": [
+          "A) Woodruff's area",
+          "B) Little's area (Kiesselbach's plexus)",
+          "C) Sinus of Morgagni",
+          "D) Rathke's pouch"
+        ],
+        "correct": 1,
+        "hint": "Contains a plexus of four anastomosing mucosal arteries.",
+        "explanation": "Little's area situated on the anteroinferior nasal septum contains Kiesselbach's plexus and is the most common site of anterior epistaxis inspected on anterior rhinoscopy."
+      },
+      {
+        "pts": 50,
+        "q": "During diagnostic rigid nasal endoscopy, what anatomical structures are systematically inspected in the 'second pass' of the scope?",
+        "options": [
+          "A) Nasal floor and inferior meatus back to the choana",
+          "B) Middle meatus, uncinate process, ethmoid bulla, and sinus ostia",
+          "C) Sphenoethmoidal recess and superior meatus",
+          "D) External nasal vestibule and vibrissae only"
+        ],
+        "correct": 1,
+        "hint": "The scope passes between the middle turbinate and lateral nasal wall.",
+        "explanation": "In three-pass diagnostic nasal endoscopy, the second pass advances between the middle turbinate and septum into the middle meatus to evaluate the osteomeatal complex, uncinate process, and bulla."
+      }
+    ]
+  },
+  {
+    "topic": "Rhinosinusitis",
+    "name": "Rhinosinusitis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What duration of symptoms distinguishes chronic rhinosinusitis (CRS) from acute rhinosinusitis (ARS)?",
+        "options": [
+          "A) Symptoms lasting less than 7 days",
+          "B) Symptoms persisting for 12 weeks or longer without complete resolution",
+          "C) Symptoms lasting exactly 14 days",
+          "D) Symptoms occurring only in winter"
+        ],
+        "correct": 1,
+        "hint": "Acute is <12 weeks; chronic is defined by 12 weeks or more.",
+        "explanation": "Rhinosinusitis is classified as chronic when symptoms of sinonasal inflammation persist for 12 weeks or longer without complete resolution."
+      },
+      {
+        "pts": 20,
+        "q": "Which combination of clinical symptoms represents major criteria for diagnosing adult rhinosinusitis?",
+        "options": [
+          "A) Otalgia, fever, halitosis, and dental pain",
+          "B) Nasal obstruction/blockage, purulent anterior/posterior discharge, facial pain/pressure, and hyposmia/anosmia",
+          "C) Vertigo, tinnitus, double vision, and hoarseness",
+          "D) Epistaxis, hemoptysis, weight loss, and dysphagia"
+        ],
+        "correct": 1,
+        "hint": "Includes airway blockage, discharge, facial pressure, and reduced smell.",
+        "explanation": "Major diagnostic criteria for rhinosinusitis are facial pain/pressure, facial congestion/fullness, nasal obstruction, purulent nasal discharge/post-nasal drip, and hyposmia or anosmia."
+      },
+      {
+        "pts": 30,
+        "q": "According to Chandler's classification of orbital complications of rhinosinusitis, what stage is characterized by proptosis, ophthalmoplegia, and decreased vision due to pus collection within the orbit behind the orbital septum?",
+        "options": [
+          "A) Group I: Preseptal cellulitis",
+          "B) Group II: Orbital cellulitis",
+          "C) Group IV: Orbital abscess",
+          "D) Group V: Cavernous sinus thrombosis"
+        ],
+        "correct": 2,
+        "hint": "A discrete purulent collection inside the orbital periosteum.",
+        "explanation": "Chandler Group IV (Orbital Abscess) is a collection of pus within the orbital tissue causing severe proptosis, chemosis, ophthalmoplegia, and risk of visual loss."
+      },
+      {
+        "pts": 40,
+        "q": "What clinical entity presents as a doughy, tender swelling on the forehead due to osteomyelitis of the anterior wall of the frontal sinus following frontal sinusitis?",
+        "options": [
+          "A) Pott's puffy tumor",
+          "B) Thornwaldt's cyst",
+          "C) Bezold's abscess",
+          "D) Luc's abscess"
+        ],
+        "correct": 0,
+        "hint": "A subperiosteal abscess over necrotic frontal bone.",
+        "explanation": "Pott's puffy tumor is a subperiosteal abscess of the frontal bone associated with underlying osteomyelitis, complicating acute frontal sinusitis."
+      },
+      {
+        "pts": 50,
+        "q": "What is the primary physiological objective of Functional Endoscopic Sinus Surgery (FESS) in chronic rhinosinusitis?",
+        "options": [
+          "A) Complete radical exenteration of all sinus mucosa",
+          "B) Re-establishing natural ostial drainage and ventilation while preserving functioning sinus mucosa and mucociliary clearance",
+          "C) Obliterating the frontal and maxillary sinuses with fat grafts",
+          "D) Resecting the nasal septum and all three turbinates"
+        ],
+        "correct": 1,
+        "hint": "Focuses on restoring physiological drainage via the osteomeatal complex.",
+        "explanation": "FESS aims to restore physiological mucociliary clearance and sinus ventilation by removing targeted ostial obstruction in the osteomeatal complex while preserving normal mucosa."
+      }
+    ]
+  },
+  {
+    "topic": "Upper airway obstruction",
+    "name": "Upper airway obstruction",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common congenital anomaly of the larynx causing inspiratory stridor in infants?",
+        "options": [
+          "A) Congenital subglottic stenosis",
+          "B) Laryngomalacia (congenital laryngeal stridor)",
+          "C) Laryngeal web",
+          "D) Vocal cord paralysis"
+        ],
+        "correct": 1,
+        "hint": "Soft supraglottic structures collapse inward during inspiration.",
+        "explanation": "Laryngomalacia is the most common congenital laryngeal anomaly (accounting for 60% of cases), characterized by inward collapse of elongated epiglottis and aryepiglottic folds during inspiration."
+      },
+      {
+        "pts": 20,
+        "q": "How does the anatomical site of upper airway obstruction correspond to the phase of stridor heard on clinical examination?",
+        "options": [
+          "A) Supraglottic/glottic = Inspiratory stridor; Subglottic/tracheal = Expiratory or Biphasic stridor; Lower bronchial = Expiratory wheeze",
+          "B) Supraglottic = Expiratory stridor only",
+          "C) Tracheal = Pure inspiratory stridor only",
+          "D) All airway obstructions produce identical biphasic stridor"
+        ],
+        "correct": 0,
+        "hint": "Inspiration collapses flexible upper tissues; expiration compresses lower airways.",
+        "explanation": "Inspiratory stridor indicates supraglottic or glottic lesion; biphasic stridor indicates fixed subglottic or upper tracheal lesion; expiratory stridor/wheeze indicates tracheobronchial lesion."
+      },
+      {
+        "pts": 30,
+        "q": "A 4-year-old child presents with high fever, severe sore throat, drooling of saliva, tripod posture, and acute inspiratory stridor. What is the immediate priority in management?",
+        "options": [
+          "A) Perform immediate forceful oral examination with a wooden tongue depressor",
+          "B) Secure the airway in an operating room setting without provoking distress, avoiding oral examination in the ward",
+          "C) Send the child for an urgent upright chest X-ray alone",
+          "D) Prescribe oral cough syrup and send home"
+        ],
+        "correct": 1,
+        "hint": "Agitating the child with oral examination can precipitate total airway spasm.",
+        "explanation": "In acute epiglottitis, throat examination with a spatula can trigger fatal laryngospasm. The immediate priority is securing the airway under controlled operating theatre conditions."
+      },
+      {
+        "pts": 40,
+        "q": "In an emergency setting of complete upper airway obstruction where intubation is impossible, which anatomical membrane is incised for rapid emergency surgical airway access?",
+        "options": [
+          "A) Thyrohyoid membrane",
+          "B) Cricothyroid membrane (cricothyroidotomy)",
+          "C) Quadrangular membrane",
+          "D) Intertransverse fascia"
+        ],
+        "correct": 1,
+        "hint": "Located between the thyroid cartilage and cricoid cartilage.",
+        "explanation": "Emergency cricothyroidotomy involves incising the cricothyroid membrane located between the thyroid and cricoid cartilages to provide rapid airway access when intubation fails."
+      },
+      {
+        "pts": 50,
+        "q": "What is a recognized late structural complication of elective tracheostomy performed too high through the first tracheal ring or cricoid cartilage?",
+        "options": [
+          "A) Subglottic tracheal stenosis",
+          "B) Carotid body tumor",
+          "C) Lingual thyroid",
+          "D) Otosclerosis"
+        ],
+        "correct": 0,
+        "hint": "High tracheostomy damages the cricoid ring, leading to stricture.",
+        "explanation": "A high tracheostomy (damaging the first tracheal ring or cricoid cartilage) leads to perichondritis and subsequent subglottic tracheal stenosis."
+      }
+    ]
+  },
+  {
+    "topic": "Management of adenoid hypertrophy and tonsili",
+    "name": "Management of adenoid hypertrophy and tonsili",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "According to the Brodsky grading scale for palatine tonsillar hypertrophy, what grade corresponds to tonsils occupying 50% to 75% of the airway width between the anterior pillars?",
+        "options": [
+          "A) Grade 1",
+          "B) Grade 2",
+          "C) Grade 3",
+          "D) Grade 4"
+        ],
+        "correct": 2,
+        "hint": "Grade 1 is <25%, Grade 2 is 25-50%, Grade 4 is >75%.",
+        "explanation": "Brodsky Grade 3 indicates tonsils occupying 51% to 75% of the pharyngeal space between the anterior pillars."
+      },
+      {
+        "pts": 20,
+        "q": "What characteristic facial appearance ('adenoid facies') develops in children with long-standing severe adenoid hypertrophy?",
+        "options": [
+          "A) Moon face with facial flushing",
+          "B) Dull expression, open mouth breathing, prominent upper incisors, crowded teeth, hitch-up nose, and high arched palate",
+          "C) Asymmetrical cheek enlargement with proptosis",
+          "D) Micrognathia with webbed neck"
+        ],
+        "correct": 1,
+        "hint": "Result of chronic mouth breathing and altered facial skeleton growth.",
+        "explanation": "Chronic nasal obstruction from adenoid enlargement leads to adenoid facies: open mouth, elongated face, dull expression, high arched palate, crowded upper teeth, and pinched nostrils."
+      },
+      {
+        "pts": 30,
+        "q": "According to the Paradise criteria, what is the accepted frequency threshold of documented acute sore throat episodes for electing tonsillectomy?",
+        "options": [
+          "A) 1 episode per year for 5 years",
+          "B) 7 episodes in the past year, OR 5 episodes per year for 2 consecutive years, OR 3 episodes per year for 3 consecutive years",
+          "C) Any single episode of sore throat in a lifetime",
+          "D) 12 episodes in a single month"
+        ],
+        "correct": 1,
+        "hint": "Standardized criteria requiring specific annual frequencies.",
+        "explanation": "Paradise criteria for tonsillectomy require: 7 episodes in 1 year, or 5 episodes per year for 2 years, or 3 episodes per year for 3 years, documented with fever, lymphadenopathy, or positive culture."
+      },
+      {
+        "pts": 40,
+        "q": "A 22-year-old male presents with severe unilateral sore throat, trismus, hot potato voice, and uvular deviation to the opposite side. What is the definitive initial surgical procedure for this peritonsillar abscess (Quinsy)?",
+        "options": [
+          "A) Immediate emergency total laryngectomy",
+          "B) Needle aspiration or incision and drainage at the point of maximum bulge superior to the tonsil",
+          "C) Cortical mastoidectomy",
+          "D) Cold application to the outer neck without intervention"
+        ],
+        "correct": 1,
+        "hint": "Evacuation of pus at the anterior pillar intersection.",
+        "explanation": "Peritonsillar abscess (Quinsy) requires drainage by needle aspiration or formal incision and drainage at the point of maximum bulge (above the anterior pillar) along with parenteral antibiotics."
+      },
+      {
+        "pts": 50,
+        "q": "How is post-tonsillectomy hemorrhage classified based on timing, and what causes secondary hemorrhage occurring between post-operative days 5 and 10?",
+        "options": [
+          "A) Primary (<24 hours) due to vessel slip; Secondary (5-10 days) due to infection and premature sloughing of the fibrin membrane",
+          "B) Primary (>1 month); Secondary (<1 hour)",
+          "C) Primary due to hypertension; Secondary due to drug allergy",
+          "D) Both primary and secondary occur only during the operation"
+        ],
+        "correct": 0,
+        "hint": "Secondary bleeding occurs when the protective white fibrinous clot separates.",
+        "explanation": "Primary bleeding occurs within 24 hours of surgery (slippage of ligate/bleeder); secondary bleeding occurs between 5-10 days, caused by localized infection and premature separation of the fibrinous slough."
+      }
+    ]
+  },
+  {
+    "topic": "Nasopharyngeal malignancy",
+    "name": "Nasopharyngeal malignancy",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Where is the most common anatomical site of origin for Nasopharyngeal Carcinoma (NPC)?",
+        "options": [
+          "A) Soft palate anterior surface",
+          "B) Fossa of Rosenmüller (lateral pharyngeal recess)",
+          "C) Subglottic space",
+          "D) Anterior base of tongue"
+        ],
+        "correct": 1,
+        "hint": "A deep posterolateral recess situated above and behind the Eustachian tube cushion.",
+        "explanation": "The most common site of origin for nasopharyngeal carcinoma is the fossa of Rosenmüller (lateral pharyngeal recess) in the nasopharynx."
+      },
+      {
+        "pts": 20,
+        "q": "Which oncogenic virus is strongly linked to the etiology of WHO Type II and Type III non-keratinizing nasopharyngeal carcinomas?",
+        "options": [
+          "A) Human Papillomavirus type 16",
+          "B) Epstein-Barr Virus (EBV)",
+          "C) Hepatitis C virus",
+          "D) Human Immunodeficiency Virus"
+        ],
+        "correct": 1,
+        "hint": "Elevated IgA anti-VCA antibody titers are used for screening.",
+        "explanation": "Epstein-Barr Virus (EBV) has a strong etiologic association with non-keratinizing and undifferentiated nasopharyngeal carcinomas."
+      },
+      {
+        "pts": 30,
+        "q": "Which triad of clinical signs constitutes Trotter's Triad in advanced nasopharyngeal carcinoma?",
+        "options": [
+          "A) Epistaxis, anosmia, and proptosis",
+          "B) Conductive hearing loss, palatal paralysis (asymmetry), and neuralgia in the distribution of the trigeminal nerve (CN V2)",
+          "C) Stridor, hoarseness, and dysphagia",
+          "D) Vertigo, facial palsy, and tinnitus"
+        ],
+        "correct": 1,
+        "hint": "Caused by infiltration of Eustachian tube, levator veli palatini, and V2 nerve.",
+        "explanation": "Trotter's triad consists of: (1) Conductive hearing loss (Eustachian tube block), (2) Ipsilateral palatal immobility (levator palatini invasion), and (3) Temporoparietal neuralgia (CN V2 involvement)."
+      },
+      {
+        "pts": 40,
+        "q": "What is the standard primary treatment modality for locoregionally advanced WHO non-keratinizing nasopharyngeal carcinoma?",
+        "options": [
+          "A) Radical surgical resection of nasopharynx alone",
+          "B) Concurrent Chemoradiotherapy (CCRT)",
+          "C) High-dose oral antibiotics for 6 months",
+          "D) Observation without intervention"
+        ],
+        "correct": 1,
+        "hint": "Anatomical access makes surgery poor, but the tumor is highly radiosensitive.",
+        "explanation": "Because of surgical inaccessibility and high radiosensitivity, radiotherapy combined with concurrent chemotherapy (CCRT) is the primary definitive treatment for nasopharyngeal carcinoma."
+      },
+      {
+        "pts": 50,
+        "q": "A 15-year-old male presents with recurrent, unprovoked severe epistaxis, nasal obstruction, and a vascular mass in the posterior nasal vault. Why is preoperative incisional biopsy strictly contraindicated?",
+        "options": [
+          "A) It causes permanent anosmia",
+          "B) The lesion is a Juvenile Nasopharyngeal Angiofibroma (JNA); biopsy risks torrential, uncontrollable hemorrhage",
+          "C) It converts a benign tumor into carcinoma",
+          "D) It induces acute mastoiditis"
+        ],
+        "correct": 1,
+        "hint": "Composed of blood vessels lacking a muscular elastic layer.",
+        "explanation": "Juvenile Nasopharyngeal Angiofibroma (JNA) is a non-encapsulated hypervascular tumor in adolescent males; biopsy causes profuse, life-threatening hemorrhage and is strictly contraindicated."
+      }
+    ]
+  },
+  {
+    "topic": "New nasal-orbital-ethmoid fracture",
+    "name": "New nasal-orbital-ethmoid fracture",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What primary anatomical structure is disrupted in a true Naso-Orbital-Ethmoid (NOE) fracture?",
+        "options": [
+          "A) Mental foramen of mandible",
+          "B) Central non-weight-bearing bone segment of the medial orbital rim with attachment of the medial canthal tendon",
+          "C) Zygomatic arch alone",
+          "D) Stylomastoid foramen"
+        ],
+        "correct": 1,
+        "hint": "Involves the lacrimal bone/frontal process of maxilla where the medial palpebral ligament anchors.",
+        "explanation": "NOE fractures involve disruption of the central bony fragment of the medial orbital wall/rim that carries the attachment of the medial canthal tendon."
+      },
+      {
+        "pts": 20,
+        "q": "What physical clinical sign is pathognomonic for a displaced NOE fracture with bilateral medial canthal tendon disruption?",
+        "options": [
+          "A) Enophthalmos alone",
+          "B) Traumatic telecanthus (increased distance between medial canthi >35 mm while interpupillary distance is unchanged)",
+          "C) Hypertelorism",
+          "D) Exophthalmos with lid lag"
+        ],
+        "correct": 1,
+        "hint": "The inner corners of the eyes drift outwards laterally.",
+        "explanation": "Disruption of the medial canthal tendon causes traumatic telecanthus, where the intercanthal distance increases (normally 30–35 mm) while interpupillary distance remains constant."
+      },
+      {
+        "pts": 30,
+        "q": "In the Markowitz-Manson classification of NOE fractures, how is a Type II fracture defined?",
+        "options": [
+          "A) Single central fragment bearing the intact medial canthal tendon",
+          "B) Comminuted central fragment, but the medial canthal tendon remains attached to a usable bone segment",
+          "C) Complete severe comminution with avulsion of the medial canthal tendon off bone",
+          "D) Isolated crack of nasal bone without orbital involvement"
+        ],
+        "correct": 1,
+        "hint": "Central fragment is fragmented, but tendon remains anchored to a piece of bone.",
+        "explanation": "Markowitz-Manson Type II NOE fracture involves comminution of the central bony segment, but the medial canthal tendon remains attached to a large usable bone piece suitable for ORIF."
+      },
+      {
+        "pts": 40,
+        "q": "What bedside clinical maneuver ('bowstring test') evaluates the structural attachment of the medial canthal tendon in suspected facial trauma?",
+        "options": [
+          "A) Pulling the upper eyelid laterally while palpating the medial orbital rim for movement of the tendon",
+          "B) Asking the patient to look down while elevating the brow",
+          "C) Pressing the nasal tip upward toward the forehead",
+          "D) Tapping over the parotid gland"
+        ],
+        "correct": 0,
+        "hint": "Traction on the eyelid tensions the tendon against the bony margin.",
+        "explanation": "The bowstring test is performed by pulling the eyelid laterally; if the medial canthal tendon is intact, it becomes taut like a bowstring; laxity or mobility of bone fragment indicates NOE disruption."
+      },
+      {
+        "pts": 50,
+        "q": "What surgical technique is required to restore proper intercanthal distance and eyelid contour in a Type III NOE fracture with complete tendon avulsion?",
+        "options": [
+          "A) Simple external nasal splinting",
+          "B) Transnasal canthopexy (passing wire/suture across posterior-superior lacrimal crest to opposite orbital rim) and microplate fixation",
+          "C) Unilateral cheek taping",
+          "D) Submandibular gland excision"
+        ],
+        "correct": 1,
+        "hint": "Secures the tendon postero-superiorly across the nasal septum.",
+        "explanation": "Type III NOE fractures with tendon avulsion require transnasal canthopexy, anchoring the medial canthal tendon retro-lacrimally to the opposite medial orbital rim to restore telecanthus."
+      }
+    ]
+  },
+  {
+    "topic": "Polyposis",
+    "name": "Polyposis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What physical feature on anterior rhinoscopy distinguishes simple ethmoidal nasal polyps from an inverted papilloma?",
+        "options": [
+          "A) Simple polyps are bilateral, pale, translucent, smooth, and non-bleeding; Inverted papilloma is typically unilateral, firm, red/pink, and bleeds on touch",
+          "B) Simple polyps are always bony and painful",
+          "C) Inverted papillomas are blue and fluid-filled",
+          "D) Simple polyps only occur in newborns"
+        ],
+        "correct": 0,
+        "hint": "Consider color, translucency, symmetry, and bleeding tendency.",
+        "explanation": "Simple allergic/ethmoidal polyps are pale, translucent, soft, mobile, bilateral, and insensitive; inverted papilloma is typically unilateral, reddish, firm, lobulated, and prone to contact bleeding."
+      },
+      {
+        "pts": 20,
+        "q": "What predominant inflammatory cell type infiltrates the edematous stroma of allergic sinonasal polyps?",
+        "options": [
+          "A) Neutrophils",
+          "B) Eosinophils",
+          "C) Basophils",
+          "D) Macrophages"
+        ],
+        "correct": 1,
+        "hint": "Associated with IgE-mediated allergy and Th2 cytokine pathways.",
+        "explanation": "The histological stroma of allergic nasal polyps is characteristically highly edematous and densely infiltrated by eosinophils."
+      },
+      {
+        "pts": 30,
+        "q": "What key pathological change in the sinus mucosa leads to the formation of multiple ethmoidal polyps?",
+        "options": [
+          "A) Squamous metaplasia leading to bone hypertrophy",
+          "B) Chronic mucosal edema causing herniation and prolapse of submucosa through small ostia into the nasal cavity",
+          "C) Malignant necrosis of cartilage",
+          "D) Atrophy of nasal glands"
+        ],
+        "correct": 1,
+        "hint": "Fluid accumulation in the mucosal stroma leads to gravity-dependent sagging.",
+        "explanation": "Chronic inflammation causes persistent submucosal extracellular fluid edema; gravity and tissue compliance lead to prolapse of polypoid mucosal sacs into the meatus."
+      },
+      {
+        "pts": 40,
+        "q": "What is the recommended first-line medical therapy for reducing the size of Grade 1 or 2 ethmoidal polyposis and preventing recurrence?",
+        "options": [
+          "A) Topical intranasal corticosteroid sprays or flushes",
+          "B) Long-term systemic oral broad-spectrum antibiotics alone",
+          "C) Topical decongestant drops for 6 months continuously",
+          "D) Antifungal nasal creams"
+        ],
+        "correct": 0,
+        "hint": "Topical anti-inflammatory steroid therapy suppresses eosinophilic inflammation.",
+        "explanation": "Topical nasal corticosteroids are the mainstay of medical treatment for nasal polyposis, reducing inflammation, polyp size, and postoperative recurrence."
+      },
+      {
+        "pts": 50,
+        "q": "In a patient with extensive, recurrent sinonasal polyposis refractory to maximum medical therapy, what is the surgical gold standard procedure?",
+        "options": [
+          "A) Simple outpatient snare polypectomy alone",
+          "B) Functional Endoscopic Sinus Surgery (FESS) with complete polypectomy, ethmoidectomy, and enlargement of sinus ostia",
+          "C) External total rhinectomy",
+          "D) Sublabial Caldwell-Luc procedure only"
+        ],
+        "correct": 1,
+        "hint": "Re-establishes sinus drainage by clearing polyps and ethmoid partitions endoscopically.",
+        "explanation": "FESS (polypectomy combined with endoscopic anterior and posterior ethmoidectomy) is the surgical gold standard for refractory polyposis to restore sinus clearance and ventilation."
+      }
+    ]
+  },
+  {
+    "topic": "Vertigo sigridy plain",
+    "name": "Vertigo sigridy plain",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which clinical feature differentiates peripheral vestibular vertigo from central (brainstem/cerebellar) vertigo?",
+        "options": [
+          "A) Peripheral vertigo is accompanied by auditory symptoms (hearing loss/tinnitus) and visual fixation suppresses nystagmus",
+          "B) Peripheral vertigo has no nystagmus",
+          "C) Central vertigo is always cured by Epley maneuver",
+          "D) Central vertigo causes severe conductive hearing loss"
+        ],
+        "correct": 0,
+        "hint": "Visual fixation dampens peripheral nystagmus; inner ear signs accompany it.",
+        "explanation": "Peripheral vertigo is sudden, severe, associated with cochlear signs (hearing loss/tinnitus), and its associated horizontal/rotational nystagmus is suppressed by visual fixation."
+      },
+      {
+        "pts": 20,
+        "q": "What is the underlying pathophysiological mechanism of Benign Paroxysmal Positional Vertigo (BPPV) involving the posterior semicircular canal?",
+        "options": [
+          "A) Increased endolymph pressure stretching the membranous labyrinth",
+          "B) Canalithiasis: free-floating otoconia (calcium carbonate debris) displaced from the utricle into the posterior semicircular canal",
+          "C) Bacterial infection of the vestibular nerve",
+          "D) Demyelination of the medial longitudinal fasciculus"
+        ],
+        "correct": 1,
+        "hint": "Otoconia particles migrate into the fluid-filled semicircular duct.",
+        "explanation": "BPPV (canalithiasis) occurs when degenerative or post-traumatic otoconia detach from the utricular macula and float freely in the posterior semicircular canal duct."
+      },
+      {
+        "pts": 30,
+        "q": "During a positive Dix-Hallpike maneuver for posterior canal BPPV affecting the right ear, what characteristic pattern of nystagmus is observed when the patient is lowered to the head-hanging right position?",
+        "options": [
+          "A) Immediate pure vertical downbeating nystagmus without latency",
+          "B) Torsional (geotropic) and upbeat nystagmus with a latency of 2 to 5 seconds, lasting less than 60 seconds, and demonstrating fatigability on repeat testing",
+          "C) Continuous direction-changing horizontal nystagmus that never fatigues",
+          "D) Complete absence of eye movement"
+        ],
+        "correct": 1,
+        "hint": "Exhibits latency, transient crescendo-decrescendo duration, and fatigability.",
+        "explanation": "Dix-Hallpike test in posterior canal BPPV demonstrates: (1) latency period (2-5 sec), (2) torsional geotropic nystagmus beating towards the lower ear, (3) transient duration (<1 min), and (4) fatigability."
+      },
+      {
+        "pts": 40,
+        "q": "Which clinical triad classically characterizes Meniere's disease (Endolymphatic hydrops)?",
+        "options": [
+          "A) Sudden sensorineural loss, facial palsy, and otorrhea",
+          "B) Episodic vertigo (lasting minutes to hours), fluctuating low-frequency sensorineural hearing loss, and tinnitus with aural fullness",
+          "C) Conductive hearing loss, pulsating red drum, and tinnitus",
+          "D) Severe headache, proptosis, and diplopia"
+        ],
+        "correct": 1,
+        "hint": "Fluctuating hearing, ringing, and episodes of spinning.",
+        "explanation": "Meniere's disease is characterized by the classic triad/tetrad of: (1) episodic vertigo, (2) fluctuating low-frequency SNHL, (3) tinnitus, and (4) aural fullness."
+      },
+      {
+        "pts": 50,
+        "q": "What is the sequence of physical repositioning steps in the Epley maneuver used to treat right posterior canal BPPV?",
+        "options": [
+          "A) Head turned 45° left -> Lie flat -> Rapid head shake",
+          "B) Lie patient down with head turned 45° right (hanging) -> Turn head 90° to left (45° left) -> Roll patient onto left shoulder (head facing 45° down) -> Sit patient upright",
+          "C) Sit patient upright -> Flex neck forward 90° -> Lie prone",
+          "D) Irrigate ear with cold water -> Stand upright"
+        ],
+        "correct": 1,
+        "hint": "Moves otoconia around the posterior canal ring back into the utricle.",
+        "explanation": "Epley maneuver for right BPPV: (1) Head 45° right, lower to head-hanging; (2) Rotate head 90° to left (45° left); (3) Roll body onto left side (head turns another 90° facing downward); (4) Return to sitting position."
+      }
+    ]
+  },
+  {
+    "topic": "Vocal cord paralysis",
+    "name": "Vocal cord paralysis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most frequent iatrogenic cause of unilateral recurrent laryngeal nerve (RLN) paralysis?",
+        "options": [
+          "A) Tympanoplasty surgery",
+          "B) Thyroidectomy or neck surgery",
+          "C) Tonsillectomy",
+          "D) Endoscopic sinus surgery"
+        ],
+        "correct": 1,
+        "hint": "The nerve runs in close proximity to the inferior thyroid artery.",
+        "explanation": "Iatrogenic injury during thyroidectomy (or parathyroid/anterior cervical spine surgery) is the single most common cause of unilateral recurrent laryngeal nerve palsy."
+      },
+      {
+        "pts": 20,
+        "q": "In isolated unilateral recurrent laryngeal nerve (RLN) paralysis, in which anatomical position does the affected vocal cord rest?",
+        "options": [
+          "A) Paramedian position",
+          "B) Fully abducted lateral position",
+          "C) Cadaveric (intermediate) position",
+          "D) Retroverted position"
+        ],
+        "correct": 0,
+        "hint": "It lies close to the midline because cricothyroid (SLN) remains functional.",
+        "explanation": "In isolated RLN paralysis, intact cricothyroid muscle (supplied by external laryngeal nerve) adducts the vocal cord, keeping it in the paramedian position."
+      },
+      {
+        "pts": 30,
+        "q": "How does the clinical presentation of unilateral recurrent laryngeal nerve palsy contrast with bilateral recurrent laryngeal nerve palsy?",
+        "options": [
+          "A) Unilateral causes breathy hoarseness with normal airway; Bilateral causes severe dyspnea and inspiratory stridor with relatively preserved voice quality",
+          "B) Unilateral causes instant death; Bilateral causes no symptoms",
+          "C) Unilateral causes loss of taste; Bilateral causes loss of vision",
+          "D) Unilateral causes double vision; Bilateral causes dysphagia only"
+        ],
+        "correct": 0,
+        "hint": "One cord paralyzed leaves the airway open; both cords in paramedian position choke the glottis.",
+        "explanation": "Unilateral RLN palsy presents with hoarseness and breathy voice but good airway; bilateral RLN palsy causes both cords to lie in paramedian position, resulting in severe stridor/airway obstruction with good voice."
+      },
+      {
+        "pts": 40,
+        "q": "What does Semon's law state regarding the sequence of nerve fiber degeneration in progressive lesions of the recurrent laryngeal nerve?",
+        "options": [
+          "A) Adductor nerve fibers are destroyed before abductor fibers",
+          "B) Abductor fibers (supplying posterior cricoarytenoid) are damaged earlier than adductor fibers, causing the cord to move towards the midline",
+          "C) Sensory fibers degenerate last",
+          "D) All muscle fibers degenerate simultaneously within 1 second"
+        ],
+        "correct": 1,
+        "hint": "Posterior cricoarytenoid (abductor) is more vulnerable to injury.",
+        "explanation": "Semon's law states that in progressive lesions of the recurrent laryngeal nerve, abductor nerve fibers (supplying posterior cricoarytenoid) are damaged earlier than adductor fibers; hence the cord assumes a median/paramedian position."
+      },
+      {
+        "pts": 50,
+        "q": "What emergency surgical airway intervention is indicated for a patient presenting with acute bilateral abductor vocal cord paralysis and severe inspiratory stridor?",
+        "options": [
+          "A) Emergency tracheostomy",
+          "B) Endoscopic medialization thyroplasty",
+          "C) Excision of submandibular gland",
+          "D) Cortical mastoidectomy"
+        ],
+        "correct": 0,
+        "hint": "Secures an immediate airway below the obstructed glottis.",
+        "explanation": "Bilateral abductor vocal cord paralysis causes acute upper airway obstruction due to midline glottic stenosis; emergency tracheostomy is required to establish a safe airway before definitive surgical widening."
+      }
+    ]
+  }
+]
