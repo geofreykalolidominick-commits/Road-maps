@@ -1,0 +1,1848 @@
+[
+  {
+    "topic": "Eyeball",
+    "name": "Eyeball",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the approximate total volume of an adult human eyeball?",
+        "options": [
+          "A) 3.5 cc",
+          "B) 6.5 to 7.0 cc",
+          "C) 12.0 cc",
+          "D) 18.5 cc"
+        ],
+        "correct": 1,
+        "hint": "Consider the anatomical space occupied by the eyeball in a 30 cc orbital cavity.",
+        "explanation": "According to the sources, the volume of an adult eyeball is approximately 6.5 to 7.0 cc (occupying about one-fifth of the 30 cc orbital cavity)."
+      },
+      {
+        "pts": 20,
+        "q": "Which layer of the cornea constitutes approximately 90% of its total thickness and consists of regularly arranged collagen fibers?",
+        "options": [
+          "A) Epithelium",
+          "B) Bowman's membrane",
+          "C) Substantia propria (Stroma)",
+          "D) Descemet's membrane"
+        ],
+        "correct": 2,
+        "hint": "This middle structural layer is made up of keratocytes and collagen lamellae.",
+        "explanation": "The corneal stroma (substantia propria) accounts for 90% of the total corneal thickness and is composed of regularly arranged collagen lamellae."
+      },
+      {
+        "pts": 30,
+        "q": "What is the normal central depth of the anterior chamber in a healthy adult eye?",
+        "options": [
+          "A) 1.0 to 1.5 mm",
+          "B) 2.5 to 3.0 mm",
+          "C) 4.5 to 5.0 mm",
+          "D) 6.0 to 6.5 mm"
+        ],
+        "correct": 1,
+        "hint": "The depth is shallower in hypermetropes and elderly individuals, and deeper in myopes.",
+        "explanation": "The normal central depth of the anterior chamber is 2.5 to 3.0 mm, containing approximately 0.25 mL of aqueous humor."
+      },
+      {
+        "pts": 40,
+        "q": "At which anatomical location is the sclera thinnest?",
+        "options": [
+          "A) At the posterior pole surrounding the optic nerve",
+          "B) At the corneal limbus",
+          "C) At the insertion of the extraocular muscles",
+          "D) At the equator"
+        ],
+        "correct": 2,
+        "hint": "The thickness here drops to approximately 0.3 mm compared to 1.0 mm at the posterior pole.",
+        "explanation": "The sclera is thickest at the posterior pole (1.0 mm) and thinnest (0.3 mm) at the insertion of the extraocular muscles."
+      },
+      {
+        "pts": 50,
+        "q": "A patient undergoes fundus evaluation. Which sieve-like structure in the posterior sclera allows the axons of retinal ganglion cells to exit the eye?",
+        "options": [
+          "A) Canal of Schlemm",
+          "B) Lamina cribrosa",
+          "C) Trabecular meshwork",
+          "D) Pars plana"
+        ],
+        "correct": 1,
+        "hint": "It is the thinnest area of sclera pierced by optic nerve fibers.",
+        "explanation": "The lamina cribrosa is the thin, sieve-like region of the posterior sclera through which the optic nerve fibers pierce the fibrous tunic."
+      }
+    ]
+  },
+  {
+    "topic": "Orbital spaces",
+    "name": "Orbital spaces",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the average total volume of the bony orbital cavity in an adult?",
+        "options": [
+          "A) 15 cc",
+          "B) 30 cc",
+          "C) 45 cc",
+          "D) 60 cc"
+        ],
+        "correct": 1,
+        "hint": "The eyeball occupies about one-fifth of this total volume.",
+        "explanation": "The sources state that the average volume of the adult pyramidal orbital cavity is approximately 30 cc."
+      },
+      {
+        "pts": 20,
+        "q": "Which surgical space of the orbit is situated between the orbital periosteum (periorbita) and the bony walls?",
+        "options": [
+          "A) Central space (muscle cone)",
+          "B) Peripheral orbital space",
+          "C) Subperiosteal space",
+          "D) Tenon's space"
+        ],
+        "correct": 2,
+        "hint": "Subperiosteal abscesses secondary to ethmoiditis accumulate in this potential space.",
+        "explanation": "The subperiosteal space lies directly between the bony orbital walls and the overlying periosteum (periorbita)."
+      },
+      {
+        "pts": 30,
+        "q": "Which paper-thin bone forms the majority of the medial orbital wall and frequently permits spread of sinus infection into the orbit?",
+        "options": [
+          "A) Greater wing of the sphenoid",
+          "B) Lamina papyracea of the ethmoid bone",
+          "C) Zygomatic bone",
+          "D) Orbital plate of the maxilla"
+        ],
+        "correct": 1,
+        "hint": "Its name reflects its paper-thin structure perforated by nerve and vascular foramina.",
+        "explanation": "The lamina papyracea of the ethmoid bone forms the delicate medial wall; its thinness facilitates the extension of ethmoid sinusitis into the orbit."
+      },
+      {
+        "pts": 40,
+        "q": "Which major vascular structure passes through the optic canal alongside the optic nerve?",
+        "options": [
+          "A) Superior ophthalmic vein",
+          "B) Ophthalmic artery",
+          "C) Maxillary artery",
+          "D) Central retinal vein"
+        ],
+        "correct": 1,
+        "hint": "It arises from the internal carotid artery as its first major intracranial branch.",
+        "explanation": "The optic canal (located in the lesser wing of the sphenoid) transmits the optic nerve, the ophthalmic artery, and sympathetic nerve fibers."
+      },
+      {
+        "pts": 50,
+        "q": "The central surgical space (muscle cone) of the orbit is enclosed by which structures?",
+        "options": [
+          "A) Tenon's capsule and the sclera",
+          "B) The four rectus muscles and their intermuscular septa",
+          "C) The periorbita and the orbital roof",
+          "D) The levator palpebrae superioris and superior oblique"
+        ],
+        "correct": 1,
+        "hint": "It forms a retrobulbar cone behind the globe containing the optic nerve and ciliary ganglion.",
+        "explanation": "The central space or muscle cone is a cone-shaped retrobulbar space delineated and enclosed by the four rectus muscles and intermuscular membranes."
+      }
+    ]
+  },
+  {
+    "topic": "Eyelids",
+    "name": "Eyelids",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which muscle is primarily responsible for closure of the palpebral fissure and is innervated by the 7th cranial (facial) nerve?",
+        "options": [
+          "A) Levator palpebrae superioris",
+          "B) Orbicularis oculi",
+          "C) Müller's muscle",
+          "D) Superior rectus"
+        ],
+        "correct": 1,
+        "hint": "Weakness of this muscle in facial palsy leads to lagophthalmos.",
+        "explanation": "The orbicularis oculi muscle closes the eyelids and is supplied by the motor branches of the 7th cranial (facial) nerve."
+      },
+      {
+        "pts": 20,
+        "q": "What type of modified glands are the Meibomian glands embedded vertically within the tarsal plates?",
+        "options": [
+          "A) Apocrine sweat glands",
+          "B) Sebaceous glands",
+          "C) Serous lacrimal glands",
+          "D) Mucous goblet glands"
+        ],
+        "correct": 1,
+        "hint": "They secrete the outer lipid layer of the tear film.",
+        "explanation": "Meibomian glands are modified sebaceous glands (about 20–30 in each lid) embedded in the tarsal plates that open onto the lid margin."
+      },
+      {
+        "pts": 30,
+        "q": "Which landmark on the eyelid margin serves as the surgical boundary between the anterior and posterior lamellae?",
+        "options": [
+          "A) Mucocutaneous junction",
+          "B) Grey line",
+          "C) Anterior lash line",
+          "D) Lacrimal punctum"
+        ],
+        "correct": 1,
+        "hint": "It represents the avascular plane between the orbicularis muscle and the tarsal plate.",
+        "explanation": "The grey line marks the boundary between the anterior lamella (skin and orbicularis) and posterior lamella (tarsus and conjunctiva)."
+      },
+      {
+        "pts": 40,
+        "q": "The glands of Moll located at the eyelid margin are modified forms of which gland type?",
+        "options": [
+          "A) Sebaceous glands",
+          "B) Sweat glands",
+          "C) Accessory lacrimal glands",
+          "D) Serous salivary glands"
+        ],
+        "correct": 1,
+        "hint": "They open into eyelash follicles or directly onto the margin between lashes.",
+        "explanation": "The glands of Moll are modified sweat glands (apocrine) that open into lash follicles or directly onto the lid margin."
+      },
+      {
+        "pts": 50,
+        "q": "A patient presents with mild upper eyelid ptosis and ipsilateral miosis due to Horner's syndrome. Dysfunction of which muscle causes this ptosis?",
+        "options": [
+          "A) Orbicularis oculi",
+          "B) Levator palpebrae superioris",
+          "C) Müller's muscle (superior tarsal muscle)",
+          "D) Superior rectus"
+        ],
+        "correct": 2,
+        "hint": "This smooth muscle receives sympathetic innervation.",
+        "explanation": "Müller's muscle is a smooth muscle innervated by cervical sympathetic fibers; loss of sympathetic tone causes mild ptosis."
+      }
+    ]
+  },
+  {
+    "topic": "Blood Supply of the eye",
+    "name": "Blood Supply of the eye",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "The primary arterial supply to the eyeball and orbital structures originates from which main artery?",
+        "options": [
+          "A) External carotid artery",
+          "B) Ophthalmic artery",
+          "C) Facial artery",
+          "D) Superficial temporal artery"
+        ],
+        "correct": 1,
+        "hint": "It is the first major branch of the internal carotid artery.",
+        "explanation": "The ophthalmic artery, a branch of the internal carotid artery, provides the main arterial supply to the eye and orbit."
+      },
+      {
+        "pts": 20,
+        "q": "Approximately how many short posterior ciliary arteries arise from the ophthalmic artery to supply the posterior sclera, choroid, and optic disc?",
+        "options": [
+          "A) 2",
+          "B) 7",
+          "C) 20",
+          "D) 40"
+        ],
+        "correct": 2,
+        "hint": "They form a ring of branches around the optic nerve entry.",
+        "explanation": "The short posterior ciliary arteries (approximately 20 in number) pierce the sclera around the optic nerve to supply the choroid and optic nerve head."
+      },
+      {
+        "pts": 30,
+        "q": "Which vessel is an end-artery that pierces the optic nerve meninges 8–12 mm behind the globe to supply the inner layers of the retina?",
+        "options": [
+          "A) Long posterior ciliary artery",
+          "B) Central retinal artery",
+          "C) Anterior ciliary artery",
+          "D) Infraorbital artery"
+        ],
+        "correct": 1,
+        "hint": "Occlusion of this vessel leads to inner retinal infarction and a cherry-red spot.",
+        "explanation": "The central retinal artery enters the optic nerve approximately 8 to 12 mm behind the globe and is an end-artery supplying the inner 2/3 of the retina."
+      },
+      {
+        "pts": 40,
+        "q": "The major arterial circle of the iris (circulus arteriosus major) is formed near the root of the iris by the anastomosis of which arteries?",
+        "options": [
+          "A) Short posterior ciliary arteries and central retinal artery",
+          "B) Two long posterior ciliary arteries and anterior ciliary arteries",
+          "C) Anterior conjunctival arteries and lacrimal artery",
+          "D) Short posterior ciliary arteries and vortex veins"
+        ],
+        "correct": 1,
+        "hint": "Two long posterior arteries combine with branches from rectus muscle insertions.",
+        "explanation": "The major arterial circle of the iris located in the ciliary body is formed by the two long posterior ciliary arteries anastomosing with the anterior ciliary arteries."
+      },
+      {
+        "pts": 50,
+        "q": "Venous drainage from the choroid and middle vascular coat exits the sclera 4 mm behind the equator through which primary veins?",
+        "options": [
+          "A) Central retinal vein",
+          "B) Four vortex veins (vena vorticosae)",
+          "C) Anterior ciliary veins",
+          "D) Angular veins"
+        ],
+        "correct": 1,
+        "hint": "These four large venous trunks pierce the sclera obliquely.",
+        "explanation": "The four vortex veins (vena vorticosae) drain the uveal tract and exit through the sclera approximately 4 mm behind the equator."
+      }
+    ]
+  },
+  {
+    "topic": "Epiphora",
+    "name": "Epiphora",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the clinical distinction between epiphora and hyperlacrimation?",
+        "options": [
+          "A) Epiphora is excess tear production; hyperlacrimation is mechanical blockage",
+          "B) Epiphora is tear overflow due to defective lacrimal drainage or pump failure; hyperlacrimation is excessive tear secretion",
+          "C) Epiphora occurs only in dry eyes; hyperlacrimation occurs only in glaucoma",
+          "D) Epiphora refers exclusively to congenital lacrimal tumors"
+        ],
+        "correct": 1,
+        "hint": "One is an outflow failure, whereas the other is overproduction by the lacrimal gland.",
+        "explanation": "Epiphora is tear overflow resulting from impaired lacrimal drainage or lacrimal pump failure, whereas hyperlacrimation is primary or reflex overproduction of tears."
+      },
+      {
+        "pts": 20,
+        "q": "What is the most common site of congenital nasolacrimal duct obstruction in infants?",
+        "options": [
+          "A) Upper lacrimal punctum",
+          "B) Common canaliculus",
+          "C) Lower end of the nasolacrimal duct at the valve of Hasner",
+          "D) Fundus of the lacrimal sac"
+        ],
+        "correct": 2,
+        "hint": "Delayed canalization at the nasal mucosal opening causes congenital dacryocystitis.",
+        "explanation": "Congenital nasolacrimal duct obstruction is most commonly caused by non-canalization or a membranous occlusion at its lower end near the valve of Hasner."
+      },
+      {
+        "pts": 30,
+        "q": "In Jones primary dye test (Jones I), recovery of fluorescein from the inferior meatus of the nose after 5 minutes indicates:",
+        "options": [
+          "A) Complete physical obstruction of the nasolacrimal duct",
+          "B) Patent lacrimal drainage system (epiphora due to hypersecretion)",
+          "C) Lacrimal pump failure",
+          "D) Canalicular stenosis"
+        ],
+        "correct": 1,
+        "hint": "A positive test confirms that dye passed through the entire lacrimal pathway normally.",
+        "explanation": "A positive Jones I test (dye recovered from the nose) demonstrates functional patency of the lacrimal system, confirming hypersecretion as the cause of watering."
+      },
+      {
+        "pts": 40,
+        "q": "Which diagnostic investigation utilizes a radioisotope tracer (such as technetium-99m) to evaluate tear flow under physiological conditions?",
+        "options": [
+          "A) Contrast dacryocystography (DCG)",
+          "B) Radionucleotide dacryoscintigraphy",
+          "C) Fluorescein clearance test",
+          "D) Probing and syringing"
+        ],
+        "correct": 1,
+        "hint": "It assesses physiological drainage without forceful catheterization.",
+        "explanation": "Nuclear lacrimal scintigraphy (dacryoscintigraphy) assesses tear drainage under non-invasive, physiological conditions to detect functional blocks."
+      },
+      {
+        "pts": 50,
+        "q": "A adult patient with chronic dacryocystitis and a distended mucocele undergoes surgery to anastomose the lacrimal sac to the nasal mucosa. What is this procedure called?",
+        "options": [
+          "A) Dacryocystectomy (DCT)",
+          "B) Dacryocystorhinostomy (DCR)",
+          "C) Canaliculotomy",
+          "D) Evisceration"
+        ],
+        "correct": 1,
+        "hint": "It restores permanent drainage into the middle meatus.",
+        "explanation": "Dacryocystorhinostomy (DCR) establishes a permanent drainage pathway by anastomosing the lacrimal sac directly with the mucous membrane of the middle nasal meatus."
+      }
+    ]
+  },
+  {
+    "topic": "Needle and Suture",
+    "name": "Needle and Suture",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which synthetic monofilament suture material (commonly 10-0) is standard for closing corneal incisions and scleral flaps?",
+        "options": [
+          "A) Chromic catgut",
+          "B) Monofilament nylon (polyamide)",
+          "C) Silk",
+          "D) Plain gut"
+        ],
+        "correct": 1,
+        "hint": "It is a non-absorbable fine synthetic polymer that produces minimal tissue reaction.",
+        "explanation": "Monofilament 10-0 nylon is widely used in ophthalmic microsurgery for secure, fine closure of corneal and scleral wounds."
+      },
+      {
+        "pts": 20,
+        "q": "Polyglactin 910 is known commercially by what name, and what is its absorption profile?",
+        "options": [
+          "A) Nylon; non-absorbable",
+          "B) Vicryl; synthetic absorbable",
+          "C) Prolene; non-absorbable",
+          "D) Silk; non-absorbable"
+        ],
+        "correct": 1,
+        "hint": "It is commonly used for conjunctival closure and pediatric strabismus surgery.",
+        "explanation": "Polyglactin 910 is commercially known as Vicryl; it is a braided synthetic absorbable suture."
+      },
+      {
+        "pts": 30,
+        "q": "Which surgical needle profile features side-cutting edges designed to pass horizontally through corneal or scleral lamellae without inadvertent depth penetration?",
+        "options": [
+          "A) Reverse cutting needle",
+          "B) Spatulated needle",
+          "C) Round taper-point needle",
+          "D) Taper-cut needle"
+        ],
+        "correct": 1,
+        "hint": "Its flat top and bottom prevent cutting deeper or shallower tissues during lamellar passes.",
+        "explanation": "Spatulated (side-cutting) needles have flat upper and lower surfaces, enabling safe pass of sutures through lamellar tissue planes without perforation."
+      },
+      {
+        "pts": 40,
+        "q": "What standard size of monofilament nylon suture is routinely selected for microvascular and microcorneal wound closure?",
+        "options": [
+          "A) 4-0",
+          "B) 6-0",
+          "C) 10-0",
+          "D) 2-0"
+        ],
+        "correct": 2,
+        "hint": "It requires high magnification on an operating microscope to manipulate.",
+        "explanation": "10-0 monofilament nylon (approximately 22 microns in diameter) is the standard suture size for corneal and anterior segment microsurgery."
+      },
+      {
+        "pts": 50,
+        "q": "Which curved, bevel-up surgical knife is designed specifically to split scleral and corneal tissues to construct a self-sealing tunnel incision in manual SICS?",
+        "options": [
+          "A) Keratome",
+          "B) Crescent knife",
+          "C) 15° side port entry blade",
+          "D) Cystitome"
+        ],
+        "correct": 1,
+        "hint": "It has a blunt round tip with cut-splitting action along its curved lateral edges.",
+        "explanation": "The crescent knife features a rounded tip and side-splitting edges used to dissect a uniform scleral-corneal tunnel incision."
+      }
+    ]
+  },
+  {
+    "topic": "Ophthalmoscopy",
+    "name": "Ophthalmoscopy",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What type of image is produced during direct ophthalmoscopy in an emmetropic eye?",
+        "options": [
+          "A) Real, inverted, and magnified 5 times",
+          "B) Virtual, erect, and magnified approximately 15 times",
+          "C) Real, erect, and unmagnified",
+          "D) Virtual, inverted, and reduced"
+        ],
+        "correct": 1,
+        "hint": "The image is erect and provides detailed magnification of the central fundus.",
+        "explanation": "Direct ophthalmoscopy forms a virtual, erect, and highly magnified (approx. 15x in emmetropes) image of the fundus."
+      },
+      {
+        "pts": 20,
+        "q": "In head-mounted binocular indirect ophthalmoscopy (BIO) using a +20 D lens, what are the primary features of the observed image?",
+        "options": [
+          "A) Real, inverted, stereoscopic, and magnified about 3 times",
+          "B) Virtual, erect, non-stereoscopic, and magnified 15 times",
+          "C) Real, erect, and magnified 20 times",
+          "D) Virtual, inverted, and reduced"
+        ],
+        "correct": 0,
+        "hint": "The condensing lens projects an image suspended in the air between the lens and observer.",
+        "explanation": "Indirect ophthalmoscopy yields a real, inverted, laterally reversed, stereoscopic image with lower magnification (~3x with a +20 D lens) and a wider field of view."
+      },
+      {
+        "pts": 30,
+        "q": "Distant direct ophthalmoscopy is typically performed at what working distance from the patient to detect opacities in the ocular media?",
+        "options": [
+          "A) 3.5 cm",
+          "B) 20 to 25 cm",
+          "C) 1 meter",
+          "D) 6 meters"
+        ],
+        "correct": 1,
+        "hint": "It utilizes parallactic displacement to localize media opacities in front of or behind the pupil.",
+        "explanation": "Distant direct ophthalmoscopy is conducted at 20–25 cm (or 22 cm) to observe the red reflex and assess opacities in the cornea, aqueous, lens, or vitreous."
+      },
+      {
+        "pts": 40,
+        "q": "How does an uncorrected myopic refractive error in a patient affect fundus image magnification during direct ophthalmoscopy?",
+        "options": [
+          "A) Image magnification is less than in emmetropia",
+          "B) Image magnification is greater than in emmetropia",
+          "C) Magnification is unaffected by refractive error",
+          "D) No image can be focused"
+        ],
+        "correct": 1,
+        "hint": "High axial myopia acts like a stronger magnifier in the direct optical pathway.",
+        "explanation": "In myopic eyes, the magnification of the direct ophthalmoscopic fundus image is greater than 15x (whereas in hypermetropia it is less)."
+      },
+      {
+        "pts": 50,
+        "q": "Which examination technique, when combined with scleral indentation (depression), allows clear visualization of the extreme retinal periphery and pars plana?",
+        "options": [
+          "A) Direct ophthalmoscopy with a small aperture",
+          "B) Binocular indirect ophthalmoscopy (BIO)",
+          "C) Distant direct ophthalmoscopy",
+          "D) Retinoscopy"
+        ],
+        "correct": 1,
+        "hint": "Scleral depression brings the anterior retina into the wide-field view of this instrument.",
+        "explanation": "Binocular indirect ophthalmoscopy (BIO) with scleral indentation enables complete visualization of the peripheral retina, ora serrata, and pars plana."
+      }
+    ]
+  },
+  {
+    "topic": "Ocular emergencies",
+    "name": "Ocular emergencies",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the mandatory first step in managing any chemical (acid or alkali) injury to the eye?",
+        "options": [
+          "A) Application of topical steroid ointment",
+          "B) Immediate copious irrigation with clean water or saline for 15–30 minutes",
+          "C) Applying a tight pressure patch",
+          "D) Instillation of pilocarpine eye drops"
+        ],
+        "correct": 1,
+        "hint": "Irrigation must begin immediately at the site of exposure to restore normal ocular pH.",
+        "explanation": "Immediate, continuous, copious ocular irrigation for at least 15 to 30 minutes is the paramount emergency treatment for chemical burns."
+      },
+      {
+        "pts": 20,
+        "q": "A patient presents with sudden, catastrophic, painless vision loss. Ophthalmoscopy reveals a pale, edematous retina with a prominent 'cherry-red spot' at the fovea. What is the diagnosis?",
+        "options": [
+          "A) Central retinal vein occlusion",
+          "B) Central retinal artery occlusion",
+          "C) Acute congestive glaucoma",
+          "D) Rhegmatogenous retinal detachment"
+        ],
+        "correct": 1,
+        "hint": "Ischemia of the inner retina causes opacification, sparing the thin choroid-backed foveola.",
+        "explanation": "Central retinal artery occlusion (CRAO) causes sudden painless visual loss, inner retinal ischemic edema, and a classic foveal 'cherry-red spot'."
+      },
+      {
+        "pts": 30,
+        "q": "Which clinical presentation is pathognomonic for an acute attack of primary angle-closure glaucoma?",
+        "options": [
+          "A) Painless gradual visual loss with a normal IOP and clear cornea",
+          "B) Severe ocular pain, circumcorneal injection, steamy/cloudy cornea, fixed mid-dilated pupil, and markedly elevated IOP",
+          "C) Normal IOP, wide open angle, and bilateral arcuate scotomas",
+          "D) Profuse purulent discharge with a normal pupil"
+        ],
+        "correct": 1,
+        "hint": "The globe feels stony hard on digital palpation during an acute spike in pressure.",
+        "explanation": "Acute angle-closure glaucoma presents as a painful red eye, corneal edema, fixed mid-dilated pupil, severe headache/nausea, and extremely elevated IOP."
+      },
+      {
+        "pts": 40,
+        "q": "Why do alkali chemical burns generally cause far more severe, progressive intraocular damage than acid burns?",
+        "options": [
+          "A) Acids rapidly dissolve stromal lipids and enter the anterior chamber",
+          "B) Alkalis cause saponification of cell membrane lipids and cell lysis, penetrating deeply into tissues",
+          "C) Acids cause immediate full-thickness scleral melting",
+          "D) Alkalis coagulate superficial surface proteins, creating a barrier to deep penetration"
+        ],
+        "correct": 1,
+        "hint": "Acids coagulate surface proteins to limit penetration, whereas alkalis break down cell barriers.",
+        "explanation": "Alkalis cause saponification of lipids and disrupt cell membranes, allowing rapid and deep penetration into the anterior segment."
+      },
+      {
+        "pts": 50,
+        "q": "A patient with traumatic total hyphaema develops an IOP of 52 mmHg that fails to respond to medical management over 48 hours. What is the primary indication for surgical blood evacuation?",
+        "options": [
+          "A) Prevention of corneal blood staining and optic nerve atrophy",
+          "B) Correction of traumatic aphakia",
+          "C) Prevention of sympathetic ophthalmia",
+          "D) Immediate repair of a scleral rupture"
+        ],
+        "correct": 0,
+        "hint": "Hemoglobin breakdown products forced into the corneal stroma cause permanent discoloration.",
+        "explanation": "Surgical anterior chamber paracentesis/evacuation is indicated for sustained IOP >50 mmHg to prevent irreversible corneal blood staining and optic atrophy."
+      }
+    ]
+  },
+  {
+    "topic": "Orbital cellulitis",
+    "name": "Orbital cellulitis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common underlying cause and source of infection leading to bacterial orbital cellulitis, particularly in children?",
+        "options": [
+          "A) Dental caries of the lower jaw",
+          "B) Ethmoid sinusitis extending through the lamina papyracea",
+          "C) Otitis media",
+          "D) Acute dacryoadenitis"
+        ],
+        "correct": 1,
+        "hint": "Infection spreads from the adjacent paranasal sinus across a paper-thin bone wall.",
+        "explanation": "Ethmoid sinusitis is the single most common cause of bacterial orbital cellulitis, spreading directly across the thin lamina papyracea."
+      },
+      {
+        "pts": 20,
+        "q": "Which clinical findings reliably distinguish post-septal orbital cellulitis from preseptal cellulitis?",
+        "options": [
+          "A) Eyelid erythema and localized swelling",
+          "B) Proptosis, painful limitation of ocular movements (ophthalmoplegia), and impaired visual acuity or pupillary reflexes",
+          "C) Mild epiphora and conjunctival hyperemia without proptosis",
+          "D) Purulent discharge from the punctum alone"
+        ],
+        "correct": 1,
+        "hint": "Preseptal infection spares intraorbital contents, preserving motility and vision.",
+        "explanation": "Orbital cellulitis involves tissues posterior to the septum, producing proptosis, painful ophthalmoplegia, chemosis, and potential optic nerve compromise."
+      },
+      {
+        "pts": 30,
+        "q": "Which clinical sign strongly indicates intracranial extension of orbital cellulitis into cavernous sinus thrombosis?",
+        "options": [
+          "A) Clear watery rhinorrhea",
+          "B) Pitting edema over the mastoid process and transference of symptoms to the contralateral eye",
+          "C) Isolated localized chalazion formation",
+          "D) Keratic precipitates on the endothelium"
+        ],
+        "correct": 1,
+        "hint": "Retroauricular edema occurs due to venous stasis in the emissary veins.",
+        "explanation": "Edema over the mastoid process (behind the ear) and bilateral/opposite lateral rectus involvement are pathognomonic of cavernous sinus thrombosis."
+      },
+      {
+        "pts": 40,
+        "q": "Which classification system categorizes orbital complications of paranasal sinus disease into 5 progressive types (I to V)?",
+        "options": [
+          "A) Roper-Hall classification",
+          "B) Chandler-Hubert classification",
+          "C) ETDRS staging",
+          "D) Duke-Elder scale"
+        ],
+        "correct": 1,
+        "hint": "Type I is preseptal cellulitis and Type V is cavernous sinus thrombosis.",
+        "explanation": "The Chandler-Hubert classification categorizes sinus-related orbital infections from Type I (preseptal) to Type V (cavernous sinus thrombosis)."
+      },
+      {
+        "pts": 50,
+        "q": "A child with orbital cellulitis demonstrates decreasing visual acuity and a relative afferent pupillary defect. What emergency management is indicated?",
+        "options": [
+          "A) Outpatient oral amoxicillin and follow-up in one week",
+          "B) Emergency hospital admission, high-resolution contrast CT of orbit/sinuses, intravenous broad-spectrum antibiotics, and consideration of surgical drainage",
+          "C) Immediate enucleation of the globe",
+          "D) Topical antibiotic drops alone"
+        ],
+        "correct": 1,
+        "hint": "Optic nerve compression requires immediate parenteral therapy and surgical decompression if unresponsive.",
+        "explanation": "Impending optic neuropathy requires urgent inpatient admission, high-dose IV antibiotics, urgent CT imaging of orbits and sinuses, and early surgical drainage if an abscess or optic compression is present."
+      }
+    ]
+  },
+  {
+    "topic": "refrctive errors",
+    "name": "refrctive errors",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which type of optical lens is prescribed to correct simple myopia?",
+        "options": [
+          "A) Cylindrical convex lens",
+          "B) Spherical concave (minus) lens",
+          "C) Spherical convex (plus) lens",
+          "D) Prismatic lens"
+        ],
+        "correct": 1,
+        "hint": "Myopia requires diverging parallel rays so they focus on the retina rather than in front of it.",
+        "explanation": "Myopia is corrected by prescribing concave spherical lenses, which diverge light rays before they enter the eye."
+      },
+      {
+        "pts": 20,
+        "q": "During retinoscopy using a plane mirror at a distance of 1 meter, what refractive state is indicated when no movement of the red reflex is observed?",
+        "options": [
+          "A) Emmetropia",
+          "B) Hypermetropia of +1.0 D",
+          "C) Myopia of exactly -1.0 D",
+          "D) Myopia of greater than -3.0 D"
+        ],
+        "correct": 2,
+        "hint": "The neutral point of retinoscopy at 1 meter corresponds to this specific dioptric value.",
+        "explanation": "At a 1-meter working distance with a plane mirror retinoscope, neutralization (no movement) occurs when the patient has -1.0 D of myopia."
+      },
+      {
+        "pts": 30,
+        "q": "Which refractive surgical procedure creates a hinged corneal flap using a microkeratome or femtosecond laser prior to excimer laser stromal ablation?",
+        "options": [
+          "A) Radial keratotomy (RK)",
+          "B) Photorefractive keratectomy (PRK)",
+          "C) Laser-assisted in situ keratomileusis (LASIK)",
+          "D) Epikeratophakia"
+        ],
+        "correct": 2,
+        "hint": "It creates a superficial corneal flap to minimize post-operative corneal haze and pain.",
+        "explanation": "LASIK involves creating a hinged corneal flap before using the excimer laser to ablate stromal tissue."
+      },
+      {
+        "pts": 40,
+        "q": "A 45-year-old patient complains of gradual difficulty reading fine print up close, requiring reading materials to be held at arm's length. What is the physiological mechanism behind this condition?",
+        "options": [
+          "A) Progressive elongation of the axial length of the eyeball",
+          "B) Age-related loss of lens elasticity and weakness of ciliary muscle accommodation",
+          "C) Irregular curvature changes in the anterior cornea",
+          "D) Increased hydration of the crystalline lens cortex"
+        ],
+        "correct": 1,
+        "hint": "Presbyopia is a physiological decline in accommodative amplitude.",
+        "explanation": "Presbyopia results from age-related loss of elasticity of the crystalline lens capsule and sclerosis of the lens stroma, along with weakening of ciliary muscle power."
+      },
+      {
+        "pts": 50,
+        "q": "A high myopic patient presents with a dark circular spot at the macula due to intrachoroidal hemorrhage and pigment proliferation. What is this classic retinal sign called?",
+        "options": [
+          "A) Roth spot",
+          "B) Foster-Fuchs spot (fleck)",
+          "C) Elschnig spot",
+          "D) Dalen-Fuchs nodule"
+        ],
+        "correct": 1,
+        "hint": "It is a dark pigmented macular lesion arising from subretinal hemorrhage in degenerative myopia.",
+        "explanation": "Foster-Fuchs spot is a dark, circular pigmented lesion at the macula caused by intrachoroidal hemorrhage or subretinal neovascularization in pathological myopia."
+      }
+    ]
+  },
+  {
+    "topic": "Eyelid tumors",
+    "name": "Eyelid tumors",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common malignant tumor of the eyelids, accounting for approximately 90% of all eyelid malignancies?",
+        "options": [
+          "A) Squamous cell carcinoma",
+          "B) Basal cell carcinoma",
+          "C) Sebaceous gland carcinoma",
+          "D) Malignant melanoma"
+        ],
+        "correct": 1,
+        "hint": "It is slow-growing, locally invasive, and non-metastasizing, most frequently affecting the lower eyelid.",
+        "explanation": "Basal cell carcinoma (BCC) accounts for approximately 90% of all malignant eyelid tumors and arises most frequently from the lower eyelid."
+      },
+      {
+        "pts": 20,
+        "q": "Histopathological evaluation of a chalazion reveals which characteristic cellular response?",
+        "options": [
+          "A) Acute purulent abscess with polymorphonuclear neutrophils",
+          "B) Lipogranulomatous inflammation with lipid-laden epithelioid cells and multinucleated giant cells",
+          "C) Atypical basaloid cells with peripheral palisading",
+          "D) Epithelial horn pearls with keratin centers"
+        ],
+        "correct": 1,
+        "hint": "It is a chronic sterile granulomatous response to blocked sebaceous secretions.",
+        "explanation": "A chalazion is a chronic lipogranuloma showing extracellular fat surrounded by lipid-laden epithelioid cells, giant cells, and lymphocytes."
+      },
+      {
+        "pts": 30,
+        "q": "A recurrent or recalcitrant chalazion, especially in an elderly patient, must be biopsied to exclude which masquerading malignancy?",
+        "options": [
+          "A) Basal cell carcinoma",
+          "B) Sebaceous gland carcinoma",
+          "C) Squamous cell carcinoma",
+          "D) Capillary hemangioma"
+        ],
+        "correct": 1,
+        "hint": "This tumor arises from the Meibomian glands and frequently mimics a benign chalazion.",
+        "explanation": "Sebaceous gland carcinoma (SGC) arises from Meibomian or Zeis glands and commonly masquerades as a recurrent chalazion or chronic blepharitis."
+      },
+      {
+        "pts": 40,
+        "q": "Which malignant eyelid tumor is characterized by pagetoid spread (intraepithelial extension) and occurs more commonly on the upper eyelid where Meibomian glands are most numerous?",
+        "options": [
+          "A) Squamous cell carcinoma",
+          "B) Sebaceous gland carcinoma",
+          "C) Nodular basal cell carcinoma",
+          "D) Malignant melanoma"
+        ],
+        "correct": 1,
+        "hint": "Upper lid involvement, size greater than 10 mm, and symptom duration over 6 months are adverse prognostic features.",
+        "explanation": "Sebaceous gland carcinoma occurs more frequently on the upper eyelid due to the higher density of Meibomian glands and exhibits pagetoid intraepithelial spread."
+      },
+      {
+        "pts": 50,
+        "q": "An autosomal dominant disorder characterized by multiple facial basal cell carcinomas during the second decade of life, jaw cysts, and skeletal anomalies is known as:",
+        "options": [
+          "A) Xeroderma pigmentosum",
+          "B) Gorlin-Goltz syndrome (Nevoid BCC syndrome)",
+          "C) Muir-Torre syndrome",
+          "D) Sturge-Weber syndrome"
+        ],
+        "correct": 1,
+        "hint": "It predisposing to multiple early-onset BCCs, medulloblastoma, and palmar pits.",
+        "explanation": "Gorlin-Goltz syndrome (nevoid basal cell carcinoma syndrome) is an AD condition with multiple BCCs, jaw cysts, skeletal abnormalities, and central nervous system tumors."
+      }
+    ]
+  },
+  {
+    "topic": "Conjuctiva degenerative conditions and tumors",
+    "name": "Conjuctiva degenerative conditions and tumors",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "A yellowish, triangular, elevated mound situated on the bulbar conjunctiva near the limbus that does NOT encroach onto the cornea is called a:",
+        "options": [
+          "A) Pterygium",
+          "B) Pinguecula",
+          "C) Concretion",
+          "D) Dermoid"
+        ],
+        "correct": 1,
+        "hint": "The limbal barrier remains intact in this elastotic degeneration.",
+        "explanation": "A pinguecula is an elastotic degeneration of the conjunctival stroma appearing as a yellow-white mound near the limbus without corneal encroachment."
+      },
+      {
+        "pts": 20,
+        "q": "What is the primary histopathological feature shared by both pinguecula and pterygium?",
+        "options": [
+          "A) Amyloid deposition in epithelial cells",
+          "B) Elastotic degeneration of subepithelial collagen stroma",
+          "C) Squamous metaplasia with keratin pearls",
+          "D) Granulomatous vasculitis"
+        ],
+        "correct": 1,
+        "hint": "Both result from chronic actinic (ultraviolet) exposure and chronic surface dryness.",
+        "explanation": "Both pinguecula and pterygium exhibit elastotic degeneration of subepithelial vascularized collagen stroma secondary to actinic (UV) exposure."
+      },
+      {
+        "pts": 30,
+        "q": "What iron deposition line in the corneal epithelium anterior to the advancing head of a pterygium is clinically observed?",
+        "options": [
+          "A) Hudson-Stahli line",
+          "B) Stocker's line",
+          "C) Fleischer ring",
+          "D) Ferry's line"
+        ],
+        "correct": 1,
+        "hint": "It represents epithelial iron accumulation ahead of the advancing head.",
+        "explanation": "Stocker's line is a line of iron deposition in the corneal epithelium seen directly anterior to the advancing head of a chronic pterygium."
+      },
+      {
+        "pts": 40,
+        "q": "A congenital, smooth, solid, yellow-white choristoma situated astride the limbus, containing epidermis, hair follicles, and sebaceous glands, is a:",
+        "options": [
+          "A) Epibulbar dermoid",
+          "B) Dermolipoma",
+          "C) Conjunctival papilloma",
+          "D) Primary acquired melanosis"
+        ],
+        "correct": 0,
+        "hint": "It is a choristoma typically located at the inferotemporal limbus.",
+        "explanation": "Epibulbar limbal dermoids are congenital choristomas consisting of skin elements (epithelium, hair, sebaceous glands) typically straddling the limbus."
+      },
+      {
+        "pts": 50,
+        "q": "What flat, irregular, golden-brown conjunctival pigmented lesion exhibiting melanocytic intraepithelial proliferation carries a risk of progression to invasive melanoma if severe atypia is present?",
+        "options": [
+          "A) Conjunctival nevus",
+          "B) Primary acquired melanosis (PAM) / Conjunctival melanocytic intraepithelial neoplasia (C-MIN)",
+          "C) Subconjunctival ecchymosis",
+          "D) Argyrosis"
+        ],
+        "correct": 1,
+        "hint": "PAM with severe atypia represents melanoma in situ and accounts for 75% of conjunctival melanomas.",
+        "explanation": "Primary acquired melanosis (PAM) with cellular atypia, or C-MIN, represents intraepithelial melanocytic proliferation that can progress to invasive conjunctival melanoma."
+      }
+    ]
+  },
+  {
+    "topic": "Bacterial Cornea ulcer",
+    "name": "Bacterial Cornea ulcer",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What classic clinical sign distinguishes a purulent bacterial corneal ulcer with anterior chamber involvement on slit-lamp examination?",
+        "options": [
+          "A) Keratoconus",
+          "B) Hypopyon (leukocytic exudate in the anterior chamber)",
+          "C) Vossius ring",
+          "D) Arcus senilis"
+        ],
+        "correct": 1,
+        "hint": "It is a collection of white blood cells forming a horizontal fluid level in the lower AC.",
+        "explanation": "Hypopyon is a collection of inflammatory cells (polymorphonuclear leukocytes) forming a gravity-dependent horizontal layer in the lower anterior chamber."
+      },
+      {
+        "pts": 20,
+        "q": "Which organism causes a rapidly progressive, fulminant corneal ulcer with greenish-yellow purulent discharge, stromal necrosis, and early perforation risk?",
+        "options": [
+          "A) Streptococcus pneumoniae",
+          "B) Pseudomonas aeruginosa",
+          "C) Staphylococcus aureus",
+          "D) Moraxella lacunata"
+        ],
+        "correct": 1,
+        "hint": "It releases destructive proteases and exotoxins, especially in contact lens wearers.",
+        "explanation": "Pseudomonas aeruginosa causes rapid tissue necrosis, liquefactive stromal melting, and copious greenish-yellow exudate, leading to early perforation."
+      },
+      {
+        "pts": 30,
+        "q": "How are topical fortified gentamicin eye drops (15 mg/mL) typically prepared in a clinical setting according to standard references?",
+        "options": [
+          "A) Mixing 1 mL of oral syrup with 10 mL normal saline",
+          "B) Adding 2 mL of parenteral gentamicin (80 mg) into 5 mL of commercial 0.3% gentamicin eye drops",
+          "C) Dissolving 500 mg gentamicin powder in 100 mL sterile water",
+          "D) Adding 10 mL of intravenous vancomycin to commercial drops"
+        ],
+        "correct": 1,
+        "hint": "Parenteral injectable solution is added directly into standard commercial eye drop bottles.",
+        "explanation": "Adding 2 mL (80 mg) of parenteral gentamicin to a 5 mL bottle of commercial 0.3% drops yields a fortified 15 mg/mL concentration."
+      },
+      {
+        "pts": 40,
+        "q": "Why are topical corticosteroids strictly contraindicated in the early active stage of an unconfirmed bacterial corneal ulcer?",
+        "options": [
+          "A) They cause immediate secondary open-angle glaucoma in all patients",
+          "B) They suppress host immune response, promote microbial replication, inhibit stromal healing, and increase perforation risk",
+          "C) They cause permanent corneal staining",
+          "D) They neutralize the efficacy of systemic oral analgesics"
+        ],
+        "correct": 1,
+        "hint": "Steroids inhibit local white blood cell response and collagen synthesis.",
+        "explanation": "Corticosteroids inhibit local tissue defense, impair re-epithelialization and collagen synthesis, and promote viral, fungal, or rampant bacterial multiplication."
+      },
+      {
+        "pts": 50,
+        "q": "A patient being treated for a severe bacterial corneal ulcer develops a bulging, thin, transparent membrane at the floor of the ulcer that resists digestion by collagenases. What is this structure?",
+        "options": [
+          "A) Bowman's layer",
+          "B) Descemetocele (herniation of Descemet's membrane)",
+          "C) Staphyloma",
+          "D) Hypopyon"
+        ],
+        "correct": 1,
+        "hint": "Descemet's membrane is resistant to proteolytic enzymes and bulges forward when stroma is destroyed.",
+        "explanation": "A descemetocele occurs when destruction of the corneal stroma leaves only Descemet's membrane intact, which herniates forward under intraocular pressure as a clear vesicle."
+      }
+    ]
+  },
+  {
+    "topic": "Congenital glaucoma",
+    "name": "Congenital glaucoma",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What term describes the pathognomonic enlargement of the eyeball in infants with primary congenital glaucoma prior to the age of 3 years?",
+        "options": [
+          "A) Microphthalmos",
+          "B) Buphthalmos (\"bull-like eye\")",
+          "C) Exophthalmos",
+          "D) Keratoconus"
+        ],
+        "correct": 1,
+        "hint": "Elevated IOP stretches the pliable collagen sclera and cornea in young infants.",
+        "explanation": "Buphthalmos refers to the uniform enlargement of the globe due to elevated intraocular pressure stretching the elastic sclera and cornea before age 3."
+      },
+      {
+        "pts": 20,
+        "q": "What are Haab striae, seen on slit-lamp evaluation of a child with congenital glaucoma?",
+        "options": [
+          "A) Iron lines in the basal corneal epithelium",
+          "B) Healed curvilinear splits in Descemet's membrane secondary to corneal stretching",
+          "C) Persistent embryonic pupillary membranes",
+          "D) Radial vascular folds in the iris stroma"
+        ],
+        "correct": 1,
+        "hint": "They appear as single or multiple linear or curvilinear clear lines across the posterior cornea.",
+        "explanation": "Haab striae are healed, curvilinear breaks or ruptures in Descemet's membrane resulting from rapid stretching of the cornea by high IOP."
+      },
+      {
+        "pts": 30,
+        "q": "What horizontal corneal diameter measurement in an infant under 1 year of age is highly suspicious for congenital glaucoma?",
+        "options": [
+          "A) Greater than 8.5 mm",
+          "B) Greater than 10.0 mm",
+          "C) Greater than 12.0 mm",
+          "D) Greater than 16.0 mm"
+        ],
+        "correct": 2,
+        "hint": "Normal infant corneal diameter is around 10.5 mm.",
+        "explanation": "A horizontal corneal diameter exceeding 12 mm before age 1 (or >13 mm at any age) is strongly diagnostic of pathological corneal enlargement."
+      },
+      {
+        "pts": 40,
+        "q": "What is the primary underlying anatomical defect responsible for primary congenital glaucoma (trabeculodysgenesis)?",
+        "options": [
+          "A) Hypersecretion of aqueous humor by ciliary processes",
+          "B) Impaired aqueous outflow due to maldevelopment of the anterior chamber angle",
+          "C) Occlusion of the pupil by iris pigment",
+          "D) Scleral venous sinus thrombosis"
+        ],
+        "correct": 1,
+        "hint": "Structural failure of angle differentiation blocks aqueous access to Schlemm's canal.",
+        "explanation": "Trabeculodysgenesis (failure of embryonic mesodermal cleavage or persistent Barkan membrane) obstructs drainage through the trabecular meshwork."
+      },
+      {
+        "pts": 50,
+        "q": "What is the surgical procedure of choice for primary congenital glaucoma when the cornea is clear enough to permit direct gonioscopic visualization of the angle?",
+        "options": [
+          "A) Trabeculectomy with Mitomycin C",
+          "B) Goniotomy",
+          "C) Laser peripheral iridotomy",
+          "D) Cyclophotocoagulation"
+        ],
+        "correct": 1,
+        "hint": "A special knife is used under direct gonioscopic control to incise the abnormal tissue in the angle.",
+        "explanation": "Goniotomy is the surgical procedure of choice when the cornea is clear, using a Barkan goniotomy knife to incise the trabeculodysgenetic tissue obstructing the angle."
+      }
+    ]
+  },
+  {
+    "topic": "Primary open angle glaucoma",
+    "name": "Primary open angle glaucoma",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Primary open-angle glaucoma (POAG) is clinically characterized by which triad of findings?",
+        "options": [
+          "A) Painful red eye, steamy cornea, and shallow AC",
+          "B) Raised intraocular pressure, optic disc cupping, and visual field defects with an open angle",
+          "C) Proptosis, ophthalmoplegia, and fever",
+          "D) Cataract, iris atrophy, and keratic precipitates"
+        ],
+        "correct": 1,
+        "hint": "The anterior chamber angle remains wide open on gonioscopy despite progressive optic nerve damage.",
+        "explanation": "POAG is defined by elevated IOP, optic nerve head cupping, visual field loss, and an open anterior chamber angle."
+      },
+      {
+        "pts": 20,
+        "q": "Which class of topical pharmacological agents is currently recommended as first-line therapy for POAG due to its potent once-daily IOP-lowering efficacy via increased uveoscleral outflow?",
+        "options": [
+          "A) Beta-blockers (e.g. Timolol)",
+          "B) Prostaglandin analogues (e.g. Latanoprost)",
+          "C) Miotics (e.g. Pilocarpine)",
+          "D) Carbonic anhydrase inhibitors (e.g. Dorzolamide)"
+        ],
+        "correct": 1,
+        "hint": "They enhance non-trabecular drainage of aqueous humor through the ciliary body stroma.",
+        "explanation": "Prostaglandin analogues (latanoprost, bimatoprost, travoprost) are first-line agents that lower IOP significantly by increasing uveoscleral outflow."
+      },
+      {
+        "pts": 30,
+        "q": "Selective Laser Trabeculoplasty (SLT) selectively targets which structural element in the trabecular meshwork?",
+        "options": [
+          "A) Non-pigmented corneal endothelial cells",
+          "B) Melanin pigment within trabecular meshwork cells, sparing non-pigmented structures",
+          "C) Ciliary epithelium",
+          "D) Scleral spur collagen fibers"
+        ],
+        "correct": 1,
+        "hint": "It uses a frequency-doubled Q-switched Nd:YAG laser (532 nm) without causing thermal destruction.",
+        "explanation": "SLT uses a 532 nm Q-switched Nd:YAG laser to selectively target pigmented trabecular meshwork cells without causing thermal destruction to surrounding non-pigmented tissue."
+      },
+      {
+        "pts": 40,
+        "q": "In visual field testing for POAG, an arcuate defect that extends from the blind spot around fixation into the nasal field along arching nerve fibers is known as a:",
+        "options": [
+          "A) Bitemporal hemianopia",
+          "B) Bjerrum scotoma (Arcuate scotoma)",
+          "C) Central scotoma",
+          "D) Homonymous hemianopia"
+        ],
+        "correct": 1,
+        "hint": "It arches over or under the fixation point to join the nasal step.",
+        "explanation": "A Bjerrum scotoma is an arcuate visual field defect that follows the pathway of arcuate retinal nerve fibers, extending from the blind spot into the nasal field."
+      },
+      {
+        "pts": 50,
+        "q": "What is the primary mechanism of action of Argon Laser Trabeculoplasty (ALT) in reducing IOP?",
+        "options": [
+          "A) Direct destruction of ciliary body processes",
+          "B) Thermal shrinkage of collagen at laser spot sites on the inner trabecular ring, stretching adjacent intertrabecular spaces",
+          "C) Creation of a full-thickness scleral fistula",
+          "D) Dissolution of pigment granules by photochemical breakdown"
+        ],
+        "correct": 1,
+        "hint": "Focal laser burns cause tissue contraction that mechanically pulls open neighboring channels.",
+        "explanation": "ALT applies focal thermal energy to cause focal collagen burns/shrinkage, which mechanically tightens the ring and opens adjacent intertrabecular spaces to increase outflow."
+      }
+    ]
+  },
+  {
+    "topic": "Angle clousure glaucoma",
+    "name": "Angle clousure glaucoma",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the definitive initial procedure indicated for primary angle-closure glaucoma to relieve pupillary block?",
+        "options": [
+          "A) Trabeculectomy",
+          "B) Laser peripheral iridotomy (LPI)",
+          "C) Selective laser trabeculoplasty (SLT)",
+          "D) Cyclophotocoagulation"
+        ],
+        "correct": 1,
+        "hint": "It creates a bypass channel between the posterior and anterior chambers.",
+        "explanation": "Laser peripheral iridotomy (LPI) creates an opening in the peripheral iris, re-establishing direct communication between the AC and PC and abolishing pupillary block."
+      },
+      {
+        "pts": 20,
+        "q": "Which anatomical combination predisposes an eye to primary angle-closure glaucoma?",
+        "options": [
+          "A) High axial myopia with deep anterior chamber",
+          "B) Short axial length, shallow anterior chamber, and thick or anteriorly displaced crystalline lens",
+          "C) Keratoconus with thin cornea",
+          "D) Absence of iris (Aniridia)"
+        ],
+        "correct": 1,
+        "hint": "Hypermetropic eyes with small anterior segment dimensions are at highest risk.",
+        "explanation": "PACG occurs predominantly in hypermetropic eyes with short axial length, shallow anterior chamber depth, narrow angle entrance, and a relatively large or forward-placed lens."
+      },
+      {
+        "pts": 30,
+        "q": "During an acute attack of primary angle-closure glaucoma, why is topical pilocarpine 2% initially ineffective if the IOP is extremely high (e.g. >50 mmHg)?",
+        "options": [
+          "A) Pilocarpine is destroyed by acidic aqueous humor",
+          "B) High IOP causes ischemia of the iris sphincter muscle, rendering it unresponsive to miotics",
+          "C) Pilocarpine dilates the pupil at high pressures",
+          "D) Cornea is too thin to absorb the drug"
+        ],
+        "correct": 1,
+        "hint": "Severe pressure elevation paralyzes the sphincter pupillae muscle until IOP is reduced medically.",
+        "explanation": "At very high IOP (>40–50 mmHg), pressure-induced ischemia paralyzes the sphincter pupillae muscle; hyperosmotics and beta-blockers must first lower IOP before pilocarpine can act."
+      },
+      {
+        "pts": 40,
+        "q": "What provocative test for latent angle closure involves placing the patient in a dark room face down for 1 hour?",
+        "options": [
+          "A) Water drinking test",
+          "B) Dark room / Prone position test",
+          "C) Homatropine mydriatic test",
+          "D) Fluorescein clearance test"
+        ],
+        "correct": 1,
+        "hint": "Miosis is avoided during physiological dark dilation while the lens shifts anteriorly.",
+        "explanation": "The dark room / prone position test combines gravity-induced anterior movement of the lens with dark-induced pupillary dilation; a rise of >=8 mmHg indicates angle closure."
+      },
+      {
+        "pts": 50,
+        "q": "According to recent landmark clinical trials (e.g. EAGLE study), what surgical procedure is recommended over laser iridotomy as first-line treatment for primary angle closure with IOP >29 mmHg or PACG?",
+        "options": [
+          "A) Cyclocryotherapy",
+          "B) Clear lens extraction (Phacoemulsification with IOL implantation)",
+          "C) Deep sclerectomy",
+          "D) Goniotomy"
+        ],
+        "correct": 1,
+        "hint": "Removing the bulky crystalline lens dramatically deepens the AC and permanently opens the angle.",
+        "explanation": "The EAGLE trial demonstrated that early clear lens extraction is more effective and cost-effective than LPI for PAC/PACG with IOP >29 mmHg, as lens removal eliminates phacomorphic crowding and deepens the anterior chamber."
+      }
+    ]
+  },
+  {
+    "topic": "Anterior uveitis",
+    "name": "Anterior uveitis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the hallmark clinical sign of active inflammation in the anterior chamber seen on slit-lamp examination?",
+        "options": [
+          "A) Arcus senilis",
+          "B) Anterior chamber cells and aqueous flare (Tyndall effect)",
+          "C) Fleischer ring",
+          "D) Cotton wool spot"
+        ],
+        "correct": 1,
+        "hint": "Floating inflammatory leukocytes and protein breakdown of the blood-aqueous barrier scatter light.",
+        "explanation": "AC cells (floating WBCs) and aqueous flare (protein leakage scattering the slit-lamp beam) are pathognomonic signs of active anterior uveitis."
+      },
+      {
+        "pts": 20,
+        "q": "What are \"mutton-fat\" keratic precipitates (KPs) and what form of uveitis do they signify?",
+        "options": [
+          "A) Small punctate lymphocytes seen in acute non-granulomatous uveitis",
+          "B) Large, greasy, yellow-white deposits of epithelioid cells and macrophages indicative of granulomatous uveitis",
+          "C) Erythrocyte clumps on the corneal endothelium",
+          "D) Pigmented old scars from resolved iritis"
+        ],
+        "correct": 1,
+        "hint": "They are large, waxy deposits typical of sarcoidosis or tubercular uveitis.",
+        "explanation": "Mutton-fat KPs are large, greasy deposits composed predominantly of macrophages and epithelioid cells, characteristic of granulomatous anterior uveitis."
+      },
+      {
+        "pts": 30,
+        "q": "What is the primary purpose of instilling topical cycloplegic agents (e.g. atropine or cyclopentolate) in acute anterior uveitis?",
+        "options": [
+          "A) Lowering IOP by suppressing aqueous humor production",
+          "B) Relieving ciliary muscle spasm pain, dilating the pupil, and preventing or breaking posterior synechiae",
+          "C) Eradicating bacterial pathogens in the anterior chamber",
+          "D) Staining corneal epithelial defects"
+        ],
+        "correct": 1,
+        "hint": "They paralyze accommodation to reduce pain and keep the pupil dilated to prevent adhesions.",
+        "explanation": "Cycloplegics paralyze ciliary/sphincter muscle contraction to relieve painful spasm, reduce vascular permeability, and prevent or break posterior synechiae between iris and lens."
+      },
+      {
+        "pts": 40,
+        "q": "Koeppe and Busacca nodules are clinical features of granulomatous anterior uveitis. Where are Koeppe nodules located?",
+        "options": [
+          "A) At the iris root",
+          "B) At the pupillary border",
+          "C) On the anterior surface of the ciliary body",
+          "D) In the corneal stroma"
+        ],
+        "correct": 1,
+        "hint": "Busacca nodules lie on the anterior iris stroma, whereas Koeppe nodules sit at the pupil margin.",
+        "explanation": "Koeppe nodules are inflammatory cell clusters located at the pupillary border, whereas Busacca nodules lie away from the pupil on the anterior iris stroma."
+      },
+      {
+        "pts": 50,
+        "q": "An irregular, flower-like or scalloped pupil produced when topical mydriatics are instilled in an eye with focal posterior synechiae is called a:",
+        "options": [
+          "A) Keyhole pupil",
+          "B) Festooned pupil",
+          "C) Argyll Robertson pupil",
+          "D) D-shaped pupil"
+        ],
+        "correct": 1,
+        "hint": "Unattached segments of iris dilate outward while synechial attachment sites remain tethered to the lens.",
+        "explanation": "A festooned pupil results when a mydriatic causes uneven expansion of the iris margin because localized posterior synechiae adhere parts of the pupil to the anterior lens capsule."
+      }
+    ]
+  },
+  {
+    "topic": "Posterior uveitis",
+    "name": "Posterior uveitis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "A patient presenting with floating black spots in front of the eyes and painless vision loss is experiencing cardinal symptoms of:",
+        "options": [
+          "A) Acute angle-closure glaucoma",
+          "B) Vitreous opacities / posterior uveitis (vitritis)",
+          "C) Bacterial corneal ulcer",
+          "D) Preseptal cellulitis"
+        ],
+        "correct": 1,
+        "hint": "Inflammatory cells and protein aggregates in the vitreous cavity cast shadows on the retina.",
+        "explanation": "Vitreous cells, exudates, and opacities in posterior uveitis or vitritis cast shadows on the retina that the patient perceives as floaters."
+      },
+      {
+        "pts": 20,
+        "q": "What is the classic ophthalmoscopic appearance of an active focal Toxoplasma retinochoroiditis lesion viewed through dense vitritis?",
+        "options": [
+          "A) \"Cherry-red spot\" at the fovea",
+          "B) \"Headlight in the fog\" appearance",
+          "C) \"Fried egg\" appearance",
+          "D) \"Blood and thunder\" fundus"
+        ],
+        "correct": 1,
+        "hint": "A yellow-white fuzzy retinal inflammatory lesion shines through hazy, inflamed vitreous.",
+        "explanation": "Active toxoplasma retinitis presents as a focal white/yellow lesion obscured by overlying vitreous haze, classically described as a 'headlight in the fog'."
+      },
+      {
+        "pts": 30,
+        "q": "What pathognomonic clinical feature of intermediate uveitis (pars planitis) consists of grey-white fibrovascular or exudative plaques over the inferior pars plana near the ora serrata?",
+        "options": [
+          "A) Dalen-Fuchs nodules",
+          "B) Snowbanking",
+          "C) Candle-wax drippings",
+          "D) Roth spots"
+        ],
+        "correct": 1,
+        "hint": "It accumulates along the inferior peripheral retina/pars plana like a bank of snow.",
+        "explanation": "Snowbanking refers to grey-white exudative or fibrovascular plaques involving the inferior pars plana and ora serrata, characteristic of pars planitis / intermediate uveitis."
+      },
+      {
+        "pts": 40,
+        "q": "In patients with AIDS with CD4 counts below 50 cells/uL, what is the most common viral cause of necrotizing retinitis, producing a \"pizza-pie\" or \"sauce and cheese\" fundus appearance?",
+        "options": [
+          "A) Herpes simplex virus type 1",
+          "B) Cytomegalovirus (CMV)",
+          "C) Epstein-Barr virus",
+          "D) Measles virus"
+        ],
+        "correct": 1,
+        "hint": "It causes fulminant retinal necrosis with dense hemorrhage along vascular arcades.",
+        "explanation": "Cytomegalovirus (CMV) retinitis is the most common opportunistic ocular infection in advanced AIDS, producing hemorrhage, necrosis, and retinal vasculitis."
+      },
+      {
+        "pts": 50,
+        "q": "What parasite transmitted by ingesting undercooked meat containing tissue cysts or by contact with cat feces causes necrotizing retinochoroiditis leaving pigmented scars?",
+        "options": [
+          "A) Toxocara canis",
+          "B) Toxoplasma gondii",
+          "C) Onchocerca volvulus",
+          "D) Taenia solium"
+        ],
+        "correct": 1,
+        "hint": "Cats are the definitive host for this intracellular protozoan.",
+        "explanation": "Toxoplasma gondii is an intracellular protozoan (cats are definitive hosts) that causes necrotizing retinochoroiditis, leaving pigmented chorioretinal scars upon healing."
+      }
+    ]
+  },
+  {
+    "topic": "Cataractogenesis",
+    "name": "Cataractogenesis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the primary biochemical process responsible for loss of lens clarity in age-related cortical cataractogenesis?",
+        "options": [
+          "A) Deposition of glycogen granules in epithelial cells",
+          "B) Hydration of the lens following membrane damage, followed by denaturation of soluble lens proteins",
+          "C) Accumulation of bilirubin within the posterior capsule",
+          "D) Conversion of collagen into elastic fibers"
+        ],
+        "correct": 1,
+        "hint": "Impairment of lens membrane permeability allows water influx and protein aggregation.",
+        "explanation": "Cataractogenesis in cortical cataract involves breakdown of lens membrane integrity, increased hydration, and denaturation of soluble crystallins into insoluble protein aggregates."
+      },
+      {
+        "pts": 20,
+        "q": "In diabetic cataractogenesis, hyper-glycemia leads to intralenticular accumulation of which sugar alcohol via the aldose reductase pathway?",
+        "options": [
+          "A) Galactitol",
+          "B) Sorbitol",
+          "C) Mannitol",
+          "D) Maltitol"
+        ],
+        "correct": 1,
+        "hint": "Excess intracellular glucose is converted into this poorly diffusible polyol, causing osmotic swelling.",
+        "explanation": "High glucose levels activate aldose reductase, converting glucose to sorbitol; sorbitol cannot diffuse out easily, creating hyperosmotic stress and lens cell lysis."
+      },
+      {
+        "pts": 30,
+        "q": "Which active transport enzyme in the lens epithelium fails during cataract development, leading to increased intracellular sodium, calcium, and water?",
+        "options": [
+          "A) Ca2+/Mg2+ ATPase",
+          "B) Na+/K+-ATPase pump",
+          "C) Cytochrome c oxidase",
+          "D) Lactate dehydrogenase"
+        ],
+        "correct": 1,
+        "hint": "Disruption of this cation pump leads to loss of lens ionic homeostasis.",
+        "explanation": "Inhibition or failure of the Na+/K+-ATPase pump leads to accumulation of intracellular Na+ and water, loss of K+, and eventual opacification of lens fibers."
+      },
+      {
+        "pts": 40,
+        "q": "What essential endogenous tripeptide antioxidant declines significantly with age and cataract development, leaving crystallin proteins susceptible to oxidative damage?",
+        "options": [
+          "A) Ascorbic acid",
+          "B) Reduced Glutathione (GSH)",
+          "C) Alpha-tocopherol",
+          "D) Superoxide dismutase"
+        ],
+        "correct": 1,
+        "hint": "It maintains lens protein sulfhydryl groups (-SH) in a reduced state.",
+        "explanation": "Reduced glutathione (GSH) protects lens proteins against photo-oxidation; a decline in GSH levels permits cross-linking and aggregation of crystallins."
+      },
+      {
+        "pts": 50,
+        "q": "In senile nuclear cataract (cataracta brunescens or nigra), dark yellow to brown-black discoloration of the lens nucleus is caused by the accumulation of which substances?",
+        "options": [
+          "A) Urochrome pigment, photo-oxidized aromatic amino acids, and melanin-like compounds",
+          "B) Ferric iron complexes from intraocular hemorrhage",
+          "C) Biliverdin and cholesterol crystals",
+          "D) Calcium carbonate deposits"
+        ],
+        "correct": 0,
+        "hint": "Non-enzymatic browning (Maillard reaction) and aromatic amino acid oxidation alter nuclear coloration.",
+        "explanation": "Nuclear browning is driven by photo-oxidation of tryptophan and accumulation of urochrome and melanin-like pigmented insolubles, darkening the nucleus."
+      }
+    ]
+  },
+  {
+    "topic": "Causes of cataract",
+    "name": "Causes of cataract",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the single most common cause of cataract globally?",
+        "options": [
+          "A) Ocular trauma",
+          "B) Age-related (senile) degeneration",
+          "C) Diabetes mellitus",
+          "D) Intraocular inflammation"
+        ],
+        "correct": 1,
+        "hint": "It accounts for over 80% of all cataract cases, typically affecting individuals over 50 years of age.",
+        "explanation": "Age-related (senile) cataract is the leading cause of reversible visual impairment worldwide."
+      },
+      {
+        "pts": 20,
+        "q": "A neonatal patient presents with bilateral dense cataracts, microphthalmos, sensorineural hearing loss, and a continuous heart murmur. What intrauterine infection is responsible?",
+        "options": [
+          "A) Toxoplasmosis",
+          "B) Congenital Rubella Syndrome",
+          "C) Cytomegalovirus",
+          "D) Herpes simplex virus type 2"
+        ],
+        "correct": 1,
+        "hint": "Maternal infection during the first trimester leads to this classic triad of cardiac, ear, and eye defects.",
+        "explanation": "Congenital rubella infection in early pregnancy damages the developing lens vesicle, producing nuclear cataracts along with cardiac and auditory malformations."
+      },
+      {
+        "pts": 30,
+        "q": "A central \"sunflower cataract\" (anterior capsular copper deposition) is characteristic of which metabolic storage disorder?",
+        "options": [
+          "A) Fabry's disease",
+          "B) Wilson's disease (hepatolenticular degeneration) or ocular chalcosis",
+          "C) Alkaptonuria",
+          "D) Homocystinuria"
+        ],
+        "correct": 1,
+        "hint": "Impaired hepatic copper excretion leads to Kayser-Fleischer rings and copper deposition under the lens capsule.",
+        "explanation": "Wilson's disease causes systemic copper overload; copper deposition beneath the anterior lens capsule produces a petaloid 'sunflower' opacity."
+      },
+      {
+        "pts": 40,
+        "q": "Which inherited enzyme deficiency causes infantile \"oil-droplet\" nuclear cataracts due to accumulation of galactitol in the lens?",
+        "options": [
+          "A) Fructokinase deficiency",
+          "B) Galactose-1-phosphate uridyl transferase (GALT) deficiency",
+          "C) Glucose-6-phosphate dehydrogenase deficiency",
+          "D) Hexosaminidase A deficiency"
+        ],
+        "correct": 1,
+        "hint": "Elimination of milk and dairy products from the infant's diet can reverse early lens changes.",
+        "explanation": "Classic galactosemia from GALT deficiency leads to galactose accumulation and sorbitol/galactitol conversion in the lens, forming 'oil-droplet' cataracts."
+      },
+      {
+        "pts": 50,
+        "q": "Blunt ocular trauma commonly leads to what characteristic pattern of lens opacity along posterior suture lines?",
+        "options": [
+          "A) Snowflake opacity",
+          "B) Rosette-shaped (flower-shaped) cataract",
+          "C) Polychromatic luster (Christmas tree cataract)",
+          "D) Oil-droplet opacity"
+        ],
+        "correct": 1,
+        "hint": "Mechanical shock waves disrupt cortex fibers along the natural suture lines.",
+        "explanation": "Contusion trauma causes tear of lens fibers along cortical suture lines, manifesting as a classic rosette or star-shaped cataract."
+      }
+    ]
+  },
+  {
+    "topic": "Drug induced catact",
+    "name": "Drug induced catact",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which class of medications is most notorious for causing posterior subcapsular cataracts (PSC) following prolonged topical or systemic administration?",
+        "options": [
+          "A) Beta-blockers",
+          "B) Corticosteroids",
+          "C) Non-steroidal anti-inflammatory drugs",
+          "D) Fluoroquinolones"
+        ],
+        "correct": 1,
+        "hint": "Dose and duration of treatment directly correlate with the development of axial posterior subcapsular opacities.",
+        "explanation": "Long-term steroid therapy (topical, oral, inhaled, or intraocular) is the most frequent cause of drug-induced posterior subcapsular cataract."
+      },
+      {
+        "pts": 20,
+        "q": "Which cardiac antiarrhythmic drug causes verticillate epithelial corneal microdeposits (cornea verticillata) and can also induce anterior subcapsular stellate lens opacities?",
+        "options": [
+          "A) Digoxin",
+          "B) Amiodarone",
+          "C) Verapamil",
+          "D) Flecainide"
+        ],
+        "correct": 1,
+        "hint": "It is an iodine-rich antiarrhythmic medication used for refractory atrial fibrillation.",
+        "explanation": "Amiodarone deposits in the anterior lens capsule and corneal epithelium, forming characteristic verticillate keratopathy and anterior lens opacities."
+      },
+      {
+        "pts": 30,
+        "q": "Prolonged use of potent anticholinesterase miotic eye drops (e.g. echothiophate iodide) for glaucoma is associated with which lens complication?",
+        "options": [
+          "A) Anterior subcapsular vacuoles and progressive opacification",
+          "B) Posterior capsular rupture",
+          "C) Spontaneous lens subluxation",
+          "D) Total hypermature morgagnian liquefaction"
+        ],
+        "correct": 0,
+        "hint": "Irreversible cholinesterase inhibitors disrupt lens membrane function, producing anterior clear vesicles.",
+        "explanation": "Long-term strong miotics cause anterior subcapsular cortical vacuoles that coalesce into permanent anterior cortical opacities."
+      },
+      {
+        "pts": 40,
+        "q": "Which high-dose phenothiazine antipsychotic agent causes characteristic brownish-pigment deposits on the anterior lens capsule and corneal endothelium?",
+        "options": [
+          "A) Haloperidol",
+          "B) Chlorpromazine",
+          "C) Risperidone",
+          "D) Clozapine"
+        ],
+        "correct": 1,
+        "hint": "Phototoxic accumulation of this drug occurs in sunlight-exposed anterior segment structures.",
+        "explanation": "Chlorpromazine accumulates in anterior ocular tissues upon ultraviolet exposure, forming stellar anterior capsular granules and corneal pigmentation."
+      },
+      {
+        "pts": 50,
+        "q": "Patients receiving tamoxifen therapy for breast carcinoma are at risk of developing which combination of ocular side effects?",
+        "options": [
+          "A) Acute angle closure and scleral melt",
+          "B) Keratoconus and iridocyclitis",
+          "C) Posterior subcapsular lens opacities and intraretinal refractile crystalline deposits",
+          "D) Optic disc coloboma and retinal tears"
+        ],
+        "correct": 2,
+        "hint": "It causes fine yellow crystalline deposits in the inner retina along with lens changes.",
+        "explanation": "Tamoxifen neurotoxicity can cause posterior subcapsular cataract formation and fine yellow-white refractile crystalline deposits in the paramacular retina."
+      }
+    ]
+  },
+  {
+    "topic": "Dibetic Retinopathy",
+    "name": "Dibetic Retinopathy",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the earliest clinically detectable microvascular sign of diabetic retinopathy on fundus examination?",
+        "options": [
+          "A) Flame-shaped retinal hemorrhages",
+          "B) Retinal microaneurysms",
+          "C) Cotton-wool spots",
+          "D) Hard exudates"
+        ],
+        "correct": 1,
+        "hint": "They appear as tiny, sharp-bordered red dots in the inner retinal layers, usually temporal to the macula.",
+        "explanation": "Microaneurysms (saccular outpouchings of retinal capillaries due to pericyte loss) are the initial visible hallmark of non-proliferative diabetic retinopathy."
+      },
+      {
+        "pts": 20,
+        "q": "Hard exudates observed in background diabetic retinopathy are composed of:",
+        "options": [
+          "A) Ischemic nerve fiber layer axonal debris",
+          "B) Lipids and lipoprotein deposits in the outer plexiform layer",
+          "C) Proliferated retinal pigment epithelial cells",
+          "D) Hyaloid collagen fragments"
+        ],
+        "correct": 1,
+        "hint": "They precipitate at the boundary between edematous and normal retina due to chronic microvascular leakage.",
+        "explanation": "Hard exudates are waxy yellow lipid and plasma protein deposits located primarily within Henle's layer (outer plexiform layer) resulting from vascular breakdown."
+      },
+      {
+        "pts": 30,
+        "q": "What is the key chemical cytokine driver responsible for neovascularization of the disc (NVD) and retina (NVE) in proliferative diabetic retinopathy?",
+        "options": [
+          "A) Tumour Necrosis Factor-alpha (TNF-alpha)",
+          "B) Vascular Endothelial Growth Factor (VEGF)",
+          "C) Interleukin-6",
+          "D) Platelet-Derived Growth Factor"
+        ],
+        "correct": 1,
+        "hint": "Retinal ischemia induces up-regulation of this diffusible angiogenic glycoprotein.",
+        "explanation": "Extensive capillary non-perfusion causes tissue hypoxia, triggering retinal synthesis of VEGF, which promotes abnormal fragile vessel growth."
+      },
+      {
+        "pts": 40,
+        "q": "According to the Early Treatment Diabetic Retinopathy Study (ETDRS) definition, high-risk Proliferative Diabetic Retinopathy (PDR) is present when there is:",
+        "options": [
+          "A) Solitary microaneurysm at the fovea",
+          "B) Neovascularization of the optic disc (NVD) >= 1/4 to 1/3 disc area, or any NVD/NVE accompanied by vitreous or preretinal hemorrhage",
+          "C) Cotton wool spots in 1 quadrant only",
+          "D) Hard exudate ring >2 disc diameters from fixation"
+        ],
+        "correct": 1,
+        "hint": "High-risk PDR carries a severe risk of prompt vision loss and warrants urgent panretinal photocoagulation.",
+        "explanation": "High-risk PDR criteria include NVD >= 1/4–1/3 disc area, or lesser NVD/NVE with associated preretinal or vitreous hemorrhage."
+      },
+      {
+        "pts": 50,
+        "q": "What is the primary mechanism by which Panretinal Photocoagulation (PRP) treats proliferative diabetic retinopathy?",
+        "options": [
+          "A) Direct thermal coagulation of all primary retinal arteries",
+          "B) Destruction of ischemic peripheral photoreceptors, reducing overall retinal oxygen demand and decreasing VEGF production",
+          "C) Increasing intraocular pressure to mechanically compress bleeding capillaries",
+          "D) Melting the internal limiting membrane to facilitate clear vitreous drainage"
+        ],
+        "correct": 1,
+        "hint": "Sacrificing non-critical peripheral retina improves oxygenation of the remaining viable tissue.",
+        "explanation": "PRP destroys metabolic hypoxically-stressed peripheral photoreceptors, lowering overall oxygen demand, reducing angiogenic factor (VEGF) release, and driving regression of neovascularization."
+      }
+    ]
+  },
+  {
+    "topic": "Thyroid Opthalmopath",
+    "name": "Thyroid Opthalmopath",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common cause of both unilateral and bilateral proptosis in adults?",
+        "options": [
+          "A) Orbital pseudotumor",
+          "B) Thyroid eye disease (Graves' ophthalmopathy)",
+          "C) Cavernous hemangioma",
+          "D) Orbital cellulitis"
+        ],
+        "correct": 1,
+        "hint": "It is an autoimmune condition associated with TSH receptor antibodies.",
+        "explanation": "Thyroid eye disease (Graves' orbitopathy) is the leading cause of unilateral and bilateral orbital proptosis in adult patients."
+      },
+      {
+        "pts": 20,
+        "q": "In thyroid eye disease, upper eyelid retraction in primary gaze producing exposure of sclera above the superior limbus is known as:",
+        "options": [
+          "A) Von Graefe's sign",
+          "B) Dalrymple's sign",
+          "C) Stellwag's sign",
+          "D) Mobius' sign"
+        ],
+        "correct": 1,
+        "hint": "Von Graefe's sign is lid lag on downgaze, whereas this sign refers to static retraction in primary position.",
+        "explanation": "Dalrymple's sign is static upper lid retraction causing visible sclera above the superior corneal limbus in primary position."
+      },
+      {
+        "pts": 30,
+        "q": "Which extraocular muscle is most frequently involved and hypertrophied first in thyroid eye disease?",
+        "options": [
+          "A) Lateral rectus",
+          "B) Inferior rectus",
+          "C) Superior oblique",
+          "D) Medial rectus"
+        ],
+        "correct": 1,
+        "hint": "Involvement typical sequence follows the mnemonic IMSLO (Inferior, Medial, Superior, Lateral, Obliques).",
+        "explanation": "The inferior rectus muscle is most commonly involved, followed by medial, superior, and lateral recti, leading to restriction of upward gaze."
+      },
+      {
+        "pts": 40,
+        "q": "On orbital CT imaging, what pathognomonic muscular feature differentiates thyroid ophthalmopathy from idiopathic orbital myositis?",
+        "options": [
+          "A) Diffuse calcification of the optic nerve sheath",
+          "B) Fusiform enlargement of muscle bellies with characteristic sparing of the tendinous insertions",
+          "C) Total tendon involvement with scleral melting",
+          "D) Bony erosion of the lacrimal fossa"
+        ],
+        "correct": 1,
+        "hint": "Thyroid orbitopathy spares the tendon attachments at the eyeball insertion.",
+        "explanation": "In thyroid eye disease, CT shows thick muscle bellies with clear sparing of tendons, whereas idiopathic myositis typically involves both tendon and belly."
+      },
+      {
+        "pts": 50,
+        "q": "A patient with severe Graves' orbitopathy develops deteriorating visual acuity, reduced color vision, and a relative afferent pupillary defect. What is the immediate underlying threat and definitive intervention?",
+        "options": [
+          "A) Central retinal vein occlusion; urgent intravitreal anti-VEGF",
+          "B) Dysthyroid optic neuropathy due to apex compression; urgent high-dose IV steroids or surgical orbital decompression",
+          "C) Corneal perforation; immediate tectonic keratoplasty",
+          "D) Rhegmatogenous retinal detachment; vitrectomy"
+        ],
+        "correct": 1,
+        "hint": "Crowding of swollen muscle bellies at the orbital apex compresses the optic nerve.",
+        "explanation": "Dysthyroid optic neuropathy (DON) stems from optic nerve compression at the tight orbital apex by enlarged muscle bellies, requiring pulse IV steroids or 3-wall surgical decompression."
+      }
+    ]
+  },
+  {
+    "topic": "Oncocerciasis",
+    "name": "Oncocerciasis",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What insect vector transmits the filarial nematode parasite Onchocerca volvulus to humans?",
+        "options": [
+          "A) Anopheles mosquito",
+          "B) Simulium blackfly (Simulium damnosum)",
+          "C) Glossina tsetse fly",
+          "D) Phlebotomus sandfly"
+        ],
+        "correct": 1,
+        "hint": "This vector breeds in fast-flowing rivers and streams in endemic tropical regions.",
+        "explanation": "Onchocercosis (river blindness) is transmitted through the bites of infected Simulium blackflies that breed in fast-flowing rivers."
+      },
+      {
+        "pts": 20,
+        "q": "What early corneal lesion pathognomonic for ocular onchocerciasis appears around dying microfilariae in the anterior stroma?",
+        "options": [
+          "A) Dendritic ulcer",
+          "B) Fluffy \"snowflake\" (nummular) corneal infiltrates",
+          "C) Kayser-Fleischer ring",
+          "D) Band keratopathy"
+        ],
+        "correct": 1,
+        "hint": "Inflammatory reaction surrounding dead microfilariae causes temporary, reversible punctate opacities.",
+        "explanation": "Dying microfilariae in the corneal stroma incite focal inflammatory reactions known as 'snowflake' or nummular infiltrates, which resolve without scarring if mild."
+      },
+      {
+        "pts": 30,
+        "q": "Which antiparasitic drug is the standard drug of choice for mass treatment campaigns to control microfilariae in onchocerciasis?",
+        "options": [
+          "A) Diethylcarbamazine (DEC)",
+          "B) Ivermectin",
+          "C) Metronidazole",
+          "D) Albendazole"
+        ],
+        "correct": 1,
+        "hint": "A single annual oral dose paralyzes microfilariae without causing severe systemic Mazzotti reactions.",
+        "explanation": "Ivermectin is the primary microfilaricidal drug used in mass community treatment programs to suppress Onchocerca volvulus infection."
+      },
+      {
+        "pts": 40,
+        "q": "What advanced corneal manifestation of chronic, untreated onchocerciasis leads directly to permanent \"river blindness\"?",
+        "options": [
+          "A) Hydrops",
+          "B) Sclerosing keratitis (opaque vascularized pannus starting inferonasally)",
+          "C) Keratoconus",
+          "D) Corneal keloid"
+        ],
+        "correct": 1,
+        "hint": "Chronic inflammatory keratitis leads to opacification and vascularization advancing from the lower periphery.",
+        "explanation": "Repeated microfilarial death drives progressive sclerosing keratitis, transforming clear cornea into a vascularized, opaque fibrous tissue."
+      },
+      {
+        "pts": 50,
+        "q": "How can living microfilariae of Onchocerca volvulus be directly visualized during physical examination?",
+        "options": [
+          "A) Standard direct ophthalmoscopy of the vitreous",
+          "B) High-power slit-lamp biomicroscopy of the anterior chamber after placing the patient's head down between their knees for 5-10 minutes",
+          "C) Fluorescein angiography of the choroid",
+          "D) Specular microscopy of the endothelium"
+        ],
+        "correct": 1,
+        "hint": "Positioning causes motile parasites in the aqueous humor to sink toward the inferior anterior chamber.",
+        "explanation": "Having the patient sit with their head positioned downwards allows microfilariae in the anterior chamber to sink, enabling clear slit-lamp visualization against the dark pupil."
+      }
+    ]
+  },
+  {
+    "topic": "Retinoblastoma",
+    "name": "Retinoblastoma",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common presenting clinical sign of retinoblastoma in infants?",
+        "options": [
+          "A) Strabismus",
+          "B) Leukocoria (white pupillary reflex / \"cat's eye reflex\")",
+          "C) Red painful eye",
+          "D) Proptosis"
+        ],
+        "correct": 1,
+        "hint": "Parents often notice an abnormal yellowish-white reflection inside the pupil in photographs.",
+        "explanation": "Leukocoria (white pupil) is the presenting complaint in over 60% of children with retinoblastoma."
+      },
+      {
+        "pts": 20,
+        "q": "Retinoblastoma is caused by loss or inactivation of both alleles of the RB1 tumor suppressor gene located on which chromosome?",
+        "options": [
+          "A) Chromosome 11 (11p13)",
+          "B) Chromosome 13 (13q14)",
+          "C) Chromosome 17 (17q21)",
+          "D) Chromosome 22 (22q11)"
+        ],
+        "correct": 1,
+        "hint": "Knudson's two-hit hypothesis was formulated based on studies of this gene at 13q14.",
+        "explanation": "The RB1 gene is located on long arm of chromosome 13 (13q14); biallelic loss of function initiates retinoblastoma."
+      },
+      {
+        "pts": 30,
+        "q": "What histological rosette structure featuring tumor cells surrounding a central clear lumen lined by an apical membrane is pathognomonic for retinoblastoma?",
+        "options": [
+          "A) Homer Wright rosettes",
+          "B) Flexner-Wintersteiner rosettes",
+          "C) Pseudorosettes of Borries",
+          "D) Verocay bodies"
+        ],
+        "correct": 1,
+        "hint": "These rosettes represent specific photoreceptor differentiation.",
+        "explanation": "Flexner-Wintersteiner rosettes consist of columnar tumor cells surrounding a central lumen, indicating cone/rod photoreceptor differentiation."
+      },
+      {
+        "pts": 40,
+        "q": "Hereditary (germline mutation) retinoblastoma differs from sporadic non-hereditary cases in which fundamental clinical way?",
+        "options": [
+          "A) It is always unilateral and presents late in childhood",
+          "B) It typically presents as bilateral or multifocal tumors at an earlier age and predisposes to secondary malignancies such as osteosarcoma",
+          "C) It responds poorly to chemotherapy and never calcifies",
+          "D) It is transmitted via X-linked recessive inheritance"
+        ],
+        "correct": 1,
+        "hint": "All somatic cells carry the first 'hit', so multiple cells undergo malignant transformation early.",
+        "explanation": "Germline retinoblastoma causes bilateral/multifocal involvement, presents earlier (<1 year), and carries a lifelong elevated risk of second primary cancers (e.g., osteosarcoma)."
+      },
+      {
+        "pts": 50,
+        "q": "What constitutes \"trilateral retinoblastoma\"?",
+        "options": [
+          "A) Bilateral intraocular retinoblastoma associated with an ectopic intracranial neuroblastic tumor (usually pinealoblastoma)",
+          "B) Retinoblastoma involving both eyes and the optic chiasm",
+          "C) Retinoblastoma associated with neurofibromatosis type 1 and acoustic neuroma",
+          "D) Retinoblastoma with iris, ciliary body, and choroidal infiltration"
+        ],
+        "correct": 0,
+        "hint": "It involves bilateral ocular tumors plus a mid-line intracranial tumor in the pineal region.",
+        "explanation": "Trilateral retinoblastoma refers to hereditary bilateral retinoblastoma combined with a primary intracranial neuroblastic tumor, most commonly a pinealoblastoma."
+      }
+    ]
+  },
+  {
+    "topic": "Ocular anesthesia",
+    "name": "Ocular anesthesia",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which nerve block is specifically administered prior to cataract surgery to prevent involuntary squeezing of the eyelids (blepharospasm)?",
+        "options": [
+          "A) Retrobulbar block",
+          "B) Facial nerve block (e.g. Van Lint or O'Brien technique)",
+          "C) Infraorbital nerve block",
+          "D) Supratrochlear block"
+        ],
+        "correct": 1,
+        "hint": "It paralyzes the orbicularis oculi muscle supplied by CN VII.",
+        "explanation": "Facial nerve blocks (Van Lint, O'Brien, Atkinson) immobilize the orbicularis oculi muscle to prevent eye squeezing during ocular procedures."
+      },
+      {
+        "pts": 20,
+        "q": "Into which anatomical compartment is local anesthetic solution deposited during a traditional retrobulbar block?",
+        "options": [
+          "A) Subperiosteal space along the orbital roof",
+          "B) Central surgical space (retrobulbar muscle cone)",
+          "C) Subconjunctival space",
+          "D) Anterior chamber"
+        ],
+        "correct": 1,
+        "hint": "The needle penetrates behind the globe inside the cone formed by the rectus muscles.",
+        "explanation": "A retrobulbar injection delivers local anesthetic directly into the intraconal muscle space to block the ciliary ganglion, ciliary nerves, and cranial nerves III, VI, and IV."
+      },
+      {
+        "pts": 30,
+        "q": "What severe, life-threatening complication can occur if a retrobulbar needle pierces the optic nerve sheath, allowing anesthetic to travel retrogradely?",
+        "options": [
+          "A) Sympathetic ophthalmia",
+          "B) Brainstem anesthesia (respiratory arrest and central cardiac depression)",
+          "C) Malignant hyperthermia",
+          "D) Acute angle closure"
+        ],
+        "correct": 1,
+        "hint": "Direct injection into the subarachnoid space around the optic nerve spreads to the central nervous system.",
+        "explanation": "Inadvertent injection into the optic nerve subarachnoid sheath allows anesthetic diffusion to the brainstem, causing drowsiness, cranial nerve palsies, and respiratory/cardiac arrest."
+      },
+      {
+        "pts": 40,
+        "q": "Which long-acting amide local anesthetic agent is frequently combined with lidocaine to extend the duration of regional retrobulbar/peribulbar anesthesia up to 4–8 hours?",
+        "options": [
+          "A) Procaine",
+          "B) Bupivacaine",
+          "C) Cocaine",
+          "D) Tetracaine"
+        ],
+        "correct": 1,
+        "hint": "It has a slower onset but provides potent, prolonged surgical anesthesia and post-op analgesia.",
+        "explanation": "Bupivacaine (0.5% or 0.75%) is combined with lidocaine to provide rapid onset (from lidocaine) alongside prolonged anesthesia and postoperative analgesia (from bupivacaine)."
+      },
+      {
+        "pts": 50,
+        "q": "Why is the enzyme hyaluronidase routine added to local anesthetic mixtures used for peribulbar and retrobulbar blocks?",
+        "options": [
+          "A) To decrease systemic absorption and elevate blood pressure",
+          "B) To hydrolyze hyaluronic acid in interstitial tissue, enhancing drug diffusion and muscle akinesia",
+          "C) To neutralize acidic pH and eliminate injection pain",
+          "D) To prevent postoperative bacterial endophthalmitis"
+        ],
+        "correct": 1,
+        "hint": "It acts as a 'spreading factor' by breaking down connective tissue mucopolysaccharides.",
+        "explanation": "Hyaluronidase breaks down interstitial hyaluronic acid, facilitating rapid retrobulbar/peribulbar tissue diffusion of anesthetic, improving akinesia and reducing onset time."
+      }
+    ]
+  }
+]
