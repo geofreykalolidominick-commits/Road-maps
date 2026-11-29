@@ -1,4 +1,4 @@
-const CACHE_NAME = "sixseven-game-v3";
+const CACHE_NAME = "sixseven-game-v4";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -12,7 +12,12 @@ const CORE_ASSETS = [
   "./internal_medicine.json",
   "./paediatric.json",
   "./radiology.json",
-  "./orthopedic.json"
+  "./orthopedic.json",
+  "./psychiatry.json",
+  "./ent.json",
+  "./ophthalmology.json",
+  "./anesthesia.json",
+  "./community_medicine.json"
 ];
 
 self.addEventListener("install", (event) => {
