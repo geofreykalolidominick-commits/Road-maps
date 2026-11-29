@@ -292,17 +292,20 @@
     const QUESTION_DURATION_SECONDS = 90;
     const LOCAL_SESSION_KEY = "sixseven_active_session_v1";
 
-    let SUBJECTS = [
+    const MD3_DEFAULT_SUBJECTS = [
       { id: "surgery", label: "Surgery" },
       { id: "obgy", label: "OBGY" },
       { id: "internal_medicine", label: "Internal Medicine" },
       { id: "paediatric", label: "Paediatric" },
-      { id: "radiology", label: "Radiology" },
-      { id: "orthopedic", label: "Orthopedic" }
+      { id: "radiology", label: "Radiology" }
     ];
 
-    const MD3_DEFAULT_SUBJECTS = [
-      { id: "radiology", label: "Radiology" }
+    const MD4_DEFAULT_SUBJECTS = [
+      { id: "psychiatry", label: "Psychiatry" },
+      { id: "ent", label: "Otorhinolaryngology" },
+      { id: "ophthalmology", label: "Ophthalmology" },
+      { id: "anesthesia", label: "Anesthesia" },
+      { id: "community_medicine", label: "Community Medicine" }
     ];
 
     const MD5_DEFAULT_SUBJECTS = [
@@ -313,11 +316,20 @@
       { id: "orthopedic", label: "Orthopedic" }
     ];
 
+    const MD3_IDS = new Set(MD3_DEFAULT_SUBJECTS.map((s) => s.id));
+    const MD4_IDS = new Set(MD4_DEFAULT_SUBJECTS.map((s) => s.id));
+
+    let SUBJECTS = [
+      ...MD5_DEFAULT_SUBJECTS,
+      ...MD3_DEFAULT_SUBJECTS,
+      ...MD4_DEFAULT_SUBJECTS
+    ];
+
     let YEAR_SUBJECT_MAP = {
       MD1: [],
       MD2: [],
       MD3: [...MD3_DEFAULT_SUBJECTS],
-      MD4: [],
+      MD4: [...MD4_DEFAULT_SUBJECTS],
       MD5: [...MD5_DEFAULT_SUBJECTS]
     };
 
@@ -331,7 +343,7 @@
     };
 
     function getTopicTitle(topicObj, fallbackIndex = 0) {
-      return topicObj?.topic || topicObj?.name || `Topic ${fallbackIndex + 1}`;
+      return topicObj?.topic || topicObj?.name || topicObj?.title || `Topic ${fallbackIndex + 1}`;
     }
 
     function getQuestionPoints(item, colIndex = 0) {
@@ -639,7 +651,7 @@
       els.subjectTilesGrid.innerHTML = "";
 
       if (yearSubjects.length === 0) {
-        els.yearSubjectsStatus.textContent = `No subjects added for ${state.selectedYear} yet. Select MD3 or MD5 to view available clinical subjects.`;
+        els.yearSubjectsStatus.textContent = `No subjects added for ${state.selectedYear} yet. Select MD3, MD4, or MD5 to view available clinical subjects.`;
         return;
       }
 
@@ -1185,7 +1197,7 @@
         const subs = getRevisionSubjectsForYear(revState.year);
         els.revSubjectGrid.innerHTML = "";
         if (subs.length === 0) {
-          els.revSubjectGrid.innerHTML = `<div class="status-line">No subjects configured for ${revState.year} yet. Select MD3 or MD5 to study available subjects.</div>`;
+          els.revSubjectGrid.innerHTML = `<div class="status-line">No subjects configured for ${revState.year} yet. Select MD3, MD4, or MD5 to study available subjects.</div>`;
         } else {
           subs.forEach((s) => {
             const btn = document.createElement("button");
@@ -1751,12 +1763,30 @@
           if (Array.isArray(manifest) && manifest.length > 0) {
             const valid = manifest.filter((item) => item && typeof item.id === "string" && typeof item.label === "string");
             if (valid.length > 0) {
-              SUBJECTS = valid;
-              const md3List = valid.filter((item) => item.id === "radiology");
-              const md5List = valid.filter((item) => item.id !== "radiology");
-              YEAR_SUBJECT_MAP.MD3 = md3List.length > 0 ? md3List : [...MD3_DEFAULT_SUBJECTS];
-              YEAR_SUBJECT_MAP.MD5 = md5List;
-              const visiblePool = [...YEAR_SUBJECT_MAP.MD3, ...YEAR_SUBJECT_MAP.MD5];
+              const mergedMap = new Map(SUBJECTS.map((s) => [s.id, s]));
+              valid.forEach((item) => mergedMap.set(item.id, { id: item.id, label: item.label }));
+              SUBJECTS = Array.from(mergedMap.values());
+
+              const explicitMd3 = valid.filter((item) => item.year === "MD3");
+              const explicitMd4 = valid.filter((item) => item.year === "MD4" || MD4_IDS.has(item.id));
+              const explicitMd5 = valid.filter((item) => item.year === "MD5");
+
+              const hasExplicitYears = explicitMd3.length > 0 || explicitMd4.length > 0 || explicitMd5.length > 0;
+
+              if (hasExplicitYears) {
+                YEAR_SUBJECT_MAP.MD3 = explicitMd3.length > 0 ? explicitMd3 : [...MD3_DEFAULT_SUBJECTS];
+                YEAR_SUBJECT_MAP.MD4 = explicitMd4.length > 0 ? explicitMd4 : [...MD4_DEFAULT_SUBJECTS];
+                YEAR_SUBJECT_MAP.MD5 = explicitMd5.length > 0 ? explicitMd5 : [...MD5_DEFAULT_SUBJECTS];
+              } else {
+                const md3Fallback = valid.filter((item) => MD3_IDS.has(item.id));
+                const md4Fallback = valid.filter((item) => MD4_IDS.has(item.id));
+                const md5Fallback = valid.filter((item) => !MD4_IDS.has(item.id));
+                YEAR_SUBJECT_MAP.MD3 = md3Fallback.length > 0 ? md3Fallback : [...MD3_DEFAULT_SUBJECTS];
+                YEAR_SUBJECT_MAP.MD4 = md4Fallback.length > 0 ? md4Fallback : [...MD4_DEFAULT_SUBJECTS];
+                YEAR_SUBJECT_MAP.MD5 = md5Fallback.length > 0 ? md5Fallback : [...MD5_DEFAULT_SUBJECTS];
+              }
+
+              const visiblePool = [...YEAR_SUBJECT_MAP.MD3, ...YEAR_SUBJECT_MAP.MD4, ...YEAR_SUBJECT_MAP.MD5];
               if (visiblePool.length > 0 && !visiblePool.some((s) => s.id === state.selectedSubject)) {
                 state.selectedSubject = visiblePool[0].id;
               }
@@ -1805,13 +1835,14 @@
             if (!YEAR_SUBJECT_MAP[yr] || YEAR_SUBJECT_MAP[yr].length === 0) {
               YEAR_SUBJECT_MAP[yr] = entries.map((e) => ({
                 id: e.id,
-                label: e.label || e.id
+                label: e.label || e.title || e.id
               }));
             }
 
             await Promise.all(
               entries.map(async (entry) => {
                 if (!entry || !entry.id) return;
+                const entryLabel = entry.label || entry.title || getSubjectLabel(entry.id);
                 const topicsCollected = [];
                 const fileList = Array.isArray(entry.files) && entry.files.length > 0
                   ? entry.files
@@ -1834,7 +1865,7 @@
 
                 if (topicsCollected.length > 0) {
                   REVISION_BANK[yr][entry.id] = {
-                    label: entry.label || getSubjectLabel(entry.id),
+                    label: entryLabel,
                     topics: topicsCollected
                   };
                 }
