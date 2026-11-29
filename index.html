@@ -292,6 +292,7 @@
     const QUESTION_DURATION_SECONDS = 90;
     const LOCAL_SESSION_KEY = "sixseven_active_session_v1";
     const SUBSCRIBER_ONLY_MESSAGE = "Oops, this subject is reserved for Sixseven Subscribers only";
+    const EMPTY_YEAR_SUBSCRIBER_MESSAGE = "Oops! This part is reserved for Subscribers only🧐";
 
     const MD3_DEFAULT_SUBJECTS = [
       { id: "surgery", label: "Surgery" },
@@ -642,7 +643,11 @@
       els.subjectTilesGrid.innerHTML = "";
 
       if (yearSubjects.length === 0) {
-        els.yearSubjectsStatus.textContent = `No subjects added for ${state.selectedYear} yet. Select MD3, MD4, or MD5 to view available clinical subjects.`;
+        if (state.selectedYear === "MD1" || state.selectedYear === "MD2") {
+          els.yearSubjectsStatus.textContent = EMPTY_YEAR_SUBSCRIBER_MESSAGE;
+        } else {
+          els.yearSubjectsStatus.textContent = `No subjects added for ${state.selectedYear} yet. Select MD3, MD4, or MD5 to view available clinical subjects.`;
+        }
         return;
       }
 
@@ -1043,7 +1048,7 @@
       if (!hasQuestionsForSubject(state.selectedSubject)) {
         els.boardBanner.className = "board-banner waiting";
         els.boardBannerText.textContent = SUBSCRIBER_ONLY_MESSAGE;
-        els.boardBannerRule.textContent = "Subscribers Only";
+        els.boardBannerRule.textContent = "";
       } else if (state.gameOver) {
         els.boardBanner.className = "board-banner";
         els.boardBannerText.textContent = `${subjLabel} match finished! Review the board or open menu to reset.`;
@@ -1205,7 +1210,10 @@
         const subs = getRevisionSubjectsForYear(revState.year);
         els.revSubjectGrid.innerHTML = "";
         if (subs.length === 0) {
-          els.revSubjectGrid.innerHTML = `<div class="status-line">No subjects configured for ${revState.year} yet. Select MD3, MD4, or MD5 to study available subjects.</div>`;
+          const msg = (revState.year === "MD1" || revState.year === "MD2")
+            ? EMPTY_YEAR_SUBSCRIBER_MESSAGE
+            : `No subjects configured for ${revState.year} yet. Select MD3, MD4, or MD5 to study available subjects.`;
+          els.revSubjectGrid.innerHTML = `<div class="status-line">${msg}</div>`;
         } else {
           subs.forEach((s) => {
             const btn = document.createElement("button");
