@@ -1,8 +1,19 @@
 [
-  { "id": "surgery", "label": "Surgery" },
-  { "id": "obgy", "label": "OBGY" },
-  { "id": "internal_medicine", "label": "Internal Medicine" },
-  { "id": "paediatric", "label": "Paediatric" },
-  { "id": "radiology", "label": "Radiology" },
-  { "id": "orthopedic", "label": "Orthopedic" }
+  { "id": "surgery", "label": "Surgery", "year": "MD3" },
+  { "id": "obgy", "label": "OBGY", "year": "MD3" },
+  { "id": "internal_medicine", "label": "Internal Medicine", "year": "MD3" },
+  { "id": "paediatric", "label": "Paediatric", "year": "MD3" },
+  { "id": "radiology", "label": "Radiology", "year": "MD3" },
+
+  { "id": "psychiatry", "label": "Psychiatry", "year": "MD4" },
+  { "id": "ent", "label": "Otorhinolaryngology", "year": "MD4" },
+  { "id": "ophthalmology", "label": "Ophthalmology", "year": "MD4" },
+  { "id": "anesthesia", "label": "Anesthesia", "year": "MD4" },
+  { "id": "community_medicine", "label": "Community Medicine", "year": "MD4" },
+
+  { "id": "surgery", "label": "Surgery", "year": "MD5" },
+  { "id": "obgy", "label": "OBGY", "year": "MD5" },
+  { "id": "internal_medicine", "label": "Internal Medicine", "year": "MD5" },
+  { "id": "paediatric", "label": "Paediatric", "year": "MD5" },
+  { "id": "orthopedic", "label": "Orthopedic", "year": "MD5" }
 ]
