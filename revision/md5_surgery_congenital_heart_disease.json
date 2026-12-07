@@ -1,0 +1,605 @@
+{
+  "name": "Congenital Heart Disease",
+  "questions": [
+    {
+      "q": "What is the overall incidence of congenital heart disease (CHD) in live births worldwide?",
+      "options": [
+        "A) Approximately 8 to 10 per 1,000 live births (0.8% to 1%)",
+        "B) Approximately 0.1 per 1,000 live births",
+        "C) Exactly 50 per 1,000 live births",
+        "D) 150 per 1,000 live births"
+      ],
+      "correct": 0,
+      "hint": "It affects nearly 1 out of every 100 live-born infants.",
+      "explanation": "Congenital heart disease occurs in approximately 8 to 10 per 1,000 live births (~0.8% - 1%), making it the most common category of major congenital structural malformations."
+    },
+    {
+      "q": "What is the single most common congenital cardiac defect overall in live-born infants?",
+      "options": [
+        "A) Atrial Septal Defect (ASD)",
+        "B) Ventricular Septal Defect (VSD)",
+        "C) Coarctation of the Aorta",
+        "D) Tetralogy of Fallot"
+      ],
+      "correct": 1,
+      "hint": "Accounts for 30% to 40% of all congenital cardiac malformations.",
+      "explanation": "Ventricular Septal Defect (VSD) is the most common congenital heart lesion, representing roughly 30% to 40% of all congenital cardiac anomalies."
+    },
+    {
+      "q": "What is the most common subtype of Ventricular Septal Defect (VSD) observed clinically and pathologically?",
+      "options": [
+        "A) Muscular VSD",
+        "B) Inlet VSD",
+        "C) Perimembranous VSD",
+        "D) Supracristal (Doubly committed) VSD"
+      ],
+      "correct": 2,
+      "hint": "Located near the membranous septum and septal leaflet of the tricuspid valve.",
+      "explanation": "Perimembranous VSD accounts for 70% to 80% of all VSDs. It occurs in the membranous portion of the interventricular septum near the AV node."
+    },
+    {
+      "q": "What classic auscultatory finding is characteristic of a small, restrictive Ventricular Septal Defect (VSD)?",
+      "options": [
+        "A) Continuous machinery murmur in the left infraclavicular region",
+        "B) Fixed, wide splitting of S2 with a soft systolic ejection murmur",
+        "C) Diastolic rumbling murmur at the apex",
+        "D) Harsh, loud holosystolic (pansystolic) murmur heard best at the lower left sternal border"
+      ],
+      "correct": 3,
+      "hint": "High pressure gradient between left and right ventricles throughout contraction.",
+      "explanation": "A restrictive VSD creates a high pressure gradient from LV to RV throughout systole, generating a loud, harsh holosystolic (pansystolic) murmur at the left lower sternal border."
+    },
+    {
+      "q": "What hemodynamic change occurs in Eisenmenger syndrome secondary to an uncorrected long-standing Left-to-Right shunt?",
+      "options": [
+        "A) Irreversible elevation of Pulmonary Vascular Resistance (PVR) leading to reversal of shunt from Right-to-Left and clinical cyanosis",
+        "B) Sudden drop in pulmonary artery pressure resulting in massive left heart failure",
+        "C) Complete resolution of pulmonary hypertension with spontaneous defect closure",
+        "D) Conversion into a severe aortic coarctation"
+      ],
+      "correct": 0,
+      "hint": "Chronic high pulmonary blood flow causes pulmonary vascular remodeling and shunt reversal.",
+      "explanation": "Eisenmenger syndrome occurs when chronic high-flow L-to-R shunts cause pulmonary muscular pulmonary vascular disease and irreversible pulmonary HTN, raising right-sided pressure above left-sided pressure and reversing the shunt to Right-to-Left, resulting in cyanosis."
+    },
+    {
+      "q": "What is the most common subtype of Atrial Septal Defect (ASD)?",
+      "options": [
+        "A) Ostium primum ASD",
+        "B) Ostium secundum ASD",
+        "C) Sinus venosus ASD",
+        "D) Coronary sinus ASD"
+      ],
+      "correct": 1,
+      "hint": "Located in the region of the fossa ovalis in the mid-atrial septum.",
+      "explanation": "Ostium secundum ASD accounts for ~70% to 80% of all ASD cases, located in the central fossa ovalis region."
+    },
+    {
+      "q": "Which cardiac physical examination finding is considered pathognomonic for an uncomplicated Atrial Septal Defect (ASD)?",
+      "options": [
+        "A) Water-hammer pulse with wide pulse pressure",
+        "B) Holosystolic murmur radiating to the axilla",
+        "C) Fixed, wide splitting of the second heart sound (S2)",
+        "D) Systolic click followed by a mid-systolic crescendo-decrescendo murmur"
+      ],
+      "correct": 2,
+      "hint": "Respiratory variation does not change the RV volume overload and delayed pulmonary valve closure.",
+      "explanation": "ASD causes persistent volume overload of the right heart. Delayed pulmonary valve closure (P2) occurs equally during inspiration and expiration, producing a fixed, wide split S2."
+    },
+    {
+      "q": "Which congenital heart defect is associated with Down syndrome (Trisomy 21)?",
+      "options": [
+        "A) Coarctation of the aorta",
+        "B) Transposition of the great arteries",
+        "C) Isolated bicuspid aortic valve",
+        "D) Complete Atrioventricular Septal Defect (AVSD / Endocardial Cushion Defect)"
+      ],
+      "correct": 3,
+      "hint": "Involves defects in both atrial and ventricular septa with a single common AV valve.",
+      "explanation": "Atrioventricular Septal Defect (AVSD) / Endocardial Cushion Defect is strongly associated with Down syndrome (Trisomy 21), occurring in up to 40% of infants with Down syndrome."
+    },
+    {
+      "q": "The ductus arteriosus vascular channel connects which two major embryological vessels in fetal circulation?",
+      "options": [
+        "A) Left pulmonary artery and Descending aorta (just distal to the left subclavian artery)",
+        "B) Superior vena cava and Right atrium",
+        "C) Ascending aorta and Inferior vena cava",
+        "D) Pulmonary vein and Left atrium"
+      ],
+      "correct": 0,
+      "hint": "Shunts deoxygenated blood from the pulmonary trunk directly into the descending aorta to bypass uninflated fetal lungs.",
+      "explanation": "The ductus arteriosus connects the bifurcation of the pulmonary artery (or left pulmonary artery) to the descending thoracic aorta just distal to the left subclavian artery takeoff."
+    },
+    {
+      "q": "What characteristic physical murmur is heard in a child with a Patent Ductus Arteriosus (PDA)?",
+      "options": [
+        "A) Harsh crescendo-decrescendo systolic murmur at the right upper sternal border",
+        "B) Continuous 'machinery-like' murmur best heard at the left infraclavicular area",
+        "C) Soft diastolic decrescendo murmur at the left lower sternal border",
+        "D) Pansystolic murmur at the apex radiating to the back"
+      ],
+      "correct": 1,
+      "hint": "Persists throughout both systole and diastole due to a continuous aorta-to-PA pressure gradient.",
+      "explanation": "Because aortic pressure exceeds pulmonary artery pressure throughout both systole and diastole, a continuous 'machinery' murmur is heard in the left infraclavicular area in PDA."
+    },
+    {
+      "q": "Which intravenous pharmacological agent is administered to promote closure of a hemodynamically significant Patent Ductus Arteriosus (PDA) in premature infants?",
+      "options": [
+        "A) Prostaglandin E1 (Alprostadil)",
+        "B) Epinephrine",
+        "C) Indomethacin (or Ibuprofen)",
+        "D) Furosemide"
+      ],
+      "correct": 2,
+      "hint": "A non-steroidal anti-inflammatory drug (NSAID) that inhibits prostaglandin synthesis.",
+      "explanation": "NSAIDs such as Indomethacin or IV Ibuprofen inhibit cyclooxygenase (COX), suppressing prostaglandin synthesis and driving functional/anatomical closure of the ductus arteriosus in premature neonates."
+    },
+    {
+      "q": "What intravenous medication is administered to KEEP the ductus arteriosus OPEN in neonates with ductal-dependent congenital cardiac lesions?",
+      "options": [
+        "A) Indomethacin",
+        "B) Digoxin",
+        "C) Dopamine",
+        "D) Prostaglandin E1 (Alprostadil)"
+      ],
+      "correct": 3,
+      "hint": "Maintains smooth muscle relaxation of the ductal tissue prior to surgery.",
+      "explanation": "Infusion of Prostaglandin E1 (Alprostadil) maintains ductal patency in neonates with ductal-dependent lesions (e.g., TGA, severe coarctation, HLHS, pulmonary atresia) to ensure systemic or pulmonary blood flow."
+    },
+    {
+      "q": "Coarctation of the aorta typically occurs in which specific anatomical location along the aortic arch?",
+      "options": [
+        "A) Just distal to the left subclavian artery takeoff, opposite the insertion of the ductus arteriosus (juxtaductal)",
+        "B) At the aortic valve root",
+        "C) At the abdominal aorta renal artery bifurcation",
+        "D) Proximal to the brachiocephalic (innominate) artery"
+      ],
+      "correct": 0,
+      "hint": "Juxtaductal location near the ligamentum arteriosum.",
+      "explanation": "Aortic coarctation is typically located in the aortic isthmus, just distal to the left subclavian artery origin opposite the ductus arteriosus (juxtaductal coarctation)."
+    },
+    {
+      "q": "Which clinical vascular sign is diagnostic of Coarctation of the Aorta on physical examination?",
+      "options": [
+        "A) Pulsus paradoxus",
+        "B) Radio-femoral pulse delay and upper extremity hypertension with diminished/weak lower extremity pulses",
+        "C) Pulsus alternans",
+        "D) Carotid bruit with normal leg BP"
+      ],
+      "correct": 1,
+      "hint": "High pressure proximal to the narrowing; low delayed pressure distal to the narrowing.",
+      "explanation": "Coarctation produces hypertension in the upper limbs (proximal to obstruction) and diminished, delayed femoral pulses (radio-femoral delay) with low blood pressure in the legs."
+    },
+    {
+      "q": "What classic chest radiograph sign is seen in older children and adults with Coarctation of the Aorta due to intercostal collateral vessel enlargement?",
+      "options": [
+        "A) Boot-shaped heart (coeur en sabot)",
+        "B) Snowman sign (figure-of-8 sign)",
+        "C) Rib notching (inferior border of 3rd to 8th ribs) and the '3 sign' on barium swallow / chest radiograph",
+        "D) Egg-on-a-string appearance"
+      ],
+      "correct": 2,
+      "hint": "Dilated intercostal collateral arteries erode the lower margin of the ribs.",
+      "explanation": "Collateral flow through dilated, tortuous intercostal arteries erodes the inferior borders of the 3rd to 8th ribs (rib notching). The indented aorta creates the classic '3 sign'."
+    },
+    {
+      "q": "What cardiac valve anomaly is present in up to 50% to 85% of patients with Coarctation of the Aorta?",
+      "options": [
+        "A) Tricuspid atresia",
+        "B) Mitral valve prolapse",
+        "C) Ebstein anomaly",
+        "D) Bicuspid aortic valve"
+      ],
+      "correct": 3,
+      "hint": "A two-leaflet aortic valve condition associated with aortic arch malformations.",
+      "explanation": "Bicuspid aortic valve is the most common associated cardiac anomaly in coarctation of the aorta, present in 50% to 85% of cases."
+    },
+    {
+      "q": "Which genetic syndrome in females is strongly associated with Coarctation of the Aorta?",
+      "options": [
+        "A) Turner syndrome (45,XO)",
+        "B) Marfan syndrome",
+        "C) Klinefelter syndrome (47,XXY)",
+        "D) DiGeorge syndrome (22q11.2 microdeletion)"
+      ],
+      "correct": 0,
+      "hint": "Presents with short stature, webbed neck, primary amenorrhea, and 45,XO karyotype.",
+      "explanation": "Turner syndrome (45,XO) is strongly associated with left-sided heart lesions, particularly coarctation of the aorta (15-20%) and bicuspid aortic valve."
+    },
+    {
+      "q": "What are the four anatomical features that define Tetralogy of Fallot (ToF)?",
+      "options": [
+        "A) ASD, VSD, PDA, and Coarctation of Aorta",
+        "B) VSD, Right Ventricular Outflow Tract Obstruction (Pulmonary Stenosis), Overriding Aorta, and Right Ventricular Hypertrophy",
+        "C) Transposition of Great Arteries, VSD, Mitral Atresia, and ASD",
+        "D) Tricuspid Atresia, ASD, VSD, and Pulmonary Hypertension"
+      ],
+      "correct": 1,
+      "hint": "Remember the mnemonic PROVe: Pulmonary stenosis, Right ventricular hypertrophy, Overriding aorta, VSD.",
+      "explanation": "Tetralogy of Fallot comprises: (1) Large subaortic VSD, (2) RVOT obstruction (pulmonary infundibular stenosis), (3) Overriding aorta, and (4) Secondary Right Ventricular Hypertrophy."
+    },
+    {
+      "q": "What primary embryological defect causes Tetralogy of Fallot during cardiac development?",
+      "options": [
+        "A) Failure of septum secundum growth",
+        "B) Absence of tricuspid valve formation",
+        "C) Anterior and cephalad deviation of the infundibular (conal) septum",
+        "D) Failure of the ductus arteriosus to close"
+      ],
+      "correct": 2,
+      "hint": "Antero-superior displacement of the conotruncal septum.",
+      "explanation": "Antero-superior (anterior and cephalad) displacement of the infundibular (conal) septum leads directly to RVOT narrowing, subaortic VSD, overriding aorta, and secondary RV hypertrophy."
+    },
+    {
+      "q": "What determines the degree of cyanosis and overall clinical severity in an infant with Tetralogy of Fallot?",
+      "options": [
+        "A) The size of the atrial septum",
+        "B) The presence of a patent ductus arteriosus alone",
+        "C) The caliber of the left coronary artery",
+        "D) The severity of Right Ventricular Outflow Tract (RVOT) obstruction / pulmonary stenosis"
+      ],
+      "correct": 3,
+      "hint": "Greater infundibular narrowing forces more deoxygenated blood across the VSD into the aorta.",
+      "explanation": "The degree of RVOT obstruction dictates the severity of R-to-L shunting across the VSD. Severe RVOT obstruction leads to marked right-to-left shunting and severe cyanosis."
+    },
+    {
+      "q": "What classic appearance is seen on chest radiograph in patients with Tetralogy of Fallot?",
+      "options": [
+        "A) Boot-shaped heart (coeur en sabot) with concavity at the main pulmonary artery segment and dark (oligemic) lung fields",
+        "B) Snowman sign (figure-of-8)",
+        "C) Egg-on-a-string contour",
+        "D) Water-bottle cardiac silhouette"
+      ],
+      "correct": 0,
+      "hint": "RV hypertrophy causes apex elevation while pulmonary artery hypoplasia causes a concave waist.",
+      "explanation": "In ToF, RV hypertrophy uplifts the apex and pulmonary artery hypoplasia creates a concave pulmonary waist, resulting in the classic 'boot-shaped heart' (coeur en sabot)."
+    },
+    {
+      "q": "During a hypercyanotic 'Tet spell' in a child with Tetralogy of Fallot, why does placing the child in a knee-chest (or squatting) position relieve cyanosis?",
+      "options": [
+        "A) It decreases Systemic Vascular Resistance (SVR)",
+        "B) It increases Systemic Vascular Resistance (SVR), which reduces Right-to-Left shunting across the VSD and forces more blood into the pulmonary circulation",
+        "C) It immediately closes the VSD mechanically",
+        "D) It increases venous return to the right atrium only"
+      ],
+      "correct": 1,
+      "hint": "Kinking the femoral arteries increases left-sided resistance to favor pulmonary flow.",
+      "explanation": "Squatting/knee-chest position kinks femoral arteries, raising SVR (left heart pressure). This reduces the Right-to-Left shunt across the VSD and directs more deoxygenated blood through the stenotic RVOT into the pulmonary arteries."
+    },
+    {
+      "q": "What initial medical management protocol is indicated for an acute hypercyanotic 'Tet spell' in an infant with Tetralogy of Fallot?",
+      "options": [
+        "A) High-dose IV loop diuretics and immediate standing positioning",
+        "B) IV Digoxin bolus and hyperventilation with room air",
+        "C) Knee-chest position, 100% Oxygen, IV Morphine, IV fluid bolus, and IV Beta-blockers (Propranolol)",
+        "D) Inhaled nitric oxide and systemic vasodilators (Nitroprusside)"
+      ],
+      "correct": 2,
+      "hint": "Calm the child, increase SVR, relax infundibular muscle spasm, and expand intravascular volume.",
+      "explanation": "Tet spell management includes: (1) Knee-chest position, (2) Oxygen, (3) Morphine (calms child, reduces respiratory drive), (4) IV fluids (increases RV preload), and (5) Propranolol/Esmolol (relaxes infundibular spasm)."
+    },
+    {
+      "q": "What structural anatomical rearrangement defines Transposition of the Great Arteries (TGA)?",
+      "options": [
+        "A) Aorta arises from the Left Atrium and Pulmonary Artery arises from the Right Atrium",
+        "B) Both great vessels arise entirely from the Left Ventricle",
+        "C) Pulmonary Artery and Aorta merge into a single truncal vessel",
+        "D) Aorta arises from the Right Ventricle and Pulmonary Artery arises from the Left Ventricle"
+      ],
+      "correct": 3,
+      "hint": "Ventriculoarterial discordance where systemic and pulmonary circulations run in parallel.",
+      "explanation": "In TGA, ventriculoarterial discordance exists: the Aorta originates anteriorly from the RV (carrying deoxygenated blood back to the body) and the Pulmonary Artery originates posteriorly from the LV (carrying oxygenated blood back to the lungs)."
+    },
+    {
+      "q": "Why is Transposition of the Great Arteries (TGA) lethal at birth unless a mixing communication (ASD, VSD, or PDA) exists?",
+      "options": [
+        "A) Systemic and pulmonary circulations function in two separate, parallel, closed loops rather than in series",
+        "B) The pulmonary circulation is completely absent",
+        "C) Coronary blood flow is completely blocked",
+        "D) The heart rate cannot exceed 20 beats per minute"
+      ],
+      "correct": 0,
+      "hint": "Without a mixing connection, oxygenated pulmonary venous blood never reaches the systemic circulation.",
+      "explanation": "TGA creates two independent parallel circulations. Survival requires an anatomical shunt (PDA, ASD, or VSD) to allow mixing of oxygenated and deoxygenated blood between the two circuits."
+    },
+    {
+      "q": "What classic radiological sign is seen on chest X-ray in a neonate with Transposition of the Great Arteries (TGA)?",
+      "options": [
+        "A) Boot-shaped heart",
+        "B) 'Egg-on-a-string' appearance (narrow mediastinum with cardiomegaly)",
+        "C) Snowman sign",
+        "D) Rib notching"
+      ],
+      "correct": 1,
+      "hint": "Narrow superior mediastinal shadow due to superimposed great arteries.",
+      "explanation": "Because the aorta is directly anterior to the pulmonary artery, the superior mediastinal shadow is narrow, creating the classic 'egg-on-a-string' or 'egg-on-side' appearance on CXR."
+    },
+    {
+      "q": "What urgent bedside catheter procedure can be performed in a cyanotic neonate with Transposition of the Great Arteries (TGA) who has an inadequate interatrial communication?",
+      "options": [
+        "A) Coarctation stent placement",
+        "B) Pulmonary valve balloon valvuloplasty",
+        "C) Balloon Atrial Septostomy (Rashkind procedure)",
+        "D) Transcatheter aortic valve replacement (TAVR)"
+      ],
+      "correct": 2,
+      "hint": "Using a balloon catheter to rupture the atrial septum and create an ASD for mixing.",
+      "explanation": "Rashkind balloon atrial septostomy pulls an inflated balloon catheter across the foramen ovale to tear the septum, creating a large ASD to improve interatrial blood mixing."
+    },
+    {
+      "q": "What is the definitive surgical operation of choice for complete anatomical repair of Transposition of the Great Arteries (TGA) in the first 2-3 weeks of life?",
+      "options": [
+        "A) Mustard atrial switch procedure",
+        "B) Senning atrial switch procedure",
+        "C) Blalock-Taussig shunt",
+        "D) Arterial Switch Operation (Jatene procedure) with coronary artery translocation"
+      ],
+      "correct": 3,
+      "hint": "Anatomical correction restoring LV as systemic ventricle and transecting/re-attaching great vessels and coronaries.",
+      "explanation": "The Jatene Arterial Switch Operation transects both great arteries, switches them to their proper anatomical ventricles, and translocates the coronary arteries to the new neoaorta. Performed in early infancy."
+    },
+    {
+      "q": "In Truncus Arteriosus, what embryological structure failed to divide properly during cardiac development?",
+      "options": [
+        "A) Conotruncal (bulbar) ridges failure of septation into separate aorta and pulmonary artery",
+        "B) Septum secundum",
+        "C) Ductus venosus",
+        "D) Sinus venosus"
+      ],
+      "correct": 0,
+      "hint": "Single great arterial trunk arising from the heart supplying systemic, pulmonary, and coronary circulations.",
+      "explanation": "Truncus arteriosus results from failure of neural crest-derived conotruncal ridges to septate into the ascending aorta and pulmonary trunk, leaving a single large vessel riding over a VSD."
+    },
+    {
+      "q": "Which microdeletion syndrome is strongly associated with Truncus Arteriosus and Interrupted Aortic Arch?",
+      "options": [
+        "A) Trisomy 18 (Edward syndrome)",
+        "B) 22q11.2 microdeletion (DiGeorge syndrome / Velocardiofacial syndrome)",
+        "C) Trisomy 13 (Patau syndrome)",
+        "D) 5p deletion (Cri-du-chat syndrome)"
+      ],
+      "correct": 1,
+      "hint": "Associated with thymic hypoplasia, hypocalcemia (hypoparathyroidism), and conotruncal cardiac defects.",
+      "explanation": "DiGeorge syndrome (22q11.2 deletion) is strongly associated with conotruncal malformations, particularly Truncus Arteriosus (33%) and Interrupted Aortic Arch."
+    },
+    {
+      "q": "What anatomical feature characterizes Tricuspid Atresia?",
+      "options": [
+        "A) Overriding tricuspid valve with dual outlets",
+        "B) Stenosis of the pulmonary vein orifices",
+        "C) Complete absence of the tricuspid valve with no direct communication between right atrium and right ventricle",
+        "D) Transposition of the vena cavae"
+      ],
+      "correct": 2,
+      "hint": "Solid fibrous tissue replaces the right AV valve; blood must exit RA via ASD/PFO.",
+      "explanation": "Tricuspid atresia is characterized by total absence of the tricuspid valve. Blood leaves the RA via an obligatory ASD/PFO into the left heart, leading to RV hypoplasia."
+    },
+    {
+      "q": "In Total Anomalous Pulmonary Venous Return (TAPVR), where do the four pulmonary veins abnormally drain?",
+      "options": [
+        "A) Directly into the Left Atrium",
+        "B) Into the descending aorta",
+        "C) Into the left ventricle",
+        "D) Into the systemic venous circulation (RA, SVC, IVC, or coronary sinus) rather than the Left Atrium"
+      ],
+      "correct": 3,
+      "hint": "All oxygenated pulmonary venous blood empties into the right side of the heart.",
+      "explanation": "In TAPVR, all 4 pulmonary veins fail to connect to the Left Atrium and instead drain anomalously into the systemic venous system (e.g., SVC, coronary sinus, or IVC), requiring an ASD for left-sided filling."
+    },
+    {
+      "q": "What classic chest X-ray appearance is pathognomonic for supracardiac Total Anomalous Pulmonary Venous Return (TAPVR Type I)?",
+      "options": [
+        "A) 'Snowman' sign (or 'Figure-of-8' contour)",
+        "B) Boot-shaped heart",
+        "C) Egg-on-a-string appearance",
+        "D) Water-bottle heart"
+      ],
+      "correct": 0,
+      "hint": "Dilated vertical vein, left innominate vein, and right SVC create a large upper shadow above the heart shadow.",
+      "explanation": "Supracardiac TAPVR creates a prominent superior shadow (vertical vein + innominate vein + SVC) above the cardiac shadow, giving the classic 'Snowman' or 'Figure-of-8' silhouette."
+    },
+    {
+      "q": "What structural cardiac displacement defines Ebstein Anomaly?",
+      "options": [
+        "A) Superior displacement of the aortic valve into the pulmonary trunk",
+        "B) Downward (apical) displacement of the septal and posterior leaflets of the tricuspid valve into the Right Ventricle, creating an 'atrialized' right ventricle",
+        "C) Inversion of the mitral and tricuspid valves",
+        "D) Hypoplasia of the left atrium"
+      ],
+      "correct": 1,
+      "hint": "Adhesion of tricuspid leaflets to the RV myocardium, enlarging the right atrium at the expense of the right ventricle.",
+      "explanation": "Ebstein anomaly features apical displacement of the septal and posterior tricuspid leaflets into the RV cavity. This divides the RV into a thin-walled 'atrialized' RV and a small functional RV."
+    },
+    {
+      "q": "Maternal exposure to which drug during the first trimester of pregnancy is linked to Ebstein Anomaly in the offspring?",
+      "options": [
+        "A) Acetaminophen",
+        "B) Insulin",
+        "C) Lithium",
+        "D) Penicillin"
+      ],
+      "correct": 2,
+      "hint": "A mood stabilizer used for bipolar disorder.",
+      "explanation": "Maternal lithium ingestion during early pregnancy increases the risk of congenital heart defects, classically Ebstein anomaly of the tricuspid valve."
+    },
+    {
+      "q": "What accessory pathway cardiac arrhythmia is frequently associated with Ebstein Anomaly?",
+      "options": [
+        "A) Torsades de pointes",
+        "B) Complete heart block (3rd degree)",
+        "C) Sinus bradycardia",
+        "D) Wolff-Parkinson-White (WPW) syndrome"
+      ],
+      "correct": 3,
+      "hint": "Pre-excitation syndrome caused by an accessory pathway (bundle of Kent) producing a delta wave.",
+      "explanation": "Ebstein anomaly is strongly associated with Wolff-Parkinson-White (WPW) syndrome (up to 10-25% of cases), featuring right-sided accessory conduction pathways."
+    },
+    {
+      "q": "What anatomical structures remain underdeveloped in Hypoplastic Left Heart Syndrome (HLHS)?",
+      "options": [
+        "A) Severe hypoplasia or atresia of the Left Ventricle, Mitral Valve, Aortic Valve, and Ascending Aorta",
+        "B) Hypoplasia of the Right Ventricle and Tricuspid Valve",
+        "C) Absence of the Pulmonary Artery segment",
+        "D) Atresia of the Superior Vena Cava"
+      ],
+      "correct": 0,
+      "hint": "The entire left side of the heart is incapable of supporting systemic circulation.",
+      "explanation": "HLHS is characterized by severe underdevelopment of left-sided heart structures: aortic atresia/stenosis, mitral atresia/stenosis, hypoplastic LV, and hypoplastic ascending aorta."
+    },
+    {
+      "q": "What palliative 3-stage surgical reconstruction sequence is used to treat infants born with Hypoplastic Left Heart Syndrome (HLHS)?",
+      "options": [
+        "A) Stage 1: Rashkind septostomy, Stage 2: Jatene switch, Stage 3: Rastelli procedure",
+        "B) Stage 1: Norwood procedure, Stage 2: Bidirectional Glenn shunt, Stage 3: Fontan procedure",
+        "C) Stage 1: Blalock-Taussig shunt, Stage 2: Nissen fundoplication, Stage 3: Kasai procedure",
+        "D) Stage 1: Mustard procedure, Stage 2: Senning procedure, Stage 3: Bentall procedure"
+      ],
+      "correct": 1,
+      "hint": "Reconstructs single-ventricle physiology where the RV becomes the systemic pump.",
+      "explanation": "HLHS staged palliation: (1) Norwood procedure (neonatal period - neoaorta creation + BT shunt or Sano shunt), (2) Bidirectional Glenn (4-6 months - SVC to PA), and (3) Fontan procedure (2-4 years - IVC to PA)."
+    },
+    {
+      "q": "What palliative surgical shunt connects the Subclavian Artery to the Pulmonary Artery to supply pulmonary blood flow in cyanotic heart disease?",
+      "options": [
+        "A) Glenn shunt",
+        "B) Fontan circuit",
+        "C) Blalock-Taussig-Thomas (BT) shunt",
+        "D) Potts shunt"
+      ],
+      "correct": 2,
+      "hint": "Historically developed by Alfred Blalock, Helen Taussig, and Vivien Thomas for 'blue baby' syndrome.",
+      "explanation": "The modified Blalock-Taussig-Thomas (BTT) shunt uses a synthetic GORE-TEX graft to connect the subclavian (or systemic) artery to the pulmonary artery, augmenting pulmonary blood flow."
+    },
+    {
+      "q": "What is the primary physiological objective of the Fontan procedure in single-ventricle palliation?",
+      "options": [
+        "A) Repairing the mitral valve with a mechanical prosthesis",
+        "B) Translocating the coronary arteries to the pulmonary artery",
+        "C) Replacing the aortic arch with a homograft",
+        "D) Directing systemic venous return (SVC and IVC) directly into the pulmonary arteries without passing through a ventricle"
+      ],
+      "correct": 3,
+      "hint": "Passive venous flow to the lungs, reserving the single working ventricle purely for systemic circulation.",
+      "explanation": "The Fontan procedure routes all deoxygenated systemic venous return (SVC and IVC) directly to the pulmonary arteries passively without a right ventricular pump, freeing the single ventricle to pump oxygenated blood systemically."
+    },
+    {
+      "q": "Which maternal infection during the first trimester of pregnancy is classically linked to a triad of congenital heart defects (PDA, pulmonary artery stenosis), cataracts, and sensorineural deafness?",
+      "options": [
+        "A) Congenital Rubella virus",
+        "B) Cytomegalovirus (CMV)",
+        "C) Toxoplasma gondii",
+        "D) Herpes simplex virus type 2"
+      ],
+      "correct": 0,
+      "hint": "Part of the TORCH complex, preventable by MMR vaccination.",
+      "explanation": "Maternal Rubella infection during the first trimester causes Congenital Rubella Syndrome: classic triad of sensorineural hearing loss, ocular cataracts, and cardiac anomalies (PDA and peripheral pulmonary artery stenosis)."
+    },
+    {
+      "q": "What cardiac defect is most commonly associated with maternal diabetes mellitus during early embryogenesis?",
+      "options": [
+        "A) Isolated coarctation of aorta",
+        "B) Hypertrophic cardiomyopathy (asymmetric septal hypertrophy) and Transposition of the Great Arteries",
+        "C) Coronary sinus ASD",
+        "D) Pulmonary vein atresia"
+      ],
+      "correct": 1,
+      "hint": "Maternal hyperglycemia fuels fetal hyperinsulinemia, thickening the interventricular septum.",
+      "explanation": "Maternal pre-gestational diabetes increases CHD risk 3- to 5-fold, classically causing transient hypertrophic cardiomyopathy (septal hypertrophy) and TGA, VSD, or sacral agenesis."
+    },
+    {
+      "q": "Which congenital heart condition presents with differential cyanosis (normal upper body color and oxygenation, but cyanotic lower extremity digits)?",
+      "options": [
+        "A) Isolated ostium secundum ASD",
+        "B) Tetralogy of Fallot without ductus",
+        "C) Patent Ductus Arteriosus (PDA) with severe reversal of shunt (Eisenmenger syndrome) or Coarctation of Aorta with PDA",
+        "D) Uncorrected VSD"
+      ],
+      "correct": 2,
+      "hint": "Deoxygenated blood enters the descending aorta distal to the left subclavian artery takeoff.",
+      "explanation": "In Eisenmengerized PDA or severe coarctation with PDA, deoxygenated blood from the pulmonary artery enters the descending aorta below the subclavian artery, causing cyanosis in the lower body while the head and arms remain pink."
+    },
+    {
+      "q": "How does an Incomplete Atrioventricular Septal Defect (Partial AVSD) differ anatomically from a Complete AVSD?",
+      "options": [
+        "A) Partial AVSD has no ASD at all",
+        "B) Partial AVSD has a single common AV valve",
+        "C) Partial AVSD occurs only in adults over 80 years old",
+        "D) Partial AVSD has an ostium primum ASD and a cleft mitral valve, but no inlet VSD"
+      ],
+      "correct": 3,
+      "hint": "Preserves two separate AV valve orifices despite a cleft in the anterior mitral leaflet.",
+      "explanation": "Partial AVSD consists of an ostium primum ASD and a cleft in the anterior leaflet of the mitral valve, but lacks a large inlet VSD and retains separate mitral and tricuspid valve orifices."
+    },
+    {
+      "q": "What diagnostic modality is considered the non-invasive primary gold standard for diagnosing and anatomical mapping of congenital heart defects in infants?",
+      "options": [
+        "A) Transthoracic Echocardiography (TTE) with color Doppler",
+        "B) Diagnostic cardiac catheterization with fluoroscopy",
+        "C) Chest radiography alone",
+        "D) Electrocardiogram (ECG) alone"
+      ],
+      "correct": 0,
+      "hint": "Ultrasound imaging of cardiac anatomy, valve motion, and flow Doppler.",
+      "explanation": "Transthoracic Echocardiography (TTE) with 2D imaging and color Doppler is the gold standard primary diagnostic tool for evaluating congenital cardiac anatomy and hemodynamics."
+    },
+    {
+      "q": "In a child with an uncorrected VSD, what respiratory complication develops due to chronic pulmonary overperfusion?",
+      "options": [
+        "A) Spontaneous pneumothorax",
+        "B) Recurrent pulmonary infections / pneumonia and pulmonary arterial hypertension",
+        "C) Pleural mesothelioma",
+        "D) Tracheomalacia"
+      ],
+      "correct": 1,
+      "hint": "High pulmonary blood flow causes alveolar congestion and increased susceptibility to lower respiratory tract infections.",
+      "explanation": "Large L-to-R shunts cause pulmonary hyperperfusion and edema, leading to frequent lower respiratory tract infections (pneumonia) and progressive pulmonary vascular obstructive disease."
+    },
+    {
+      "q": "What anatomical feature distinguishes a Sinus Venosus Atrial Septal Defect?",
+      "options": [
+        "A) Location in the center of the fossa ovalis",
+        "B) Absence of the interatrial septum entirely",
+        "C) Location near the entry of the Superior Vena Cava (or IVC) into the Right Atrium, frequently associated with Partial Anomalous Pulmonary Venous Return (PAPVR)",
+        "D) Location within the left ventricular outflow tract"
+      ],
+      "correct": 2,
+      "hint": "Located at the junction of the vena cava and right atrium.",
+      "explanation": "Sinus venosus ASD (~5-10% of ASDs) occurs near the mouth of the SVC (or IVC) and is commonly associated with partial anomalous pulmonary venous drainage of the right upper pulmonary vein into the SVC/RA."
+    },
+    {
+      "q": "Which congenital heart lesion presents as a non-cyanotic condition at birth but develops severe congestive heart failure and cardiogenic shock when the ductus arteriosus closes at 1-2 weeks of age?",
+      "options": [
+        "A) Small muscular VSD",
+        "B) Mild pulmonic stenosis",
+        "C) Small ostium secundum ASD",
+        "D) Severe Critical Coarctation of the Aorta / Interrupted Aortic Arch"
+      ],
+      "correct": 3,
+      "hint": "Systemic lower body perfusion relies entirely on ductal flow until the ductus closes.",
+      "explanation": "In severe ductal-dependent systemic lesions (critical aortic coarctation, interrupted arch, hypoplastic left heart), closure of the ductus arteriosus abruptly eliminates lower body/systemic perfusion, causing rapid circulatory collapse and shock."
+    },
+    {
+      "q": "What physical exam feature on cardiac palpation suggests Right Ventricular Hypertrophy (RVH) in a child with Tetralogy of Fallot or Pulmonary Stenosis?",
+      "options": [
+        "A) Parasternal heave / lift along the left sternal border",
+        "B) Displaced downward and laterally apex beat",
+        "C) Carotid thrill",
+        "D) Thrill at the epigastrium only"
+      ],
+      "correct": 0,
+      "hint": "The anteriorly located right ventricle lifts the sternum during systole when hypertrophied.",
+      "explanation": "Right ventricular pressure overload and hypertrophy cause a prominent left parasternal lift or heave on palpation due to systemic-level pressure in the anteriorly situated RV."
+    },
+    {
+      "q": "A neonate presents with severe cyanosis within hours of birth. Echocardiogram reveals a single large arterial trunk arising from the base of the heart that supplies the systemic, pulmonary, and coronary circulations, overlying a large VSD. What is the diagnosis, and what definitive surgical repair is required?",
+      "options": [
+        "A) Truncus Arteriosus; complete surgical repair in early infancy involving separation of pulmonary arteries from the trunk, closure of VSD, and placement of an RV-to-pulmonary artery conduit",
+        "B) Tetralogy of Fallot; elective observation until 10 years of age",
+        "C) Patent Ductus Arteriosus; ligation of the aorta",
+        "D) Coarctation of Aorta; balloon dilatation of the pulmonary vein"
+      ],
+      "correct": 0,
+      "hint": "Single vessel giving off aorta and pulmonary arteries over a VSD.",
+      "explanation": "Truncus Arteriosus features a single great vessel supplying all three beds over a VSD. Definitive surgical repair in early infancy involves detaching the pulmonary arteries from the trunk, closing the VSD with a patch (directing LV flow to the neoaorta), and establishing RV-to-PA continuity using a valved conduit."
+    }
+  ]
+}
