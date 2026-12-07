@@ -1,0 +1,605 @@
+{
+  "name": "Breast Diseases & Malignancies",
+  "questions": [
+    {
+      "q": "According to global cancer statistics (Parkin et al.), approximately how many new cases of breast carcinoma are diagnosed worldwide each year?",
+      "options": [
+        "A) 100,000 cases",
+        "B) Over 1.0 million cases",
+        "C) 10.0 million cases",
+        "D) 50,000 cases"
+      ],
+      "correct": 1,
+      "hint": "Breast cancer is the most common non-skin malignancy in women globally.",
+      "explanation": "Globally, over 1.0 million new cases of breast carcinoma are diagnosed annually, accounting for approximately 400,000 deaths worldwide."
+    },
+    {
+      "q": "How does the peak age incidence of breast cancer in African populations compare to that observed in Western populations?",
+      "options": [
+        "A) Peak incidence occurs 20 years later in African women",
+        "B) Peak incidence occurs 10 years earlier in African women (45–55 years) compared to Western women (55–65 years)",
+        "C) Peak incidence is identical across all continents at 70 years",
+        "D) Breast cancer only occurs post-menopausally in Africa"
+      ],
+      "correct": 1,
+      "hint": "Sub-Saharan African women tend to present a decade younger.",
+      "explanation": "In African populations, the peak age incidence of breast cancer occurs a decade earlier (between 45 and 55 years) compared to Western countries, with a higher proportion of premenopausal presentations."
+    },
+    {
+      "q": "What is the approximate female-to-male ratio of breast cancer incidence?",
+      "options": [
+        "A) 10 females : 1 male",
+        "B) 100 females : 1 male",
+        "C) 1 female : 1 male",
+        "D) 1000 females : 1 male"
+      ],
+      "correct": 1,
+      "hint": "Breast cancer predominantly affects females, with a standard female-to-male ratio of approximately 100:1 (male breast cancer accounts for ~1% of all cases).",
+      "explanation": "Breast cancer predominantly affects females, with a standard female-to-male ratio of approximately 100:1 (male breast cancer accounts for ~1% of all cases)."
+    },
+    {
+      "q": "What major clinical challenge characterizes breast cancer presentations in sub-Saharan African tertiary centers (e.g., Bugando Medical Centre)?",
+      "options": [
+        "A) Most patients present at late, advanced stages (Stage III and IV) with large or ulcerated masses",
+        "B) 95% of patients present with asymptomatic sub-centimeter screen-detected lesions",
+        "C) Male patients outnumber female patients",
+        "D) Most cases resolve spontaneously without therapy"
+      ],
+      "correct": 0,
+      "hint": "In developing regions, lack of routine mammographic screening and delayed presentation mean the majority of patients present with locally advanced or metastatic disease (Stage III/IV).",
+      "explanation": "In developing regions, lack of routine mammographic screening and delayed presentation mean the majority of patients present with locally advanced or metastatic disease (Stage III/IV)."
+    },
+    {
+      "q": "Which major hereditary germline mutations account for the majority of inherited breast cancer cases (5% to 15% of all breast cancers)?",
+      "options": [
+        "A) BRCA1 (chromosome 17q) and BRCA2 (chromosome 13q)",
+        "B) APC and MUTYH",
+        "C) KRAS and BRAF",
+        "D) RET and MEN1"
+      ],
+      "correct": 0,
+      "hint": "Tumor suppressor genes involved in double-strand DNA break repair via homologous recombination.",
+      "explanation": "Hereditary breast cancer accounts for 5–15% of total cases, with germline autosomal dominant mutations in BRCA1 (17q) and BRCA2 (13q) explaining the vast majority."
+    },
+    {
+      "q": "Which reproductive history pattern is associated with an INCREASED risk of developing breast cancer due to cumulative estrogen exposure?",
+      "options": [
+        "A) Late menarche (>16 years), early menopause (<45 years), and high multiparity",
+        "B) Prolonged breastfeeding for >2 years per child",
+        "C) Bilateral early oophorectomy at age 30",
+        "D) Early menarche (<12 years), late menopause (>55 years), nulliparity, and late age at first full-term pregnancy (>30 years)"
+      ],
+      "correct": 3,
+      "hint": "Increased lifetime ovulatory cycles and total estrogen exposure elevate lifetime risk.",
+      "explanation": "Early menarche, late menopause, nulliparity, and delayed first pregnancy (>30 years) prolong total lifetime exposure of breast tissue to endogenous estrogen, increasing cancer risk."
+    },
+    {
+      "q": "How does prolonged breastfeeding (lactation) affect a woman's risk of developing breast cancer?",
+      "options": [
+        "A) Prolonged breastfeeding increases risk 5-fold",
+        "B) Breastfeeding has zero effect on breast epithelial tissue",
+        "C) Prolonged breastfeeding exerts a protective effect, reducing lifetime breast cancer risk",
+        "D) Breastfeeding only protects against male breast cancer"
+      ],
+      "correct": 2,
+      "hint": "Prolonged lactation suppresses ovulatory cycles and promotes cell differentiation, conferring a significant protective effect against pre- and post-menopausal breast cancer.",
+      "explanation": "Prolonged lactation suppresses ovulatory cycles and promotes cell differentiation, conferring a significant protective effect against pre- and post-menopausal breast cancer."
+    },
+    {
+      "q": "Which modifiable lifestyle factor has been consistently shown to elevate breast cancer risk in postmenopausal women?",
+      "options": [
+        "A) Postmenopausal obesity, high saturated fat diet, alcohol consumption, and Hormone Replacement Therapy (HRT)",
+        "B) High physical activity and exercise",
+        "C) Daily intake of green tea and fresh fruits",
+        "D) Strict vegan diet"
+      ],
+      "correct": 0,
+      "hint": "In postmenopausal women, peripheral conversion of androgens to estrogens in adipose tissue makes obesity a major risk factor.",
+      "explanation": "In postmenopausal women, peripheral conversion of androgens to estrogens in adipose tissue makes obesity a major risk factor. Alcohol intake and exogenous HRT also significantly raise risk."
+    },
+    {
+      "q": "Exposure to ionizing radiation to the chest wall (e.g., mantle radiation for Hodgkin lymphoma in young females) elevates breast cancer risk after what latency period?",
+      "options": [
+        "A) 24 hours post-exposure",
+        "B) Radiation eliminates breast cancer risk permanently",
+        "C) 10 to 20 years post-exposure",
+        "D) Exactly 50 years post-exposure"
+      ],
+      "correct": 2,
+      "hint": "Mantle radiation for teenage/young adult Hodgkin lymphoma markedly increases the relative risk of developing secondary breast cancer starting 10 to 20 years after treatment.",
+      "explanation": "Mantle radiation for teenage/young adult Hodgkin lymphoma markedly increases the relative risk of developing secondary breast cancer starting 10 to 20 years after treatment."
+    },
+    {
+      "q": "Which benign breast disease category carries the HIGHEST relative risk (4-fold to 10-fold increase) for subsequent development of invasive breast cancer?",
+      "options": [
+        "A) Non-proliferative disease (e.g., simple cysts, mild hyperplasia)",
+        "B) Atypical Hyperplasia (Ductal/Lobular) and Lobular Carcinoma In Situ (LCIS)",
+        "C) Proliferative disease without atypia (e.g., fibroadenoma, sclerosing adenosis)",
+        "D) Acute lactational mastitis"
+      ],
+      "correct": 1,
+      "hint": "Atypical cytological changes in ductal or lobular epithelium indicate premalignant potential.",
+      "explanation": "Atypical ductal hyperplasia (ADH) and atypical lobular hyperplasia (ALH) increase risk 4- to 5-fold, while LCIS carries a 10-fold increased risk (acting as a marker for bilateral invasive cancer)."
+    },
+    {
+      "q": "What proportion of total cutaneous and parenchymal lymphatic drainage from the breast empties into the IPSILATERAL AXILLARY lymph nodes?",
+      "options": [
+        "A) Exactly 10%",
+        "B) 100% strictly",
+        "C) Approximately 75%",
+        "D) Less than 5%"
+      ],
+      "correct": 2,
+      "hint": "Approximately 75% of lymphatic fluid from all quadrants of the breast drains into the axillary lymph node basin (the remaining 25% drains mainly to internal mammary nodes).",
+      "explanation": "Approximately 75% of lymphatic fluid from all quadrants of the breast drains into the axillary lymph node basin (the remaining 25% drains mainly to internal mammary nodes)."
+    },
+    {
+      "q": "Anatomically, how are Axillary Lymph Node Levels (Levels I, II, and III) defined relative to the Pectoralis Minor muscle?",
+      "options": [
+        "A) Level I is superior; Level II is inferior; Level III is lateral",
+        "B) Level I is lateral/inferior to Pectoralis minor; Level II is behind/posterior; Level III is medial/superior to Pectoralis minor",
+        "C) Levels are defined by distance from the nipple in centimeters",
+        "D) Level I is in the neck; Level II in the chest; Level III in the groin"
+      ],
+      "correct": 1,
+      "hint": "The pectoralis minor muscle serves as the anatomical landmark divider.",
+      "explanation": "Axillary lymph nodes are classified into Level I (lateral/below pec minor), Level II (deep/behind pec minor), and Level III (medial/apical to upper border of pec minor)."
+    },
+    {
+      "q": "What suspensory fibrous structures extend from the deep fascia over the pectoralis major to the overlying dermis, and what clinical physical sign results when a carcinoma invades them?",
+      "options": [
+        "A) Cooper's suspensory ligaments; tumor invasion causes localized skin dimpling/tethering",
+        "B) Ligamentum teres; tumor invasion causes abdominal wall ascites",
+        "C) Scarpa's fascia; tumor invasion causes leg lymphedema",
+        "D) Lockwoods ligament; tumor invasion causes proptosis"
+      ],
+      "correct": 0,
+      "hint": "Cooper's ligaments anchor the mammary parenchyma to the overlying skin.",
+      "explanation": "Cooper’s ligaments anchor the mammary parenchyma to the overlying skin. Shortening of these fibrous bands by invasive tumor traction produces skin dimpling or retraction."
+    },
+    {
+      "q": "Which anatomical quadrant of the breast is the single most common site for primary breast carcinoma development (accounting for ~60% of cases)?",
+      "options": [
+        "A) Upper Outer Quadrant (UOQ)",
+        "B) Lower Inner Quadrant (LIQ)",
+        "C) Upper Inner Quadrant (UIQ)",
+        "D) Subareolar region exclusively"
+      ],
+      "correct": 0,
+      "hint": "The Upper Outer Quadrant contains the greatest volume of glandular epithelial tissue (including the axillary tail of Spence) and accounts for ~60% of all breast cancers.",
+      "explanation": "The Upper Outer Quadrant contains the greatest volume of glandular epithelial tissue (including the axillary tail of Spence) and accounts for ~60% of all breast cancers."
+    },
+    {
+      "q": "What arterial vessels provide the primary blood supply to the mammary gland?",
+      "options": [
+        "A) Femoral artery and popliteal artery",
+        "B) Celiac trunk and superior mesenteric artery",
+        "C) Carotid artery and vertebral artery",
+        "D) Internal thoracic (internal mammary) artery, lateral thoracic artery, and intercostal arterial perforators"
+      ],
+      "correct": 3,
+      "hint": "Blood supply to the breast arises principally from perforating branches of the internal thoracic artery (medially), lateral thoracic and thoracoacromial arteries (laterally), and lateral branches of intercostal arteries.",
+      "explanation": "Blood supply to the breast arises principally from perforating branches of the internal thoracic artery (medially), lateral thoracic and thoracoacromial arteries (laterally), and lateral branches of intercostal arteries."
+    },
+    {
+      "q": "What is the single most common histological type of invasive breast carcinoma, accounting for 70% to 80% of all invasive cases?",
+      "options": [
+        "A) Invasive Lobular Carcinoma",
+        "B) Medullary Carcinoma",
+        "C) Mucinous (Colloid) Carcinoma",
+        "D) Invasive Ductal Carcinoma, Not Otherwise Specified (IDC-NOS) / Invasive Breast Carcinoma of NST"
+      ],
+      "correct": 3,
+      "hint": "Originates in ductal epithelium and forms firm, scirrhous, stellate masses.",
+      "explanation": "Invasive Ductal Carcinoma (NOS / No Special Type) is the predominant histological form, representing 70–80% of all invasive breast malignancies."
+    },
+    {
+      "q": "What classic histological and clinical feature distinguishes Invasive Lobular Carcinoma (ILC) from invasive ductal carcinoma?",
+      "options": [
+        "A) Loss of E-cadherin expression causing single-file cell infiltration ('indian filing') and a high propensity for bilateral and multifocal/multicentric involvement",
+        "B) High frequency of psammoma calcification bodies",
+        "C) Abundant extracellular mucin pools enveloping tumor cells",
+        "D) Prominent lymphoid stroma with circumscribed borders"
+      ],
+      "correct": 0,
+      "hint": "Loss of cell-cell adhesion protein E-cadherin allows single cells to invade surrounding stroma in single files.",
+      "explanation": "Invasive Lobular Carcinoma (6–8% of cases) lacks E-cadherin, leading to single-file linear cords of malignant cells. It is notorious for being clinically occult, multifocal, multicentric, and bilateral."
+    },
+    {
+      "q": "How is Ductal Carcinoma In Situ (DCIS) distinguished pathologically from Invasive Ductal Carcinoma?",
+      "options": [
+        "A) DCIS metastasizes to the brain immediately",
+        "B) DCIS exhibits malignant epithelial proliferation confined within the basement membrane of the ducts without invasion into surrounding stroma",
+        "C) DCIS lacks cell nuclei",
+        "D) DCIS affects only male patients"
+      ],
+      "correct": 1,
+      "hint": "DCIS is a non-invasive pre-invasive malignancy where neoplastic cells fill the duct lumen but remain strictly constrained by an intact basement membrane.",
+      "explanation": "DCIS is a non-invasive pre-invasive malignancy where neoplastic cells fill the duct lumen but remain strictly constrained by an intact basement membrane."
+    },
+    {
+      "q": "What special clinical and pathological entity presents as chronic, itchy, eczematous erosion or ulceration of the nipple-areolar complex?",
+      "options": [
+        "A) Acute lactational mastitis",
+        "B) Phylloides tumor",
+        "C) Paget's Disease of the Nipple (associated with underlying DCIS or invasive carcinoma)",
+        "D) Fat necrosis of the breast"
+      ],
+      "correct": 2,
+      "hint": "Paget's disease of the nipple presents with eczematous nipple-areolar changes driven by intra-epidermal infiltration of malignant Paget cells from an underlying ductal carcinoma.",
+      "explanation": "Paget’s disease of the nipple presents with eczematous nipple-areolar changes driven by intra-epidermal infiltration of malignant Paget cells from an underlying ductal carcinoma."
+    },
+    {
+      "q": "What clinical syndrome defines INFLAMMATORY BREAST CARCINOMA, and what pathological feature accounts for its rapid, diffuse edema ('peau d'orange')?",
+      "options": [
+        "A) Rapidly progressive erythema, warmth, and skin edema covering >1/3 of the breast, caused by tumor emboli tumorous dermal lymphatic occlusion",
+        "B) Benign bacterial abscess forming pus behind the nipple",
+        "C) Painless single firm nodule without skin changes",
+        "D) Fungal infection of the inframammary fold"
+      ],
+      "correct": 0,
+      "hint": "Inflammatory breast cancer is a highly lethal variant characterized clinically by rapid swelling, warmth, and peau d'orange, driven pathologically by widespread tumor emboli clogging dermal lymphatics.",
+      "explanation": "Inflammatory breast cancer is a highly lethal variant characterized clinically by rapid swelling, warmth, and *peau d'orange*, driven pathologically by widespread tumor emboli clogging dermal lymphatics."
+    },
+    {
+      "q": "What core clinical methodology constitutes the universally accepted 'TRIPLE ASSESSMENT' protocol for evaluating any suspicious breast lump?",
+      "options": [
+        "A) Plain Chest X-ray + Blood Glucose + Liver Function Tests",
+        "B) Serum Tumor Markers + CT Scan + PET Scan",
+        "C) Bone Scan + Thermography + Genetic Testing",
+        "D) Clinical Examination + Breast Imaging (Mammography / Ultrasound) + Pathological Sampling (FNAC / Core Needle Biopsy)"
+      ],
+      "correct": 3,
+      "hint": "Combines physical exam, radiology, and pathology for near-100% diagnostic accuracy.",
+      "explanation": "Triple Assessment includes: (1) Clinical history and physical examination, (2) Breast imaging (Ultrasound for women <35, Mammography for women >=35), and (3) Tissue sampling (FNAC or Core Needle Biopsy)."
+    },
+    {
+      "q": "In breast imaging guidelines, why is ULTRASOUND preferred over Mammography as the initial imaging modality in women under 35 years of age?",
+      "options": [
+        "A) Mammography is illegal in women under 35",
+        "B) Younger women have dense fibroglandular breast tissue that obscures lesions on mammography, whereas ultrasound easily differentiates solid from cystic masses",
+        "C) Ultrasound emits high levels of ionizing radiation",
+        "D) Ultrasound cannot visualize breast tissue in older women"
+      ],
+      "correct": 1,
+      "hint": "Dense glandular tissue in young women attenuates X-rays, making mammography insensitive.",
+      "explanation": "Dense glandular tissue in young women attenuates X-rays, making mammography insensitive. Ultrasound penetrates dense tissue easily, distinguishing solid tumors from benign fluid-filled cysts."
+    },
+    {
+      "q": "What physical exam finding produces 'Peau d'orange' (orange-peel appearance) on the cutaneous surface of a cancerous breast?",
+      "options": [
+        "A) Direct ulceration of the epidermis by fungal spores",
+        "B) Rupture of subcutaneous oil glands",
+        "C) Cutaneous lymphatic edema causing skin swelling around tethered hair follicles and sweat glands",
+        "D) Excessive muscular hypertrophy of pectoralis major"
+      ],
+      "correct": 2,
+      "hint": "Tumor emboli blocking dermal lymphatics lead to localized skin edema.",
+      "explanation": "Tumor emboli blocking dermal lymphatics lead to localized skin edema. The skin swells outward while remaining anchored at hair follicles and sweat pores, creating an orange-peel texture."
+    },
+    {
+      "q": "What physical characteristics on palpation strongly suggest that a breast mass is MALIGNANT rather than benign?",
+      "options": [
+        "A) Smooth, perfectly spherical, soft, highly mobile, and painless mass",
+        "B) Tender, fluctuant, hot mass with overlying pus",
+        "C) Multiple tiny, bilateral, rubbery, soft mobile nodules that fluctuate with menstrual cycles",
+        "D) Single, hard, painless, irregular/ill-defined mass that is fixed to overlying skin or underlying pectoral fascia"
+      ],
+      "correct": 3,
+      "hint": "Malignant breast tumors are characteristically solitary, hard, non-tender, with irregular jagged borders, and tethered/fixed to surrounding structures.",
+      "explanation": "Malignant breast tumors are characteristically solitary, hard, non-tender, with irregular jagged borders, and tethered/fixed to surrounding structures."
+    },
+    {
+      "q": "What characteristic nipple discharge is most strongly associated with underlying intraductal papilloma or ductal carcinoma?",
+      "options": [
+        "A) Bilateral milky discharge (galactorrhea)",
+        "B) Thin green serous bilateral discharge",
+        "C) Purulent yellow foul-smelling pus",
+        "D) Unilateral, single-duct, spontaneous bloody (sanguinous) or serosanguinous discharge"
+      ],
+      "correct": 3,
+      "hint": "Spontaneous, unilateral, single-orifice bloody or serosanguinous nipple discharge is a classic red flag for intraductal papilloma or intraductal carcinoma.",
+      "explanation": "Spontaneous, unilateral, single-orifice bloody or serosanguinous nipple discharge is a classic red flag for intraductal papilloma or intraductal carcinoma."
+    },
+    {
+      "q": "Under the BI-RADS (Breast Imaging Reporting and Data System) classification, what does a BI-RADS Category 5 assessment signify?",
+      "options": [
+        "A) Normal screen mammogram with 0% risk of cancer",
+        "B) Definitively benign finding requiring no follow-up",
+        "C) Highly suggestive of malignancy (>95% probability of cancer), mandating tissue biopsy",
+        "D) Known biopsy-proven malignancy under treatment"
+      ],
+      "correct": 2,
+      "hint": "BI-RADS 5 indicates a lesion with classic malignant features on imaging, carrying a >95% probability of carcinoma and requiring immediate biopsy.",
+      "explanation": "BI-RADS 5 indicates a lesion with classic malignant features on imaging, carrying a >95% probability of carcinoma and requiring immediate biopsy."
+    },
+    {
+      "q": "In TNM clinical staging for breast carcinoma (UICC/AJCC), how is a primary tumor categorized if its maximum diameter is between >2 cm and 5 cm (2 cm < T <= 5 cm)?",
+      "options": [
+        "A) T1",
+        "B) T3",
+        "C) T2",
+        "D) T4"
+      ],
+      "correct": 2,
+      "hint": "Size rules: T1 <= 2cm; T2 > 2cm to 5cm; T3 > 5cm.",
+      "explanation": "Primary tumor size classification: T1 is ≤2 cm; T2 is >2 cm but ≤5 cm; T3 is >5 cm; T4 is any size extending directly to chest wall or skin."
+    },
+    {
+      "q": "How is a primary breast tumor categorized as T4 under TNM staging regardless of its absolute size?",
+      "options": [
+        "A) Any tumor measuring >1 cm in a male patient",
+        "B) Any tumor with direct extension to the chest wall (ribs, intercostals, serratus) or skin (ulceration, peau d'orange, satellite skin nodules), or inflammatory carcinoma",
+        "C) Any tumor located in the upper outer quadrant",
+        "D) Any tumor containing calcifications"
+      ],
+      "correct": 1,
+      "hint": "T4 descriptor is defined by direct involvement of the chest wall (T4a), skin ulceration/edema/satellites (T4b), both (T4c), or inflammatory carcinoma (T4d).",
+      "explanation": "T4 descriptor is defined by direct involvement of the chest wall (T4a), skin ulceration/edema/satellites (T4b), both (T4c), or inflammatory carcinoma (T4d)."
+    },
+    {
+      "q": "In N-staging for breast cancer, what clinical finding defines N1 versus N2 axillary lymph node involvement?",
+      "options": [
+        "A) N1 is supraclavicular; N2 is groin nodes",
+        "B) N1 represents mobile ipsilateral Level I/II axillary nodes; N2 represents matted or fixed axillary nodes (or clinically apparent internal mammary nodes)",
+        "C) N1 means 0 nodes; N2 means 100 nodes",
+        "D) N1 is bilateral; N2 is unilateral"
+      ],
+      "correct": 1,
+      "hint": "N1 designates metastases to movable ipsilateral axillary node(s).",
+      "explanation": "N1 designates metastases to movable ipsilateral axillary node(s). N2 designates axillary nodes that are clinically matted together or fixed to surrounding structures."
+    },
+    {
+      "q": "Involvement of IPSILATERAL SUPRACLAVICULAR lymph nodes is classified as which N category under TNM staging?",
+      "options": [
+        "A) N1",
+        "B) N2",
+        "C) N0",
+        "D) N3c"
+      ],
+      "correct": 3,
+      "hint": "N3 metastasis includes internal mammary nodes with axillary nodes (N3a), infraclavicular nodes (N3b), or supraclavicular nodes (N3c).",
+      "explanation": "N3 metastasis includes internal mammary nodes with axillary nodes (N3a), infraclavicular nodes (N3b), or supraclavicular nodes (N3c)."
+    },
+    {
+      "q": "Under the Manchester Staging System (1040s) for breast cancer, how is Stage I defined?",
+      "options": [
+        "A) Distant metastases in liver and bone",
+        "B) Tumor fixed to the rib cage with ulcerated skin",
+        "C) Large tumor with matted axillary nodes",
+        "D) Tumor strictly confined to the breast parenchyma, with no skin tethering and no axillary nodal involvement"
+      ],
+      "correct": 3,
+      "hint": "In Manchester staging, Stage I indicates disease localized entirely within the breast tissue without skin ulceration or axillary nodal spread.",
+      "explanation": "In Manchester staging, Stage I indicates disease localized entirely within the breast tissue without skin ulceration or axillary nodal spread."
+    },
+    {
+      "q": "What is the expected 5-year overall survival rate for patients diagnosed with Stage I localized breast carcinoma receiving modern multidisciplinary treatment?",
+      "options": [
+        "A) 10%",
+        "B) 50%",
+        "C) >90% (approximately 94%)",
+        "D) 25%"
+      ],
+      "correct": 2,
+      "hint": "Early Stage I breast carcinoma (T1 N0 M0) carries an excellent prognosis with a 5-year overall survival rate exceeding 90-94%.",
+      "explanation": "Early Stage I breast carcinoma (T1 N0 M0) carries an excellent prognosis with a 5-year overall survival rate exceeding 90–94%."
+    },
+    {
+      "q": "What is the 5-year overall survival rate for patients presenting with Stage IV metastatic breast carcinoma?",
+      "options": [
+        "A) 95%",
+        "B) 70%",
+        "C) Approximately 18%",
+        "D) 0%"
+      ],
+      "correct": 2,
+      "hint": "Stage IV metastatic breast cancer carries a poor long-term prognosis, with an estimated 5-year overall survival rate of approximately 18%.",
+      "explanation": "Stage IV metastatic breast cancer carries a poor long-term prognosis, with an estimated 5-year overall survival rate of approximately 18%."
+    },
+    {
+      "q": "What primary organ sites are the most frequent destinations for hematogenous metastasis from invasive breast carcinoma?",
+      "options": [
+        "A) Spleen and pancreas only",
+        "B) Skeletal muscle of the legs exclusively",
+        "C) Thyroid gland and salivary glands",
+        "D) Bone (osteolytic lesions), Lungs, Liver, and Brain"
+      ],
+      "correct": 3,
+      "hint": "Hematogenous spread from breast carcinoma characteristically targets the skeleton (bone is the most common site), lungs, liver, and brain.",
+      "explanation": "Hematogenous spread from breast carcinoma characteristically targets the skeleton (bone is the most common site), lungs, liver, and brain."
+    },
+    {
+      "q": "What clinical sign describes a supraclavicular lymph node enlargement resulting from metastatic abdominal or thoracic malignancy (including breast cancer)?",
+      "options": [
+        "A) Trousseau's sign",
+        "B) Virchow's node (Troisier's sign)",
+        "C) Chvostek's sign",
+        "D) Cullen's sign"
+      ],
+      "correct": 1,
+      "hint": "Enlargement of the left supraclavicular node (Virchow's node) indicates advanced lymphatic dissemination from visceral or thoracic malignancies.",
+      "explanation": "Enlargement of the left supraclavicular node (Virchow’s node) indicates advanced lymphatic dissemination from visceral or thoracic malignancies."
+    },
+    {
+      "q": "How does a Modified Radical Mastectomy (Patey or Auchincloss) differ fundamentally from Halsted's classic Radical Mastectomy?",
+      "options": [
+        "A) Modified Radical Mastectomy leaves the entire breast parenchyma behind",
+        "B) Halsted's Mastectomy preserves axillary lymph nodes",
+        "C) Modified Radical Mastectomy is performed only in male patients",
+        "D) Modified Radical Mastectomy preserves the Pectoralis Major muscle (and often Pectoralis Minor), whereas Halsted's Radical Mastectomy en-bloc resects both pectoral muscles"
+      ],
+      "correct": 3,
+      "hint": "Preservation of chest wall musculature reduces cosmetic deformity and morbidity.",
+      "explanation": "Patey’s MRM preserves pectoralis major (resecting pec minor for Level III clearance), while Auchincloss MRM preserves both pectoralis major and minor muscles."
+    },
+    {
+      "q": "What procedures comprise Breast-Conserving Surgery (BCS)?",
+      "options": [
+        "A) Simple nipple excision only",
+        "B) Total mastectomy without radiation",
+        "C) Bilateral oophorectomy",
+        "D) Lumpectomy or Wide Local Excision (with clear margins) PLUS mandatory postoperative radiotherapy"
+      ],
+      "correct": 3,
+      "hint": "Breast-Conserving Surgery combines wide local excision of the primary tumor with tumor-free surgical margins followed by mandatory whole-breast radiation therapy.",
+      "explanation": "Breast-Conserving Surgery combines wide local excision of the primary tumor with tumor-free surgical margins followed by mandatory whole-breast radiation therapy."
+    },
+    {
+      "q": "In modern breast surgical oncology, what is the role of Sentinel Lymph Node Biopsy (SLNB)?",
+      "options": [
+        "A) Intraoperative identification and biopsy of the first draining lymph node to stage the axilla and avoid formal axillary dissection in node-negative patients",
+        "B) Resection of the entire thyroid gland",
+        "C) Removal of all Level I, II, and III axillary nodes routinely in every patient",
+        "D) Drainage of lactational breast abscesses"
+      ],
+      "correct": 0,
+      "hint": "SLNB identifies the primary draining node using technetium colloid or blue dye.",
+      "explanation": "SLNB identifies the primary draining node using technetium colloid or blue dye. If negative, formal axillary dissection is safely omitted, preventing arm lymphedema."
+    },
+    {
+      "q": "Under what specific clinical circumstance is Breast-Conserving Surgery CONTRAINDICATED, necessitating total mastectomy?",
+      "options": [
+        "A) Tumor size of 1 cm in a large breast",
+        "B) Patient age over 60 years",
+        "C) Multicentric disease (tumors in different quadrants), diffuse malignant microcalcifications, or prior chest wall radiation",
+        "D) Single tumor in upper outer quadrant"
+      ],
+      "correct": 2,
+      "hint": "Absolute contraindications to BCS include multicentric tumors, widespread suspicious calcifications, prior mantle radiation, or inability to achieve clear margins with acceptable cosmetics.",
+      "explanation": "Absolute contraindications to BCS include multicentric tumors, widespread suspicious calcifications, prior mantle radiation, or inability to achieve clear margins with acceptable cosmetics."
+    },
+    {
+      "q": "What autologous tissue flap option is commonly utilized for immediate or delayed post-mastectomy breast reconstruction?",
+      "options": [
+        "A) Gastrocnemius muscle flap",
+        "B) Omental flap exclusively",
+        "C) Transverse Rectus Abdominis Myocutaneous (TRAM) flap or Latissimus Dorsi (LD) flap",
+        "D) Temporalis fascia flap"
+      ],
+      "correct": 2,
+      "hint": "Autologous breast reconstruction frequently utilizes a pedicled or free TRAM flap (myocutaneous tissue from lower abdomen) or Latissimus Dorsi flap from the back.",
+      "explanation": "Autologous breast reconstruction frequently utilizes a pedicled or free TRAM flap (myocutaneous tissue from lower abdomen) or Latissimus Dorsi flap from the back."
+    },
+    {
+      "q": "How does Tamoxifen act in the systemic treatment of Estrogen Receptor-positive (ER+) breast cancer?",
+      "options": [
+        "A) Selective Estrogen Receptor Modulator (SERM) that competitively blocks estrogen binding to ER in breast tissue",
+        "B) Destroys pancreatic beta cells",
+        "C) Direct DNA alkylating chemotherapy",
+        "D) Stimulates ovarian estrogen production"
+      ],
+      "correct": 0,
+      "hint": "Tamoxifen is a SERM that antagonizes estrogen receptors in mammary tissue, inhibiting estrogen-driven growth in ER-positive tumors.",
+      "explanation": "Tamoxifen is a SERM that antagonizes estrogen receptors in mammary tissue, inhibiting estrogen-driven growth in ER-positive tumors."
+    },
+    {
+      "q": "Which class of endocrine therapeutic agents (e.g., Anastrozole, Letrozole, Exemestane) is superior to Tamoxifen for postmenopausal women with ER-positive breast cancer?",
+      "options": [
+        "A) Beta-blockers",
+        "B) Oral contraceptives",
+        "C) Aromatase Inhibitors (AIs)",
+        "D) Progestin receptor agonists"
+      ],
+      "correct": 2,
+      "hint": "Aromatase Inhibitors block peripheral conversion of adrenal androgens to estrogens in postmenopausal women, offering superior disease-free survival over tamoxifen in ER+ postmenopausal breast cancer.",
+      "explanation": "Aromatase Inhibitors block peripheral conversion of adrenal androgens to estrogens in postmenopausal women, offering superior disease-free survival over tamoxifen in ER+ postmenopausal breast cancer."
+    },
+    {
+      "q": "What targeted monoclonal antibody therapy is specifically indicated for patients whose breast tumors overexpress the HER2/neu (ErbB2) oncogene?",
+      "options": [
+        "A) Trastuzumab (Herceptin)",
+        "B) Rituximab",
+        "C) Infliximab",
+        "D) Bevacizumab monotherapy"
+      ],
+      "correct": 0,
+      "hint": "Trastuzumab is a humanized monoclonal antibody that targets the extracellular domain of the HER2 receptor, drastically improving survival in HER2-positive breast cancers.",
+      "explanation": "Trastuzumab is a humanized monoclonal antibody that targets the extracellular domain of the HER2 receptor, drastically improving survival in HER2-positive breast cancers."
+    },
+    {
+      "q": "What combination cytotoxic chemotherapy regimens are classically employed in adjuvant/neoadjuvant management of node-positive breast cancer?",
+      "options": [
+        "A) Anthracycline- and Taxane-based regimens (e.g., AC: Doxorubicin + Cyclophosphamide, or CMF)",
+        "B) Penicillin + Metronidazole",
+        "C) Vincristine monotherapy",
+        "D) Cisplatin monotherapy for all stages"
+      ],
+      "correct": 0,
+      "hint": "Adjuvant chemotherapy for node-positive or high-risk breast cancer utilizes anthracyclines (Doxorubicin/Epirubicin) and taxanes (Paclitaxel/Docetaxel), or classic CMF.",
+      "explanation": "Adjuvant chemotherapy for node-positive or high-risk breast cancer utilizes anthracyclines (Doxorubicin/Epirubicin) and taxanes (Paclitaxel/Docetaxel), or classic CMF."
+    },
+    {
+      "q": "What molecular subgroup of breast cancer is defined as ER-negative, PR-negative, and HER2-negative, and why is it clinically challenging?",
+      "options": [
+        "A) Luminal A subtype; highly responsive to tamoxifen",
+        "B) Triple-Negative Breast Cancer (TNBC); aggressive behavior, higher relapse rates, and lack of targeted endocrine or HER2 therapies",
+        "C) Normal-like subtype; completely non-malignant",
+        "D) Luminal B subtype; managed with surgery alone"
+      ],
+      "correct": 1,
+      "hint": "Triple-Negative Breast Cancer lacks ER, PR, and HER2 receptors.",
+      "explanation": "Triple-Negative Breast Cancer lacks ER, PR, and HER2 receptors. It cannot be treated with endocrine agents or trastuzumab and exhibits aggressive biological behavior with early visceral relapse."
+    },
+    {
+      "q": "According to established international guidelines, what is the primary benefit of annual screening mammography in asymptomatic women aged 50 to 69 years?",
+      "options": [
+        "A) Prevents breast cancer from occurring",
+        "B) Early detection of sub-clinical non-palpable cancers (and DCIS), reducing breast cancer mortality by ~20% to 30%",
+        "C) Replaces the need for surgical excision",
+        "D) Eliminates hereditary BRCA mutations"
+      ],
+      "correct": 1,
+      "hint": "Population screening mammography detects early non-palpable cancers and microcalcifications, enabling early stage intervention and reducing breast cancer mortality by 20-30%.",
+      "explanation": "Population screening mammography detects early non-palpable cancers and microcalcifications, enabling early stage intervention and reducing breast cancer mortality by 20–30%."
+    },
+    {
+      "q": "What physical complication frequently develops in the ipsilateral upper extremity following formal Axillary Lymph Node Dissection (ALND) or axillary radiotherapy?",
+      "options": [
+        "A) Acute arterial thrombosis of radial artery",
+        "B) Secondary Lymphedema (chronic swelling of arm and hand due to disrupted lymphatic drainage)",
+        "C) Complete loss of forearm sensation only",
+        "D) Dupuytren's contracture"
+      ],
+      "correct": 1,
+      "hint": "Disruption of axillary lymphatics by surgery or radiation impairs fluid clearance from the arm, predisposing to chronic, painful, infection-prone secondary lymphedema.",
+      "explanation": "Disruption of axillary lymphatics by surgery or radiation impairs fluid clearance from the arm, predisposing to chronic, painful, infection-prone secondary lymphedema."
+    },
+    {
+      "q": "What nerve is at risk of injury during axillary lymph node dissection, and what clinical physical deformity results from its transection?",
+      "options": [
+        "A) Long Thoracic Nerve of Bell; injury causes paralysis of Serratus Anterior and 'Winging of the Scapula'",
+        "B) Thoracodorsal nerve; injury causes foot drop",
+        "C) Intercostobrachial nerve; injury causes diaphragmatic paralysis",
+        "D) Radial nerve; injury causes wrist drop"
+      ],
+      "correct": 0,
+      "hint": "Runs along the medial wall of the axilla on serratus anterior.",
+      "explanation": "The Long Thoracic Nerve (C5–C7) runs along the medial axillary wall on serratus anterior. Its injury paralyzes serratus anterior, producing posterior winging of the scapula."
+    },
+    {
+      "q": "What physical exam finding or complication results from intraoperative sacrifice of the Intercostobrachial Nerve during axillary dissection?",
+      "options": [
+        "A) Sensory numbness or paresthesia over the inner/medial aspect of the upper arm",
+        "B) Paralysis of Latissimus dorsi muscle",
+        "C) Loss of sensation on the nipple",
+        "D) Inability to extend the elbow"
+      ],
+      "correct": 0,
+      "hint": "The intercostobrachial nerve crosses the axillary fat pad.",
+      "explanation": "The intercostobrachial nerve crosses the axillary fat pad. Its division causes cutaneous numbness and paresthesias along the upper inner arm."
+    },
+    {
+      "q": "What primary pathogen is responsible for acute lactational breast abscesses in nursing mothers, and what is the primary surgical management?",
+      "options": [
+        "A) Escherichia coli; managed with ice packs only",
+        "B) Pseudomonas aeruginosa; managed with amputation",
+        "C) Clostridium perfringens; managed with hyperbaric oxygen",
+        "D) Staphylococcus aureus; managed with targeted antibiotics, warm compresses, and surgical Incision & Drainage (or ultrasound-guided needle aspiration)"
+      ],
+      "correct": 3,
+      "hint": "Staphylococcus aureus entering through cracked nipples is the leading cause of lactational mastitis and abscesses.",
+      "explanation": "Staphylococcus aureus entering through cracked nipples is the leading cause of lactational mastitis and abscesses. Treatment requires evacuation (I&D or needle aspiration) and antistaphylococcal antibiotics."
+    }
+  ]
+}
