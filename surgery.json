@@ -1,491 +1,1051 @@
 [
   {
-    "name": "Dysphagia & Esophageal Motility",
+    "name": "Acute Abdomen General Overview",
     "questions": [
       {
         "pts": 10,
-        "q": "Which investigation is considered the diagnostic gold standard for esophageal motility disorders such as achalasia?",
+        "q": "What is the clinical definition of an acute abdomen?",
         "options": [
-          "A) Barium swallow",
-          "B) Upper gastrointestinal endoscopy (OGD)",
-          "C) High-resolution manometry",
-          "D) 24-hour pH-impedance monitoring"
+          "A) Post-operative incisional pain following elective laparotomy",
+          "B) Chronic abdominal discomfort lasting longer than 6 months",
+          "C) Sudden onset of severe, non-traumatic abdominal pain usually under one week in duration",
+          "D) Traumatic intra-abdominal bleeding requiring immediate surgery"
         ],
         "correct": 2,
-        "hint": "Look for the test that directly measures integrated relaxation pressure (IRP) and esophageal body peristaltic wave patterns.",
-        "explanation": "High-resolution manometry is the diagnostic gold standard for evaluating esophageal motility disorders, providing precise measurement of the integrated relaxation pressure (IRP) and peristaltic wave patterns. Upper GI endoscopy is mandatory as the initial test to exclude mechanical obstruction or pseudoachalasia, while barium swallow demonstrates characteristically supportive radiologic features such as the \"bird's beak\" appearance."
+        "hint": "Consider the timeframe and non-traumatic nature of the presentation.",
+        "explanation": "An acute abdomen is defined as a sudden onset of severe abdominal pain of non-traumatic origin, usually presenting within hours to days (under 1 week), requiring rapid evaluation."
       },
       {
         "pts": 20,
-        "q": "What primary neuropathological defect underlies the failure of lower esophageal sphincter (LOS) relaxation in primary achalasia?",
+        "q": "Visceral pain originating from midgut structures (small intestine, appendix, ascending colon) enters the spinal cord at T10-T11 and is perceived in which anatomical region?",
         "options": [
-          "A) Hypertrophy of the cricopharyngeus muscle",
-          "B) Loss of inhibitory neurons releasing nitric oxide and VIP in the myenteric plexus",
-          "C) Hypersecretion of acetylcholine from postganglionic parasympathetic fibers",
-          "D) Autoimmune destruction of striated muscle in the upper third of the esophagus"
+          "A) Periumbilical region",
+          "B) Suprapubic region",
+          "C) Epigastrium",
+          "D) Left lower quadrant"
         ],
-        "correct": 1,
-        "hint": "Focus on Auerbach's plexus and the loss of smooth-muscle relaxing neurotransmitters while excitatory cholinergic tone remains unopposed.",
-        "explanation": "Primary achalasia is caused by the degeneration and loss of inhibitory postganglionic neurons within the myenteric (Auerbach's) plexus that normally produce nitric oxide and vasoactive intestinal peptide (VIP). Because excitatory cholinergic neurons are preserved, the lower esophageal sphincter loses its ability to relax during swallowing, and normal esophageal peristalsis is abolished."
+        "correct": 0,
+        "hint": "Think about embryological gut origin and central dermatomes.",
+        "explanation": "Midgut structures (T10-T11 via SMA plexus) refer early visceral pain to the periumbilical region. Foregut refers to epigastrium, and hindgut to hypogastrium/suprapubic."
       },
       {
         "pts": 30,
-        "q": "According to the Chicago classification v4.0, which achalasia subtype is defined by premature (spastic) contractions in 20% or more of swallows and responds best to Peroral Endoscopic Myotomy (POEM)?",
+        "q": "Which neuroanatomical mechanism explains Kehr's sign (left shoulder tip pain in splenic rupture)?",
         "options": [
-          "A) Type I (Classic achalasia)",
-          "B) Type II (Achalasia with panoesophageal pressurisation)",
-          "C) Type III (Spastic achalasia)",
-          "D) Esophagogastric junction outflow obstruction (EGJOO)"
+          "A) Sympathetic splanchnic nerve convergence at L1-L2",
+          "B) Convergence of phrenic nerve afferents (C3-C5) from diaphragmatic irritation with supraclavicular somatic afferents (C3-C4) in the spinal dorsal horn",
+          "C) Direct irritation of intercostal nerves T7-T11",
+          "D) Vagal parasympathetic stimulation of the brachial plexus"
         ],
-        "correct": 2,
-        "hint": "Distinguish the subtype with premature distal esophageal contractions requiring a longer, tailored proximal myotomy.",
-        "explanation": "Type III (spastic) achalasia is characterized on high-resolution manometry by absent normal peristalsis accompanied by spastic/premature contractions in >= 20% of swallows. It carries the poorest response rates to pneumatic dilatation or standard Heller myotomy, making a tailored, extended endoscopic myotomy via POEM the preferred treatment modality. Type I exhibits a flaccid body without pressurisation, whereas Type II shows panoesophageal pressurisation."
+        "correct": 1,
+        "hint": "Focus on the nerve supplying the central diaphragm and its cervical root origin.",
+        "explanation": "Blood or fluid irritating the central diaphragmatic peritoneum fires phrenic sensory fibers (C3-C5). These converge in the dorsal horn with supraclavicular cutaneous nerves (C3-C4), referring pain to the shoulder tip."
       },
       {
         "pts": 40,
-        "q": "A 72-year-old man presents with high dysphagia, regurgitation of undigested food, halitosis, and a left-sided neck mass that empties on pressure (Boyce's sign). Through which specific anatomical area does this false diverticulum herniate?",
+        "q": "Within what timeframe must intravenous broad-spectrum antibiotics be administered in a patient presenting with generalized peritonitis or septic shock?",
         "options": [
-          "A) Triangle of Laimer",
-          "B) Killian's dehiscence (triangle)",
-          "C) Killian-Jamieson space",
-          "D) Angle of His"
+          "A) Within 1 hour of presentation",
+          "B) Only after intra-abdominal pus cultures are returned",
+          "C) Within 6 hours of admission",
+          "D) Post-operatively after surgical source control"
         ],
-        "correct": 1,
-        "hint": "Identify the posterior weak triangle between the oblique fibers of the thyropharyngeus and the transverse fibers of the cricopharyngeus.",
-        "explanation": "A Zenker's diverticulum (pharyngeal pouch) is a pulsion mucosal diverticulum that protrudes posteriorly through Killian's dehiscence, a weak triangular anatomical space bounded by the oblique fibers of the thyropharyngeus muscle and the transverse fibers of the cricopharyngeus muscle. Boyce's sign describes the compression and gurgling evacuation of the pouch upon external cervical pressure."
+        "correct": 0,
+        "hint": "Sepsis bundles require rapid antimicrobial administration.",
+        "explanation": "In acute peritonitis or septic shock, broad-spectrum IV antibiotics must be started within 1 hour. Every hour of delay increases mortality."
       },
       {
         "pts": 50,
-        "q": "A 68-year-old patient presents with a 6-week history of rapidly progressive dysphagia to both solids and liquids, along with a 14 kg weight loss. A barium swallow shows a dilated esophageal body tapering to a smooth \"bird's beak\" at the lower esophageal sphincter. What is the most critical immediate management step?",
+        "q": "A 70-year-old male with atrial fibrillation presents with agonizing 4-hour periumbilical pain. Physical exam shows a soft, non-tender abdomen. Lactate is normal. What is the diagnosis and required next step?",
         "options": [
-          "A) Perform upper GI endoscopy with retroflexion of the cardia and biopsies to exclude pseudoachalasia from cancer",
-          "B) Proceed directly to laparoscopic Heller myotomy with a partial Dor wrap",
-          "C) Perform high-resolution manometry to confirm Type II achalasia before initiating dilatation",
-          "D) Prescribe daily oral nifedipine and schedule pneumatic balloon dilatation"
+          "A) Acute mesenteric ischemia; perform urgent CT angiography (normal lactate does not rule out early ischemia)",
+          "B) Sigmoid diverticulitis; give oral antacids and discharge",
+          "C) Acute appendicitis; schedule elective ultrasound next morning",
+          "D) Perforated peptic ulcer; order erect chest X-ray and observe for 24 hours"
         ],
         "correct": 0,
-        "hint": "Older age (>60), short symptom duration (<6 months), and marked weight loss are red flags for malignancy mimicking achalasia.",
-        "explanation": "In an older patient presenting with a short history (weeks to months) and rapid weight loss, pseudoachalasia caused by adenocarcinoma of the gastric cardia or distal esophagus must be excluded. Malignant infiltration of the myenteric plexus at the gastroesophageal junction can closely mimic achalasia clinically, radiologically, and manometrically, requiring endoscopic inspection with retroflexion, mucosal biopsies, or CT/EUS to exclude malignancy before initiating achalasia treatments."
+        "hint": "Severe pain out of proportion to physical exam signs in a cardiac patient.",
+        "explanation": "Pain out of proportion to physical exam findings in a patient with AF is acute mesenteric ischemia until proven otherwise. CT angiography is required immediately; early ischemia can have a normal lactate."
       }
     ]
   },
   {
-    "name": "Peptic Ulcer Disease (PUD) & H. pylori",
+    "name": "Dysphagia, Esophageal Motility & Esophageal Cancer",
     "questions": [
       {
         "pts": 10,
-        "q": "Histologically, how is a true peptic ulcer distinguished from a gastric erosion?",
+        "q": "At what distance from the incisors is the upper esophageal sphincter (cricopharyngeus) located during endoscopy?",
         "options": [
-          "A) An ulcer is confined to the surface epithelium, whereas an erosion involves the muscularis mucosae",
-          "B) An ulcer extends through the muscularis mucosae into the submucosa or deeper, whereas an erosion is limited to the mucosa",
-          "C) An ulcer occurs exclusively in the duodenal bulb, whereas erosions occur only in the fundus",
-          "D) An ulcer heals rapidly without fibrotic scarring, whereas an erosion always forms a permanent scar"
+          "A) 25 cm",
+          "B) 10 cm",
+          "C) 40 cm",
+          "D) 15 cm"
         ],
-        "correct": 1,
-        "hint": "Compare depth relative to the muscularis mucosae and whether healing leaves fibrotic scarring.",
-        "explanation": "A peptic ulcer is defined as a disruption of the gastrointestinal mucosal lining exposed to acid and pepsin that penetrates through the muscularis mucosae into the submucosa or deeper layers. Conversely, an erosion is a superficial mucosal break that does not cross the muscularis mucosae and heals without scar formation."
+        "correct": 3,
+        "hint": "It is the first anatomical narrowing encountered.",
+        "explanation": "The three anatomical narrowings from the incisors are the cricopharyngeus at 15 cm, aortic arch/left main bronchus at 25 cm, and diaphragmatic hiatus at 40 cm."
       },
       {
         "pts": 20,
-        "q": "How does Helicobacter pylori neutralize local gastric acid and alter gastrin regulation in antral-predominant gastritis?",
+        "q": "What is the primary neuropathological lesion in primary achalasia?",
         "options": [
-          "A) It secretes gastrin directly and invades parietal cells to shut down H+/K+ ATPase pumps",
-          "B) It produces urease to create an insulating ammonia cloud and destroys antral D cells, decreasing somatostatin release",
-          "C) It synthesizes prostaglandins that inhibit histamine binding on ECL cells",
-          "D) It irreversibly blocks COX-1 enzymes, stopping hydrochloric acid production"
+          "A) Overactivity of the vagal dorsal motor nucleus",
+          "B) Atrophy of circular smooth muscle fibers",
+          "C) Hypertrophy of the mucosal epithelium",
+          "D) Selective loss of inhibitory postganglionic neurons (releasing nitric oxide and VIP) in the myenteric plexus"
         ],
-        "correct": 1,
-        "hint": "Think of the enzyme used in the urea breath test and the loss of somatostatin inhibition on antral G cells.",
-        "explanation": "H. pylori survival in acidic gastric juice relies on its high urease activity, which splits urea into ammonia and CO2 to form a protective neutral microenvironment. In antral-predominant gastritis, H. pylori infection damages somatostatin-producing D cells, lifting the negative feedback brake on G cells and leading to hypergastrinemia and uninhibited acid secretion from the body's parietal cell mass."
+        "correct": 3,
+        "hint": "Consider which neurotransmitters normally relax the lower esophageal sphincter.",
+        "explanation": "Primary achalasia is caused by degeneration of myenteric (Auerbach's) inhibitory neurons releasing NO and VIP, leading to uninhibited cholinergic tone, non-relaxing LES, and absent peristalsis."
       },
       {
         "pts": 30,
-        "q": "A patient completes a 14-day course of bismuth quadruple therapy for H. pylori. Which test should be performed at least 4 weeks post-treatment to confirm cure, and why is serology (IgG) unsuitable?",
+        "q": "Which diagnostic modality is considered the gold standard for evaluating esophageal motility disorders?",
         "options": [
-          "A) Urea breath test; serology is unsuitable because anti-H. pylori IgG antibodies remain persistently positive long after eradication",
-          "B) Stool antigen test; serology is unsuitable because PPI therapy causes false-positive antibody results",
-          "C) Rapid urease (CLO) test; serology is unsuitable because it requires invasive gastric biopsies",
-          "D) Culture; serology is unsuitable because it only detects CagA-negative bacterial strains"
+          "A) High-resolution manometry (HRM)",
+          "B) 24-hour pH impedance monitoring",
+          "C) Barium swallow radiograph",
+          "D) Computed tomography (CT) scan"
         ],
         "correct": 0,
-        "hint": "Non-invasive active-infection testing is required post-eradication, whereas serum antibodies reflect past exposure.",
-        "explanation": "Successful eradication must be confirmed at least 4 weeks after completing treatment using an active infection assay, such as the urea breath test or stool antigen test. Serology (IgG) measures historical immune exposure and remains positive long after the bacterium has been eradicated, making it incapable of distinguishing active infection from past infection or confirming cure."
+        "hint": "It measures pressure topography across swallow cycles.",
+        "explanation": "High-resolution manometry is the gold standard for diagnosing esophageal motility disorders, categorizing conditions like achalasia and distal esophageal spasm under the Chicago Classification."
       },
       {
         "pts": 40,
-        "q": "Under the Johnson classification of gastric ulcers, which type occurs on the lesser curve near the incisura angularis and is associated with normal or low acid output?",
+        "q": "What surgical procedure is mandatory during repair of a Zenker's diverticulum to prevent recurrence?",
         "options": [
-          "A) Type I",
+          "A) Total esophagectomy",
+          "B) Cricopharyngeal myotomy",
+          "C) Nissen fundoplication",
+          "D) Truncal vagotomy"
+        ],
+        "correct": 1,
+        "hint": "It addresses the hypertonic upper sphincter that caused the pulsion pouch.",
+        "explanation": "Cricopharyngeal myotomy is essential during Zenker's diverticulum repair to relieve high hypopharyngeal pressure caused by cricopharyngeal incoordination."
+      },
+      {
+        "pts": 50,
+        "q": "A 64-year-old male with mid-thoracic esophageal squamous cell carcinoma presents with choking when drinking liquids and right lower lobe consolidation. What is the diagnosis and palliative treatment of choice?",
+        "options": [
+          "A) Zenker's pouch perforation; open thoracotomy",
+          "B) Peptic esophageal stricture; perform balloon dilation",
+          "C) Tracheoesophageal fistula (TEF); place a covered self-expanding metal stent (SEMS)",
+          "D) Achalasia; inject botulinum toxin into the LES"
+        ],
+        "correct": 2,
+        "hint": "Invasion into the tracheobronchial tree creates an abnormal communication.",
+        "explanation": "Direct invasion into the airway creates a malignant tracheoesophageal fistula (TEF). Insertion of a covered SEMS seals the fistula and prevents recurrent aspiration pneumonia."
+      }
+    ]
+  },
+  {
+    "name": "Peptic Ulcer Disease & H. Pylori",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How is a peptic ulcer histologically distinguished from a mucosal erosion?",
+        "options": [
+          "A) An erosion penetrates into the muscularis propria",
+          "B) A peptic ulcer is confined to the epithelium only",
+          "C) A peptic ulcer occurs only in the distal colon",
+          "D) A peptic ulcer penetrates through the muscularis mucosae into the submucosa or deeper"
+        ],
+        "correct": 3,
+        "hint": "Look at depth relative to the muscularis mucosae layer.",
+        "explanation": "A peptic ulcer is a mucosal defect extending through the muscularis mucosae into the submucosa or deeper layers. Erosions do not breach the muscularis mucosae."
+      },
+      {
+        "pts": 20,
+        "q": "Which Johnson classification type of gastric ulcer occurs high on the lesser curve near the gastroesophageal junction?",
+        "options": [
+          "A) Type IV",
           "B) Type II",
           "C) Type III",
-          "D) Type IV"
+          "D) Type I"
         ],
         "correct": 0,
-        "hint": "Recall the most common (~60%) gastric ulcer subtype located at the incisura angularis with mucosal defense failure rather than hyperacidity.",
-        "explanation": "Johnson Type I gastric ulcers are located on the lesser curve at the incisura angularis (~60% of cases) and are characterized by normal or low gastric acid secretion. Types II (gastric body ulcer combined with a duodenal ulcer) and III (prepyloric) are high-acid states that behave clinically like duodenal ulcers. Type IV occurs high on the lesser curve near the gastroesophageal junction, and Type V is drug/NSAID-induced."
+        "hint": "It is located close to the cardia/GOJ.",
+        "explanation": "Johnson Type IV gastric ulcers occur high on the lesser curve near the GOJ. Type I is incisura/lesser curve; Type II is body + duodenal; Type III is prepyloric; Type V is drug/NSAID induced."
+      },
+      {
+        "pts": 30,
+        "q": "Why must non-invasive active tests for H. pylori (urea breath test, stool antigen) be delayed until 2 weeks off PPIs and 4 weeks off antibiotics?",
+        "options": [
+          "A) Testing during PPI therapy triggers severe bleeding",
+          "B) PPIs cause irreversible false-positive serology",
+          "C) PPIs and antibiotics suppress bacterial density and urease activity, leading to false-negative results",
+          "D) Antibiotics destroy gastric mucosa permanently"
+        ],
+        "correct": 2,
+        "hint": "Medications temporarily suppress bacterial load without true eradication.",
+        "explanation": "PPIs and antibiotics suppress H. pylori density and urease production, causing false-negative breath or stool tests. Stopping PPIs for 2 weeks and antibiotics for 4 weeks ensures accurate testing."
+      },
+      {
+        "pts": 40,
+        "q": "What is the recommended first-line 14-day eradication regimen for H. pylori in regions with high (>15%) clarithromycin resistance?",
+        "options": [
+          "A) PPI twice daily + Amoxicillin 1g twice daily for 7 days",
+          "B) Clarithromycin triple therapy for 5 days",
+          "C) Ciprofloxacin monotherapy for 21 days",
+          "D) Bismuth Quadruple therapy (PPI + Bismuth + Tetracycline + Metronidazole) for 14 days"
+        ],
+        "correct": 3,
+        "hint": "It incorporates bismuth and two non-macrolide antibiotics.",
+        "explanation": "Bismuth Quadruple therapy (PPI, bismuth, tetracycline, metronidazole) for 14 days is the first-line choice where clarithromycin resistance exceeds 15% or in penicillin-allergic patients."
       },
       {
         "pts": 50,
-        "q": "A 52-year-old man with a long history of duodenal ulcers presents with recurrent non-bilious projectile vomiting of ingested food, dehydration, and a succussion splash. Blood tests reveal a hypochloraemic, hypokalaemic metabolic alkalosis, yet urinalysis demonstrates acidic urine. What physiological mechanism explains this \"paradoxical aciduria\", and what initial IV resuscitation fluid is indicated?",
+        "q": "A 55-year-old male presents with severe hematemesis. Endoscopy shows a posterior duodenal ulcer with a non-bleeding visible vessel (Forrest IIa). What blood vessel is eroded, and what is the definitive surgical procedure if endoscopic dual therapy fails?",
         "options": [
-          "A) Loss of gastric HCl triggers aldosterone-mediated sodium retention; severe potassium depletion forces renal distal tubule Na+/H+ exchange; treat with 0.9% normal saline plus KCl",
-          "B) Hypergastrinemia impairs proximal tubular bicarbonate reabsorption; treat with IV sodium bicarbonate",
-          "C) Ischemic acute tubular necrosis impairs renal clearance of organic acids; treat with 5% dextrose",
-          "D) Direct H. pylori nephrotoxicity inhibits tubular hydrogen ion secretion; treat with IV lactated Ringer's solution"
-        ],
-        "correct": 0,
-        "hint": "Aldosterone conserves sodium in the collecting duct; when intracellular K+ is depleted, H+ is excreted in exchange for Na+.",
-        "explanation": "Gastric outlet obstruction causes severe vomiting of gastric hydrochloric acid, resulting in a hypochloraemic, hypokalaemic metabolic alkalosis. Volume depletion activates aldosterone to conserve sodium in the kidney. As body potassium stores become exhausted from alkalosis and urinary excretion, the distal renal tubules are forced to reabsorb Na+ in exchange for H+ instead of K+, leading to acidic urine (\"paradoxical aciduria\"). Resuscitation requires 0.9% normal saline with potassium chloride to correct the fluid volume, chloride deficiency, and hypokalemia."
-      }
-    ]
-  },
-  {
-    "name": "Acute Appendicitis & Right Iliac Fossa Pain",
-    "questions": [
-      {
-        "pts": 10,
-        "q": "Where is McBurney's point, the classic site of maximal tenderness in uncomplicated acute appendicitis, anatomically located?",
-        "options": [
-          "A) Midpoint between the xiphoid process and the umbilicus",
-          "B) One-third of the distance along a line from the right anterior superior iliac spine (ASIS) to the umbilicus",
-          "C) Two-thirds of the distance from the pubic symphysis to the right costal margin",
-          "D) At the intersection of the right midclavicular line and the ninth costal cartilage"
+          "A) Left gastric artery; total gastrectomy",
+          "B) Gastroduodenal artery (GDA); longitudinal duodenotomy with 3-point stitch ligation of the ulcer bed",
+          "C) Splenic artery; distal pancreatectomy",
+          "D) Superior mesenteric artery; bowel resection"
         ],
         "correct": 1,
-        "hint": "Measure one-third of the way inward from the right ASIS toward the umbilicus.",
-        "explanation": "McBurney's point is situated one-third of the distance along an imaginary line connecting the right anterior superior iliac spine (ASIS) to the umbilicus, corresponding to the usual surface projection of the base of the vermiform appendix."
+        "hint": "This artery runs directly posterior to the first part of the duodenum.",
+        "explanation": "Posterior duodenal ulcers erode the gastroduodenal artery (GDA). If endoscopic therapy fails, emergency surgery involves duodenotomy and under-running the GDA with 3-point suture ligation."
+      }
+    ]
+  },
+  {
+    "name": "Gastric Malignancies",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How is Early Gastric Cancer (EGC) strictly defined pathologically?",
+        "options": [
+          "A) Absence of regional lymph node metastases (N0) in T2 tumors",
+          "B) Complete cure following 4 weeks of PPI therapy",
+          "C) Tumor diameter smaller than 1 cm",
+          "D) Tumor confined to the mucosa or submucosa (T1 layer), regardless of lymph node status"
+        ],
+        "correct": 3,
+        "hint": "Depth of wall invasion determines EGC status regardless of nodes.",
+        "explanation": "Early Gastric Cancer (EGC) is defined as a carcinoma invasion limited to the mucosa (T1a) or submucosa (T1b), regardless of lymph node involvement."
       },
       {
         "pts": 20,
-        "q": "What is the most common underlying initiating event in the pathogenesis of acute obstructive appendicitis in adolescents and young adults?",
+        "q": "Which germline gene mutation is responsible for Hereditary Diffuse Gastric Cancer (HDGC)?",
         "options": [
-          "A) Lymphoid follicular hyperplasia obstructing the appendiceal lumen",
-          "B) Carcinoid tumor occlusion at the appendiceal tip",
-          "C) Mesenteric arterial embolism to the appendicular artery",
-          "D) Autoimmune vasculitis of the cecal wall"
+          "A) CDH1 (encoding E-cadherin)",
+          "B) APC",
+          "C) TP53",
+          "D) KRAS"
         ],
         "correct": 0,
-        "hint": "Consider why peak incidence occurs in the second decade of life when gut-associated lymphoid tissue is most prominent.",
-        "explanation": "In children and young adults, lymphoid follicular hyperplasia (often triggered by viral or bacterial enteric infection) is the leading cause of appendiceal luminal obstruction, whereas fecaliths become increasingly common in older patients. Closed-loop obstruction raises intraluminal pressure, impairing venous outflow, arterial perfusion, and mucosal integrity."
+        "hint": "It encodes an essential calcium-dependent cell adhesion protein.",
+        "explanation": "Germline mutation of CDH1 (E-cadherin) causes Hereditary Diffuse Gastric Cancer, conferring up to a 70% lifetime risk of diffuse gastric carcinoma."
       },
       {
         "pts": 30,
-        "q": "Why does early acute appendicitis classically begin as poorly localized periumbilical pain before shifting to the right iliac fossa?",
+        "q": "Gastrointestinal Stromal Tumors (GISTs) express which primary cell-surface receptor protein as their diagnostic marker?",
         "options": [
-          "A) Visceral afferent fibers from the midgut appendix enter the T10 spinal cord segment before parietal peritoneal inflammation stimulates somatic nerves",
-          "B) Early mucosal ischemia irritates the right obturator nerve directly",
-          "C) Retroperitoneal fluid tracks along the psoas fascia to the umbilicus",
-          "D) Gastric acid hypersecretion accompanies early appendiceal distension"
-        ],
-        "correct": 0,
-        "hint": "Distinguish embryological midgut visceral referral (T10 dermatome) from localized somatic parietal peritoneal irritation.",
-        "explanation": "The appendix is an embryological midgut derivative whose visceral nociceptive afferents travel with sympathetic fibers to the T10 spinal cord segment, producing dull periumbilical pain. Once transmural inflammation irritates the overlying parietal peritoneum in the right lower quadrant, somatic afferent fibers localize sharp pain to McBurney's point."
-      },
-      {
-        "pts": 40,
-        "q": "During physical examination for suspected retrocecal or pelvic appendicitis, which maneuver specifically elicits pain by passive internal rotation of a flexed right hip?",
-        "options": [
-          "A) Rovsing's sign",
-          "B) Obturator sign",
-          "C) Psoas sign",
-          "D) Dunphy's sign"
+          "A) Desmin",
+          "B) CD117 (c-KIT)",
+          "C) Cytokeratin 20",
+          "D) S100"
         ],
         "correct": 1,
-        "hint": "Internal rotation of the flexed thigh stretches the obturator internus muscle adjacent to a pelvic appendix.",
-        "explanation": "The obturator sign is elicited by flexing the patient's right hip and knee to 90 degrees and passively internally rotating the hip, stretching the obturator internus muscle and irritating an adjacent inflamed pelvic appendix. Rovsing's sign involves left iliac fossa palpation, the psoas sign involves passive hip extension, and Dunphy's sign is increased pain on coughing."
+        "hint": "It is a receptor tyrosine kinase targeted by imatinib.",
+        "explanation": "GISTs arise from interstitial cells of Cajal and characteristically express CD117 (c-KIT) in over 95% of cases."
+      },
+      {
+        "pts": 40,
+        "q": "What is the standard perioperative chemotherapy regimen for resectable locally advanced gastric adenocarcinoma (stage >= IB), based on the FLOT4 trial?",
+        "options": [
+          "A) Oral capecitabine monotherapy",
+          "B) Cyclophosphamide + vincristine",
+          "C) Perioperative FLOT (5-FU, leucovorin, oxaliplatin, docetaxel) for 4 pre-op and 4 post-op cycles",
+          "D) Gemcitabine + cisplatin"
+        ],
+        "correct": 2,
+        "hint": "Four cycles before surgery and four cycles after surgery.",
+        "explanation": "Perioperative FLOT chemotherapy (4 cycles neoadjuvant, 4 cycles adjuvant) is the global standard of care for resectable stage >=IB gastric cancer."
       },
       {
         "pts": 50,
-        "q": "A 26-year-old man presents with a 5-day history of right iliac fossa pain and low-grade fever. Examination reveals a well-circumscribed, tender 6 cm mass in the right lower quadrant without generalized peritonitis. Contrast CT confirms a walled-off phlegmonous appendiceal mass without a drainable abscess. What is the safest initial management strategy?",
+        "q": "A 38-year-old woman presents with bilateral ovarian masses containing signet-ring cells on histology. What is the diagnosis and required diagnostic step?",
         "options": [
-          "A) Conservative non-operative management with IV antibiotics, bowel rest, and close clinical monitoring (Ochsner-Sherren regimen)",
-          "B) Immediate emergency midline laparotomy and right hemicolectomy",
-          "C) Immediate open appendectomy with primary skin closure",
-          "D) High-dose oral corticosteroids and discharge home"
+          "A) Primary ovarian cystadenocarcinoma; total abdominal hysterectomy",
+          "B) Krukenberg tumor; perform upper GI endoscopy to locate the primary gastric carcinoma",
+          "C) Meigs syndrome; chest CT scan",
+          "D) Granulosa cell tumor; pelvic radiation"
         ],
-        "correct": 0,
-        "hint": "Operating acutely on a dense inflammatory phlegmon risks dense bowel injury and fecal fistula formation.",
-        "explanation": "When a patient presents several days after symptom onset with a localized appendiceal phlegmon (inflammatory mass) and no generalized peritonitis or large drainable abscess, immediate surgery carries a high risk of iatrogenic ileocecal injury and fecal fistula. Initial conservative therapy with IV fluids, broad-spectrum antibiotics, and serial observation (Ochsner-Sherren regimen) allows inflammation to resolve safely, followed by colonoscopy/imaging in patients >= 40 years to exclude underlying cecal neoplasm."
+        "correct": 1,
+        "hint": "Transcoelomic metastasis from a primary GI neoplasm.",
+        "explanation": "Krukenberg tumors are transcoelomic metastatic signet-ring carcinomas to the ovaries, most commonly originating from an occult primary diffuse gastric adenocarcinoma. Upper GI endoscopy is mandatory."
       }
     ]
   },
   {
-    "name": "Hepatobiliary & Gallstone Disease",
+    "name": "Burn Injury",
     "questions": [
       {
         "pts": 10,
-        "q": "Which anatomical boundaries define Calot's triangle (hepatocystic triangle), a critical landmark during laparoscopic cholecystectomy?",
+        "q": "According to Jackson's burn zones model, which central area suffers irreversible tissue death and protein denaturation?",
         "options": [
-          "A) Common hepatic duct medially, cystic duct inferiorly, and inferior surface of the liver superiorly",
-          "B) Portal vein posteriorly, common bile duct anteriorly, and duodenum inferiorly",
-          "C) Falciform ligament medially, right kidney posteriorly, and stomach anteriorly",
-          "D) Superior mesenteric artery medially, inferior vena cava posteriorly, and pancreas superiorly"
+          "A) Zone of coagulation",
+          "B) Zone of stasis",
+          "C) Zone of hyperemia",
+          "D) Zone of edema"
         ],
         "correct": 0,
-        "hint": "Identify the three borders framing the cystic artery and lymph node of Lund before clipping any tubular structures.",
-        "explanation": "The modern hepatocystic (Calot's) triangle is bounded medially by the common hepatic duct, inferiorly/laterally by the cystic duct, and superiorly by the inferior border of the liver. Achieving Strasberg's Critical View of Safety within this region prevents bile duct injury."
+        "hint": "The innermost point of maximal thermal damage.",
+        "explanation": "Jackson's 3 zones: Zone of coagulation (central, irreversible necrosis); Zone of stasis (middle, at risk of ischemia, salvageable); Zone of hyperemia (outermost, minimal injury, recovers)."
       },
       {
         "pts": 20,
-        "q": "What is the primary pathophysiological mechanism responsible for the formation of cholesterol gallstones?",
+        "q": "In Wallace's Rule of Nines for an adult, what percentage of TBSA is assigned to the entire anterior trunk?",
         "options": [
-          "A) Supersaturation of bile with cholesterol relative to bile salts and phospholipids, combined with gallbladder hypomotility and mucin hypersecretion",
-          "B) Chronic intravascular hemolysis elevating unconjugated bilirubin exclusively",
-          "C) Bacterial beta-glucuronidase deconjugation of bilirubin in the intrahepatic ducts",
-          "D) Excessive pancreatic lipase reflux into the gallbladder lumen"
+          "A) 36%",
+          "B) 9%",
+          "C) 18%",
+          "D) 4.5%"
         ],
-        "correct": 0,
-        "hint": "Recall Admirand and Small's triangle: cholesterol precipitation occurs when solubilizing micelles are overwhelmed.",
-        "explanation": "Cholesterol gallstones form when hepatic cholesterol secretion exceeds the solubilizing capacity of bile salts and phosphatidylcholine (lecithin), causing cholesterol monohydrate crystals to nucleate in gallbladder mucin gel alongside impaired gallbladder emptying."
+        "correct": 2,
+        "hint": "The front of the torso equals two 9% sections.",
+        "explanation": "In adult Rule of Nines: Head = 9%, Each Arm = 9%, Each Leg = 18%, Anterior Trunk = 18%, Posterior Trunk = 18%, Perineum = 1%."
       },
       {
         "pts": 30,
-        "q": "How is acute calculous cholecystitis reliably distinguished clinically and sonographically from uncomplicated biliary colic?",
+        "q": "What is the primary mechanism of tissue destruction in strong chemical alkali burns compared to acid burns?",
         "options": [
-          "A) Persistent right upper quadrant pain (>6 hours), fever, leukocytosis, positive Murphy's sign, and gallbladder wall thickening (>3 mm) with pericholecystic fluid",
-          "B) Transient postprandial pain lasting <30 minutes with normal white cell count and normal ultrasound",
-          "C) Painless progressive obstructive jaundice with a palpable non-tender gallbladder",
-          "D) Elevated serum amylase >1000 U/L with normal gallbladder wall thickness"
+          "A) Coagulation necrosis creating a dry protective eschar",
+          "B) Thermal evaporation of cellular water",
+          "C) Radiation-induced DNA double-strand breaks",
+          "D) Liquefactive necrosis combining with lipids to dissolve skin and penetrate deeply"
         ],
-        "correct": 0,
-        "hint": "Biliary colic is transient cystic duct obstruction without inflammation; cholecystitis adds sustained pain, systemic inflammation, and sonographic wall edema.",
-        "explanation": "Biliary colic results from temporary cystic duct impaction that resolves within a few hours without systemic inflammation. Acute cholecystitis involves sustained obstruction leading to gallbladder wall ischemia and inflammation, producing persistent RUQ pain, fever, leukocytosis, inspiratory arrest on palpation (Murphy's sign), wall thickening (>3 mm), and pericholecystic fluid."
+        "correct": 3,
+        "hint": "Alkalis saponify fats and penetrate deeper into tissues.",
+        "explanation": "Alkalis cause liquefactive necrosis, saponifying cutaneous lipids and penetrating deeply into tissues. Acids cause coagulation necrosis, forming a limiting eschar."
       },
       {
         "pts": 40,
-        "q": "According to Courvoisier's law, a palpable, painless, distended gallbladder in a jaundiced patient is most likely caused by which underlying condition?",
+        "q": "According to the Parkland formula, how is the total fluid volume calculated for the first 24 hours in a 70 kg adult with 40% TBSA burns?",
         "options": [
-          "A) Malignant distal biliary obstruction such as carcinoma of the head of the pancreas",
-          "B) Chronic fibrotic calculous cholecystitis with impacted cystic duct stone",
-          "C) Acute viral hepatitis A",
-          "D) Gilbert syndrome"
+          "A) 2 mL x 70 kg x 40 = 5,600 mL of Normal Saline (evenly over 24h)",
+          "B) 4 mL x 70 kg x 40 = 11,200 mL of Ringer's Lactate (half in first 8h, half in next 16h)",
+          "C) 10 mL x 70 kg x 40 = 28,000 mL of 5% Dextrose",
+          "D) 1 mL x 70 kg x 40 = 2,800 mL of albumin"
         ],
-        "correct": 0,
-        "hint": "A chronically inflamed stone-filled gallbladder becomes fibrotic and non-distensible, whereas a normal gallbladder distends under malignant distal pressure.",
-        "explanation": "Courvoisier's law states that in the presence of jaundice, a palpable, non-tender gallbladder is unlikely to be due to gallstones (which cause chronic fibrosis and contraction of the gallbladder wall) and instead points toward malignant distal common bile duct obstruction, such as pancreatic head adenocarcinoma or ampullary carcinoma."
+        "correct": 1,
+        "hint": "4 mL x body weight (kg) x % TBSA burn.",
+        "explanation": "Parkland formula = 4 mL x kg x %TBSA burn of Ringer's Lactate. 4 x 70 x 40 = 11,200 mL. Half (5,600 mL) is given in the first 8 hours from time of injury, and the remaining half over the next 16 hours."
       },
       {
         "pts": 50,
-        "q": "A 64-year-old woman presents with high fever (39.5°C), rigors, jaundice, right upper quadrant pain, hypotension (BP 84/50 mmHg), and new-onset confusion (Reynolds' pentad). After immediate IV fluid resuscitation and broad-spectrum IV antibiotics, what is the definitive urgent intervention?",
+        "q": "A patient pulled from a house fire presents with hoarseness, carbonaceous sputum, singed nasal hairs, and carboxyhemoglobin level of 28%. What is the immediate priority intervention?",
         "options": [
-          "A) Urgent biliary decompression via endoscopic retrograde cholangiopancreatography (ERCP) with sphincterotomy/stenting",
-          "B) Elective outpatient laparoscopic cholecystectomy in 6 weeks",
-          "C) Oral ursodeoxycholic acid dissolution therapy",
-          "D) Diagnostic barium meal follow-through"
+          "A) Initiate oral fluid hydration",
+          "B) Perform immediate escharotomy of the chest",
+          "C) Early endotracheal intubation and administration of 100% high-flow oxygen",
+          "D) Apply topical silver sulfadiazine to facial burns"
         ],
-        "correct": 0,
-        "hint": "Severe suppurative cholangitis with septic shock requires prompt drainage of the obstructed, infected biliary tree.",
-        "explanation": "Reynolds' pentad (Charcot's triad plus hypotension and altered mental status) signifies severe acute suppurative cholangitis with biliary sepsis. Alongside aggressive IV fluids and empiric antibiotics, urgent biliary drainage—preferably via ERCP (or percutaneous transhepatic biliary drainage if ERCP fails)—is life-saving."
+        "correct": 2,
+        "hint": "Inhalation injury leads to rapid progressive airway edema.",
+        "explanation": "Signs of inhalation injury (carbonaceous sputum, hoarseness, singed facial hair) mandate early endotracheal intubation before upper airway edema causes complete occlusion. 100% O2 shortens CO half-life."
       }
     ]
   },
   {
-    "name": "Intestinal Obstruction & Hernias",
+    "name": "Cellulitis",
     "questions": [
       {
         "pts": 10,
-        "q": "What is the single most common cause of mechanical small bowel obstruction in adults who have previously undergone abdominal surgery?",
+        "q": "What key clinical feature strongly distinguishes cellulitis from its dermatological mimics?",
         "options": [
-          "A) Postoperative peritoneal adhesions",
-          "B) Incarcerated femoral hernia",
-          "C) Sigmoid volvulus",
-          "D) Gallstone ileus"
+          "A) Cellulitis is virtually always bilateral",
+          "B) Cellulitis is painless and non-tender",
+          "C) Cellulitis is virtually always unilateral",
+          "D) Cellulitis never presents with skin warmth or erythema"
         ],
-        "correct": 0,
-        "hint": "Accounts for roughly 60–70% of small bowel obstructions in industrialized settings.",
-        "explanation": "Postoperative fibrous adhesions are the leading cause of mechanical small bowel obstruction in patients with prior abdominal or pelvic surgery, followed by incarcerated hernias and neoplasms."
+        "correct": 2,
+        "hint": "Bilateral involvement of the lower legs is almost certainly stasis dermatitis, not cellulitis.",
+        "explanation": "Cellulitis is an acute spreading bacterial infection of the dermis and subcutaneous tissue that is almost universally unilateral. Bilateral red legs usually indicate venous stasis eczema or lipodermatosclerosis."
       },
       {
         "pts": 20,
-        "q": "How does a femoral hernia differ anatomically from an indirect inguinal hernia in relation to the pubic tubercle and inguinal ligament?",
+        "q": "Which bacterial organisms are the predominant cause of cellulitis in immunocompetent adults?",
         "options": [
-          "A) A femoral hernia exits below and lateral to the pubic tubercle beneath the inguinal ligament, whereas an inguinal hernia emerges above and medial to the pubic tubercle",
-          "B) A femoral hernia passes through the deep inguinal ring above the inguinal ligament",
-          "C) A femoral hernia lies medial to the lacunar ligament",
-          "D) A femoral hernia is bounded anteriorly by the posterior wall of the rectus sheath"
+          "A) Pseudomonas aeruginosa and Escherichia coli",
+          "B) Bacteroides fragilis and Clostridium perfringens",
+          "C) Group A beta-hemolytic Streptococcus and Staphylococcus aureus",
+          "D) Mycobacterium ulcerans and Vibrio vulnificus"
         ],
-        "correct": 0,
-        "hint": "Palpate the pubic tubercle: inguinal hernias lie superomedial, while femoral hernias lie inferolateral.",
-        "explanation": "A femoral hernia protrudes through the femoral ring into the femoral canal, lying inferior and lateral to the pubic tubercle and below the inguinal ligament. Because the femoral ring is narrow and rigid, femoral hernias carry a high risk of incarceration and strangulation."
+        "correct": 2,
+        "hint": "Gram-positive skin flora invading breaches in the epithelial barrier.",
+        "explanation": "Group A Streptococcus (S. pyogenes) and S. aureus account for the vast majority of cellulitis cases in immunocompetent hosts."
       },
       {
         "pts": 30,
-        "q": "On a supine plain abdominal radiograph, which radiologic features distinguish small bowel obstruction from large bowel obstruction?",
+        "q": "What initial bedside physical intervention provides significant symptom relief and edema reduction in lower limb cellulitis?",
         "options": [
-          "A) Centrally located dilated loops (>3 cm) with valvulae conniventes completely traversing the lumen",
-          "B) Peripherally located dilated loops (>6 cm) with incomplete haustral markings",
-          "C) A single massive gas-filled loop arising from the pelvis toward the right upper quadrant ('coffee bean' sign)",
-          "D) Air outlining the biliary tree (pneumobilia) alone"
+          "A) Strict limb dependence",
+          "B) Vigorous deep tissue massage",
+          "C) Cold ice immersion for 4 hours continuously",
+          "D) Elevation of the affected limb above heart level"
         ],
-        "correct": 0,
-        "hint": "Compare central valvulae conniventes (complete transverse folds) against peripheral haustra (incomplete folds).",
-        "explanation": "Small bowel obstruction typically produces central dilated loops (>3 cm) crossed completely by valvulae conniventes (plicae circulares), whereas large bowel obstruction demonstrates peripheral dilated loops (>6 cm, >9 cm in the cecum) with incomplete haustral folds."
+        "correct": 3,
+        "hint": "Positioning the leg to promote venous and lymphatic drainage.",
+        "explanation": "Limb elevation promotes lymphatic and venous clearance of inflammatory fluid, significantly reducing pain, erythema, and edema in lower extremity cellulitis."
       },
       {
         "pts": 40,
-        "q": "Why does a closed-loop large bowel obstruction in the presence of a competent ileocecal valve represent a surgical emergency?",
+        "q": "If soft tissue radiograph in a patient with severe leg swelling and skin discoloration demonstrates subcutaneous gas (crepitus), what diagnosis must be immediately suspected?",
         "options": [
-          "A) Gas and fluid cannot decompress proximally into the ileum, causing rapid cecal distension (>9–12 cm) and high risk of cecal ischemia and perforation",
-          "B) It immediately causes severe hyperkalemic metabolic acidosis from gastric reflux",
-          "C) It prevents portal venous blood from entering the liver",
-          "D) It inevitably leads to spontaneous intussusception of the jejunum"
+          "A) Uncomplicated erysipelas",
+          "B) Necrotizing fasciitis or gas gangrene (surgical emergencies)",
+          "C) Venous stasis ulceration",
+          "D) Acute gouty arthritis"
         ],
-        "correct": 0,
-        "hint": "Apply Laplace's law: the cecum has the largest diameter and highest wall tension in the colon.",
-        "explanation": "When a distal colonic obstruction (e.g., obstructing left-sided colon cancer) occurs with a competent ileocecal valve, luminal contents are trapped in a closed loop. By Laplace's law, wall tension is greatest in the wide-diameter cecum, predisposing it to venous congestion, gangrene, and perforation once cecal diameter exceeds 9–12 cm."
+        "correct": 1,
+        "hint": "Presence of gas within soft tissue planes indicates gas-forming infection.",
+        "explanation": "Subcutaneous gas on radiograph or clinical crepitus indicates necrotizing fasciitis or clostridial myonecrosis, which require immediate surgical exploration and operative debridement."
       },
       {
         "pts": 50,
-        "q": "A 78-year-old resident with chronic constipation presents with marked abdominal distension, obstipation, and a plain abdominal X-ray showing a massive, inverted U-shaped dilated colonic loop arising from the left lower quadrant toward the right upper quadrant ('coffee bean' sign) without peritoneal signs. What is the initial therapeutic procedure of choice?",
+        "q": "A 58-year-old diabetic male presents with rapid spreading erythema of the lower leg, severe pain out of proportion to skin appearance, brawny woody induration, and systemic toxicity. What is the diagnosis and immediate management?",
         "options": [
-          "A) Endoscopic decompression via flexible sigmoidoscopy with placement of a rectal decompression tube, followed by semi-elective resection",
-          "B) Immediate barium enema with high-pressure insufflation",
-          "C) Oral osmotic laxative loading and observation",
-          "D) Immediate right hemicolectomy"
+          "A) Uncomplicated cellulitis; prescribe oral cephalexin for outpatient care",
+          "B) Deep vein thrombosis; give IV heparin only",
+          "C) Necrotizing fasciitis; arrange immediate operative exploration with wide surgical debridement and IV broad-spectrum antibiotics",
+          "D) Contact dermatitis; apply topical hydrocortisone"
         ],
-        "correct": 0,
-        "hint": "In viable sigmoid volvulus without perforation or peritonitis, endoscopic detorsion decompresses the bowel safely before definitive surgery.",
-        "explanation": "The 'coffee bean' sign is classic for sigmoid volvulus. Provided there are no clinical or radiologic signs of bowel gangrene or perforation, initial management is fluid resuscitation followed by flexible endoscopic detorsion and placement of a decompression tube, with subsequent elective sigmoid resection to prevent high recurrence rates."
+        "correct": 2,
+        "hint": "Woody induration, pain out of proportion, and systemic sepsis point to deep fascial necrosis.",
+        "explanation": "Pain out of proportion, brawny 'woody' induration, and systemic toxicity signal necrotizing fasciitis. Immediate aggressive operative debridement of all necrotic fascia is life-saving."
       }
     ]
   },
   {
-    "name": "Trauma & ATLS Primary Survey",
+    "name": "Congenital Heart Disease",
     "questions": [
       {
         "pts": 10,
-        "q": "In the Advanced Trauma Life Support (ATLS) primary survey, what is the correct sequential order of assessment and resuscitation?",
+        "q": "What is the single most common congenital heart defect observed in term newborns?",
         "options": [
-          "A) Airway with cervical spine protection, Breathing, Circulation with hemorrhage control, Disability, Exposure/Environment",
-          "B) Circulation, Airway, Breathing, Exposure, Disability",
-          "C) Disability, Airway, Breathing, Circulation, Exposure",
-          "D) Breathing, Circulation, Airway, Disability, Exposure"
+          "A) Atrial septal defect (ASD)",
+          "B) Tetralogy of Fallot (ToF)",
+          "C) Ventricular septal defect (VSD)",
+          "D) Coarctation of the aorta"
         ],
-        "correct": 0,
-        "hint": "Follow the standard ABCDE sequence prioritizing immediate life threats first.",
-        "explanation": "ATLS follows the ABCDE sequence—Airway (with cervical spine restriction), Breathing and ventilation, Circulation with hemorrhage control, Disability (neurological status), and Exposure/Environmental control—addressing the greatest immediate threat to life first."
+        "correct": 2,
+        "hint": "It represents approximately 30-40% of all congenital cardiac malformations.",
+        "explanation": "Ventricular septal defect (VSD) is the most common congenital heart anomaly, accounting for ~30-40% of all CHD cases in live births."
       },
       {
         "pts": 20,
-        "q": "What is the underlying physiological mechanism of obstructive shock in a patient with a tension pneumothorax?",
+        "q": "What structural cardiac defects comprise the classic anatomical tetrad of Tetralogy of Fallot?",
         "options": [
-          "A) Rising intrapleural pressure shifts the mediastinum to the opposite side, kinking the superior and inferior vena cavae and collapsing venous return to the heart",
-          "B) Direct myocardial contusion causes primary left ventricular pump failure",
-          "C) Massive sympathetic vasodilation reduces systemic vascular resistance",
-          "D) Acute alveolar surfactant loss causes primary pulmonary edema"
+          "A) ASD, VSD, PDA, and coarctation of aorta",
+          "B) Transposition of great arteries, ASD, mitral stenosis, and tricuspid atresia",
+          "C) VSD, Right ventricular outflow tract obstruction (pulmonary stenosis), Overriding aorta, and Right ventricular hypertrophy",
+          "D) Bicuspid aortic valve, aortic stenosis, ASD, and pulmonary hypertension"
         ],
-        "correct": 0,
-        "hint": "A one-way valve air leak builds positive intrathoracic pressure that compresses the great veins entering the right atrium.",
-        "explanation": "In tension pneumothorax, a one-way pleural defect allows air to enter the pleural space on inspiration without escaping. Progressive positive intrathoracic pressure collapses the ipsilateral lung and pushes the mediastinum contralaterally, compressing the vena cavae and severely impairing cardiac preload."
+        "correct": 2,
+        "hint": "Remember the pneumonic PROVe: Pulmonary stenosis, Right ventricular hypertrophy, Overriding aorta, VSD.",
+        "explanation": "Tetralogy of Fallot consists of: (1) VSD, (2) RVOT obstruction (pulmonary stenosis), (3) Overriding aorta, and (4) Secondary right ventricular hypertrophy."
       },
       {
         "pts": 30,
-        "q": "A trauma patient arrives with severe respiratory distress, absent breath sounds and hyperresonance on the left hemithorax, distended neck veins, tracheal deviation to the right, and BP 78/46 mmHg. What is the immediate life-saving action?",
+        "q": "What physiological change triggers functional closure of the ductus arteriosus in a newborn immediately after birth?",
         "options": [
-          "A) Immediate needle/finger thoracostomy decompression followed by tube thoracostomy without waiting for a chest radiograph",
-          "B) Obtain a portable anteroposterior chest X-ray first to confirm the diagnosis",
-          "C) Perform an urgent contrast-enhanced CT pulmonary angiogram",
-          "D) Administer IV furosemide and positive-pressure non-invasive ventilation"
+          "A) Decreased systemic blood pressure and elevated fetal hemoglobin",
+          "B) Increased systemic vascular resistance and elevated blood oxygen tension combined with decreased circulating PGE2",
+          "C) Right-to-left shunting through the foramen ovale",
+          "D) Administration of exogenous indomethacin"
         ],
-        "correct": 0,
-        "hint": "Tension pneumothorax is a clinical diagnosis; delaying for imaging can cause cardiac arrest.",
-        "explanation": "Tension pneumothorax is a clinical diagnosis requiring immediate decompression (finger thoracostomy or large-bore needle decompression followed by chest tube insertion) prior to obtaining any chest radiograph."
+        "correct": 1,
+        "hint": "Rising arterial oxygenation and loss of placental prostaglandins drive ductal constriction.",
+        "explanation": "With the first breath, alveolar oxygenation increases PaO2 and circulating placental PGE2 drops, causing smooth muscle constriction and functional closure of the ductus arteriosus within 24 hours."
       },
       {
         "pts": 40,
-        "q": "Which clinical triad characterizes acute cardiac tamponade (Beck's triad) in penetrating thoracic trauma?",
+        "q": "Which pharmacological agent is administered intravenously in a neonate with a ductal-dependent cyanotic lesion (e.g., Transposition of Great Arteries or severe Coarctation) to maintain ductal patency?",
         "options": [
-          "A) Hypotension, distended neck veins (elevated JVP), and muffled heart sounds",
-          "B) Hypertension, bradycardia, and irregular respirations",
-          "C) Fever, pleuritic chest pain, and pericardial friction rub",
-          "D) Hypoxia, petechial rash, and confusion"
+          "A) Indomethacin",
+          "B) Prostaglandin E1 (Alprostadil)",
+          "C) Ibuprofen",
+          "D) Digoxin"
         ],
-        "correct": 0,
-        "hint": "Distinguish Beck's triad of pericardial fluid compression from Cushing's triad of raised intracranial pressure.",
-        "explanation": "Beck's triad—hypotension, jugular venous distension, and muffled heart sounds—reflects impaired diastolic ventricular filling caused by blood accumulating within the non-compliant fibrous pericardial sac."
+        "correct": 1,
+        "hint": "Prostaglandin inhibition closes the duct, so prostaglandin administration keeps it open.",
+        "explanation": "Prostaglandin E1 (PGE1) infusion keeps the ductus arteriosus open in neonates with ductal-dependent cardiac lesions to maintain pulmonary or systemic perfusion prior to surgery."
       },
       {
         "pts": 50,
-        "q": "A 31-year-old man sustains blunt abdominal trauma in a high-speed motor vehicle collision. He is tachycardic (HR 132 bpm) and hypotensive (BP 82/48 mmHg) despite an initial crystalloid bolus. Bedside eFAST ultrasound demonstrates large-volume free fluid in Morison's pouch (hepatorenal recess) and the splenorenal recess. What is the definitive management?",
+        "q": "A 6-month-old infant with Tetralogy of Fallot develops acute cyanosis, hyperpnea, and irritability while crying ('Tet spell'). What physiological maneuver and immediate medical therapy should be administered?",
         "options": [
-          "A) Immediate transfer to the operating room for emergency exploratory laparotomy and activation of massive transfusion protocol",
-          "B) Transfer to the radiology suite for a multiphasic abdominal CT scan",
-          "C) Serial hemoglobin checks every 6 hours in the general surgical ward",
-          "D) Diagnostic peritoneal lavage followed by outpatient follow-up"
+          "A) Place infant in knee-chest position, administer oxygen, morphine, and IV beta-blockers (propranolol) to increase SVR and decrease RVOT spasm",
+          "B) Place infant head-down and administer IV indomethacin",
+          "C) Perform immediate cardiac pacing",
+          "D) Administer high-dose furosemide and place supine"
         ],
         "correct": 0,
-        "hint": "Hemodynamic instability with a positive FAST exam is an absolute indication for immediate surgical hemorrhage control, not CT scanning.",
-        "explanation": "A hemodynamically unstable blunt trauma patient with a positive FAST exam showing free intraperitoneal fluid requires immediate emergency laparotomy for surgical hemorrhage control alongside balanced blood-product resuscitation (massive transfusion protocol). Unstable patients must never be sent to the CT scanner."
+        "hint": "Bending the knees increases systemic vascular resistance (SVR) to force blood into the lungs.",
+        "explanation": "Tet spells are managed by flexing knees to chest (increases SVR, favoring blood flow from RV through pulmonary bed instead of aorta), calming the child, giving O2, IV fluids, morphine, and beta-blockers."
       }
     ]
   },
   {
-    "name": "Colorectal Carcinoma & Lower GI Bleeding",
+    "name": "Diabetic Foot",
     "questions": [
       {
         "pts": 10,
-        "q": "Which serum glycoprotein tumor marker is primarily used for postoperative surveillance to detect recurrence after curative resection of colorectal adenocarcinoma?",
+        "q": "What screening tool threshold using the Semmes-Weinstein monofilament aesthesiometer indicates loss of protective sensation in the diabetic foot?",
         "options": [
-          "A) Carcinoembryonic antigen (CEA)",
-          "B) Alpha-fetoprotein (AFP)",
-          "C) CA-125",
-          "D) Prostate-specific antigen (PSA)"
+          "A) 1g monofilament",
+          "B) 50g monofilament",
+          "C) 100g monofilament",
+          "D) 10g (5.07) monofilament"
         ],
-        "correct": 0,
-        "hint": "Not sensitive enough for population screening, but valuable for tracking post-resection recurrence.",
-        "explanation": "Carcinoembryonic antigen (CEA) is measured preoperatively and serially after curative colorectal cancer resection to monitor for disease recurrence or hepatic metastasis."
+        "correct": 3,
+        "hint": "Inability to feel this specific standard monofilament identifies feet at risk.",
+        "explanation": "Inability to perceive the 10g (5.07) Semmes-Weinstein monofilament indicates loss of protective sensory function, placing the patient at high risk for neuropathic ulceration."
       },
       {
         "pts": 20,
-        "q": "In the adenoma-carcinoma sequence of sporadic colorectal cancer, which early tumor suppressor gene mutation on chromosome 5q initiates mucosal hyperproliferation and polyp formation?",
+        "q": "Under Wagner's classification of diabetic foot ulcers, how is a Grade 3 ulcer defined?",
         "options": [
-          "A) APC (Adenomatous Polyposis Coli) gene loss",
-          "B) BRCA1 gene mutation",
-          "C) RET proto-oncogene activation",
-          "D) BCR-ABL translocation"
+          "A) Deep ulcer with abscess, osteomyelitis, or joint sepsis",
+          "B) Deep ulcer extending to tendon, joint capsule, or bone without abscess or osteomyelitis",
+          "C) Superficial ulcer not involving tendon or capsule",
+          "D) Gangrene of the forefoot"
         ],
         "correct": 0,
-        "hint": "The 'first hit' in Vogelstein's multistep model—also mutated in the germline in Familial Adenomatous Polyposis.",
-        "explanation": "Inactivation of the APC tumor suppressor gene on chromosome 5q is the classic initiating 'first hit' in the adenoma-carcinoma sequence, leading to beta-catenin accumulation and dysplastic adenoma formation before subsequent KRAS and TP53 mutations."
+        "hint": "This grade involves bone infection or localized deep abscess.",
+        "explanation": "Wagner classification: 0 = intact skin; 1 = superficial ulcer; 2 = deep ulcer to tendon/bone; 3 = deep ulcer with osteomyelitis or abscess; 4 = localized gangrene (forefoot/heel); 5 = whole foot gangrene."
       },
       {
         "pts": 30,
-        "q": "How does the clinical presentation of a right-sided (cecal/ascending) colon carcinoma classically differ from that of a left-sided (descending/sigmoid) colon carcinoma?",
+        "q": "What physiological change caused by autonomic neuropathy contributes to dry skin and cracking in the diabetic foot?",
         "options": [
-          "A) Right-sided tumors grow as exophytic masses in a wide lumen with liquid stool, presenting with occult bleeding and iron-deficiency anemia; left-sided tumors grow annularly ('apple-core'), causing altered bowel habits and obstruction",
-          "B) Right-sided tumors present early with bright red hematochezia and tenesmus, whereas left-sided tumors present solely with weight gain",
-          "C) Right-sided tumors always cause acute small bowel intussusception, whereas left-sided tumors never metastasize to the liver",
-          "D) Both present exclusively with painless obstructive jaundice"
+          "A) Loss of motor innervation to lumbrical muscles",
+          "B) Atherosclerosis of the anterior tibial artery",
+          "C) Accumulation of uric acid crystals",
+          "D) Loss of sympathetic control over sweating (anhidrosis) and thermoregulatory perfusion"
         ],
-        "correct": 0,
-        "hint": "Compare proximal wide lumen + liquid stool against distal narrow lumen + formed stool.",
-        "explanation": "Because the ascending colon has a large diameter and liquid fecal contents, right-sided tumors reach a large size before causing symptoms, typically presenting with insidious blood loss, iron-deficiency anemia, and a right iliac fossa mass. Left-sided tumors tend to infiltrate circumferentially in a narrower lumen with solid stool, causing progressive constipation, narrowed stools, and large bowel obstruction."
+        "correct": 3,
+        "hint": "Autonomic nerves control sweat gland secretion.",
+        "explanation": "Autonomic neuropathy impairs sudomotor function, leading to dry, non-sweating, fissured skin that creates a portal of entry for bacterial infection."
       },
       {
         "pts": 40,
-        "q": "Which surgical technique, involving sharp dissection along the avascular 'holy plane' between the visceral and parietal pelvic fascia to remove the entire intact mesorectal envelope, dramatically reduced local recurrence in rectal cancer?",
+        "q": "What non-surgical offloading gold-standard method is used to heal uncomplicated Wagner Grade 1 and 2 neuropathic plantar foot ulcers?",
         "options": [
-          "A) Total mesorectal excision (TME)",
-          "B) Hartmann's reversal",
-          "C) Pyloromyotomy",
-          "D) Nissen fundoplication"
+          "A) Total Contact Casting (TCC)",
+          "B) Daily bed rest without foot protection",
+          "C) Elastic compression bandaging",
+          "D) Standard athletic running shoes"
         ],
         "correct": 0,
-        "hint": "Popularized by Bill Heald, ensuring complete clearance of perirectal lymphovascular tissue while preserving pelvic autonomic nerves.",
-        "explanation": "Total mesorectal excision (TME) removes the rectum together with its intact mesorectal fat and lymphatics along the embryological avascular plane, preserving hypogastric/pelvic autonomic nerves and sharply lowering local recurrence rates."
+        "hint": "A rigid cast molded to the entire lower leg and foot surface that redistributes weight.",
+        "explanation": "Total Contact Casting (TCC) is the gold standard for healing neuropathic plantar ulcers. It redistributes pressure over the entire sole while allowing continued patient ambulation."
       },
       {
         "pts": 50,
-        "q": "A 69-year-old man presents with acute, painless, large-volume bright red rectal bleeding (hematochezia), orthostatic hypotension, and hemoglobin dropping from 13.4 to 8.9 g/dL. After hemodynamic stabilization, upper GI endoscopy is normal and CT angiography demonstrates active contrast extravasation into the descending colon. What is the most common etiology of acute severe lower GI bleeding in older adults, and what is the preferred targeted intervention?",
+        "q": "A 62-year-old diabetic male presents with a hot, swollen, erythematous foot after minor trauma. X-rays show bony fragmentation, joint dislocation, and 'rocker-bottom' collapse of the midfoot without skin ulceration. What condition is present, and what is the primary initial treatment stage?",
         "options": [
-          "A) Colonic diverticular bleeding; transcatheter arterial embolization (or endoscopic hemostasis) before considering segmental colectomy",
-          "B) Internal hemorrhoids; immediate abdominoperineal resection",
-          "C) Meckel's diverticulum; oral proton pump inhibitor therapy alone",
-          "D) Ulcerative proctitis; immediate total proctocolectomy"
+          "A) Wagner Grade 5 foot gangrene; perform immediate above-knee amputation",
+          "B) Acute Charcot neuroarthropathy (Eichenholtz Stage 1); initial treatment is non-weight-bearing total contact casting or immobilization",
+          "C) Acute gouty arthritis; prescribe high-dose aspirin",
+          "D) Plantar fasciitis; recommend physical therapy"
+        ],
+        "correct": 1,
+        "hint": "Neuropathic joint destruction leading to midfoot collapse.",
+        "explanation": "Acute Charcot foot (Eichenholtz Stage 1: fragmentation/inflammation) presents as a warm swollen foot resembling cellulitis. Management requires immediate offloading and immobilization (TCC) to prevent further collapse."
+      }
+    ]
+  },
+  {
+    "name": "Pleural / Thoracic Effusion",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Under Light's criteria, a pleural effusion is classified as an EXUDATE if it meets which of the following laboratory values?",
+        "options": [
+          "A) Pleural WBC <100 cells/mm3",
+          "B) Pleural fluid protein <1.0 g/dL and normal LDH",
+          "C) Pleural fluid / Serum protein ratio >0.5, OR Pleural fluid / Serum LDH ratio >0.6, OR Pleural LDH >2/3 upper limit of normal serum LDH",
+          "D) Pleural fluid pH >7.6"
+        ],
+        "correct": 2,
+        "hint": "Fulfilling ANY ONE of the three criteria defines an exudative effusion.",
+        "explanation": "Light's criteria classify an effusion as exudative if ANY of these is met: (1) Pleural/Serum Protein >0.5, (2) Pleural/Serum LDH >0.6, or (3) Pleural LDH >2/3 upper normal serum limit."
+      },
+      {
+        "pts": 20,
+        "q": "What anatomical structure on the parietal pleura serves as the primary gateway for lymphatic drainage of pleural fluid?",
+        "options": [
+          "A) Stomata",
+          "B) Alveolar pores of Kohn",
+          "C) Clara cells",
+          "D) Thoracic duct cistern"
         ],
         "correct": 0,
-        "hint": "Asymmetric rupture of vasa recta at the dome or neck of a colonic diverticulum causes brisk painless hematochezia.",
-        "explanation": "Colonic diverticulosis is the most frequent cause of acute, brisk, painless lower gastrointestinal bleeding in older adults due to non-inflammatory rupture of the vasa recta overlying a diverticulum. Once localized by CT angiography in a stabilized patient, selective transcatheter arterial embolization or targeted colonoscopic hemostasis controls bleeding while avoiding emergency blind subtotal colectomy."
+        "hint": "Microscopic openings connecting the pleural space to parietal lymphatics.",
+        "explanation": "Parietal pleural stomata are specialized openings between mesothelial cells that drain fluid and proteins directly into the subpleural lymphatic network."
+      },
+      {
+        "pts": 30,
+        "q": "What are the three sequential pathological stages of thoracic empyema development?",
+        "options": [
+          "A) Congestion stage, Red hepatization stage, and Grey hepatization stage",
+          "B) Exudative stage (thin fluid), Fibrinopurulent stage (loculations), and Organizational stage (thick pleural peel encasing lung)",
+          "C) Ischemic stage, Gangrenous stage, and Granulation stage",
+          "D) Transudative stage, Chylous stage, and Fibrotic stage"
+        ],
+        "correct": 1,
+        "hint": "Progression from thin sterile fluid to thick fibrin deposits and a rigid fibrous rind.",
+        "explanation": "Empyema evolves through 3 stages: (1) Exudative stage (thin fluid, mobile lung), (2) Fibrinopurulent stage (fibrin, loculations, lower pH/glucose), and (3) Organizational stage (thick fibrous peel encasing lung)."
+      },
+      {
+        "pts": 40,
+        "q": "What surgical procedure involves decortication in chronic organized empyema thoracis?",
+        "options": [
+          "A) Resection of the upper lobe of the left lung",
+          "B) Creation of a permanent open skin window",
+          "C) Removal of the thick fibrinous cortex (peel) from both the lung surface and chest wall to allow trapped lung re-expansion",
+          "D) Injection of chemical talc into the pleural space"
+        ],
+        "correct": 2,
+        "hint": "Peeling away the restrictive fibrous rind encasing the lung parenchyma.",
+        "explanation": "Decortication is the surgical removal of the thick, non-yielding fibrous peel (rind) from the visceral and parietal pleura, releasing the 'trapped lung' and allowing re-expansion."
+      },
+      {
+        "pts": 50,
+        "q": "A 45-year-old male with resolving bacterial pneumonia presents with persistent high fever. Thoracentesis yields thick, foul-smelling purulent fluid with a pH of 6.80 and glucose of 1.2 mmol/L. Chest CT shows a loculated pleural collection with a split-pleura sign. What is the diagnosis and required intervention?",
+        "options": [
+          "A) Simple parapneumonic effusion; oral antibiotics alone",
+          "B) Chylothorax; high-fat diet",
+          "C) Pneumothorax; needle decompression",
+          "D) Thoracic empyema; tube thoracostomy (chest drain) placement, IV antibiotics, and consider intrapleural fibrinolytics or VATS decortication"
+        ],
+        "correct": 3,
+        "hint": "Frank pus, low pH (<7.20), low glucose, and loculations mandate drainage.",
+        "explanation": "Purulent fluid, pH <7.20, low glucose, and loculations define complicated parapneumonic effusion / empyema. Prompt chest tube drainage, targeted IV antibiotics, and VATS or intrapleural fibrinolytics are required."
+      }
+    ]
+  },
+  {
+    "name": "Hemorrhage & Surgical Bleeding",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How is secondary surgical hemorrhage defined chronologically?",
+        "options": [
+          "A) Bleeding occurring at the time of initial injury or operation",
+          "B) Bleeding occurring 7 to 14 days post-op, typically caused by infection eroding a blood vessel",
+          "C) Bleeding occurring within 24 hours post-op due to slipping ligatures or rising blood pressure",
+          "D) Bleeding occurring 6 months after discharge"
+        ],
+        "correct": 1,
+        "hint": "It typically happens 1-2 weeks after surgery secondary to tissue breakdown or sepsis.",
+        "explanation": "Hemorrhage timing: Primary = at time of surgery; Reactionary = within 24 hours (rising BP, slipped tie); Secondary = 7-14 days post-op (caused by infection eroding a vessel wall)."
+      },
+      {
+        "pts": 20,
+        "q": "In Class III physiological hemorrhage (30-40% blood loss, 1500-2000 mL in an adult), what clinical findings are expected?",
+        "options": [
+          "A) Normal heart rate, normal BP, normal mental status",
+          "B) Bradycardia, hypertension, and polyuria",
+          "C) Marked tachycardia (>120 bpm), significant hypotension, tachypnea, oliguria, and marked anxiety or confusion",
+          "D) Hemodynamic collapse with no detectable pulse"
+        ],
+        "correct": 2,
+        "hint": "Class III involves 30-40% blood volume loss leading to overt hypotension and oliguria.",
+        "explanation": "Class III hemorrhage (30-40% volume loss): HR >120, decreased BP, RR 30-40, urine output 5-15 mL/h, anxious/confused. Requires blood transfusion alongside fluid resuscitation."
+      },
+      {
+        "pts": 30,
+        "q": "How can intraoperative blood loss on surgical swabs be accurately quantified at the bedside?",
+        "options": [
+          "A) Visual estimation by eye only",
+          "B) Measuring serum hemoglobin drop immediately",
+          "C) Calculating total IV fluids administered",
+          "D) Gravimetric method: weighing used swabs and subtracting dry swab weight (1 g weight increase = 1 mL blood loss), adding suction bottle volume"
+        ],
+        "correct": 3,
+        "hint": "Weighing sponges where 1 gram equals 1 milliliter.",
+        "explanation": "The gravimetric method measures intraoperative blood loss by weighing soiled sponges/swabs, subtracting their dry weight (1 g = 1 mL), and adding the volume in suction canisters."
+      },
+      {
+        "pts": 40,
+        "q": "What mechanism explains why electrocautery amplitude must be set appropriately without setting up an arc between tissue and cautery tip?",
+        "options": [
+          "A) To prevent high-voltage electrical burns outside the operative field and avoid interference with pacemakers or ECG leads",
+          "B) To increase bacterial colonization of the surgical wound",
+          "C) To prevent clotting of small capillaries",
+          "D) To liquefy subcutaneous fat"
+        ],
+        "correct": 0,
+        "hint": "Excessive voltage arcs can route stray current through monitoring devices or cardiac devices.",
+        "explanation": "Electrosurgery requires proper grounding and amplitude settings to achieve coagulation without arcing, preventing alternate-site electrical burns or cardiac pacemaker/defibrillator interference."
+      },
+      {
+        "pts": 50,
+        "q": "A 35-year-old trauma victim arrives hypotensive (BP 78/42 mmHg, HR 135 bpm) after blunt abdominal injury. FAST scan shows massive free fluid. What resuscitation strategy and target blood pressure should be maintained before surgical hemostasis?",
+        "options": [
+          "A) Rapid high-volume crystalloids to raise BP to 140/90 mmHg before surgery",
+          "B) Damage Control Resuscitation with balanced 1:1:1 blood product transfusion and permissive hypotension (target SBP 80-90 mmHg) until surgical hemostasis is achieved",
+          "C) Hypertonic saline boluses only without blood products",
+          "D) Inotropic vasopressor infusion without IV fluid"
+        ],
+        "correct": 1,
+        "hint": "Avoid 'popping the clot' with excessive crystalloid fluids before surgical control.",
+        "explanation": "Damage Control Resuscitation uses 1:1:1 plasma:platelets:RBCs and permissive hypotension (SBP 80-90 mmHg) to maintain perfusion without dislodging unstable early blood clots before surgical bleeding control."
+      }
+    ]
+  },
+  {
+    "name": "Lung Tumors / Thoracic Oncology",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the single leading environmental/behavioral cause of primary lung carcinoma worldwide?",
+        "options": [
+          "A) Asbestos exposure",
+          "B) Radon gas",
+          "C) Cigarette tobacco smoking",
+          "D) Coal dust inhalation"
+        ],
+        "correct": 2,
+        "hint": "Responsible for approximately 85-90% of lung cancer deaths.",
+        "explanation": "Tobacco smoking is the single primary risk factor for lung cancer, accounting for ~85-90% of cases worldwide."
+      },
+      {
+        "pts": 20,
+        "q": "How are primary lung carcinomas fundamentally divided into two major therapeutic categories based on histology and management?",
+        "options": [
+          "A) Small Cell Lung Cancer (SCLC) and Non-Small Cell Lung Cancer (NSCLC)",
+          "B) Epithelial carcinoma and Sarcoma",
+          "C) Benign adenoma and Malignant lymphoma",
+          "D) Central carcinoid and Peripheral hamartoma"
+        ],
+        "correct": 0,
+        "hint": "One is treated primarily with chemoradiotherapy; the other with surgical resection when localized.",
+        "explanation": "Lung carcinoma is divided into Small Cell Lung Cancer (SCLC, ~15%, aggressive, early dissemination, managed with chemoradiation) and Non-Small Cell Lung Cancer (NSCLC, ~85%, managed surgically when resectable)."
+      },
+      {
+        "pts": 30,
+        "q": "Which major histological subtype of NSCLC is most frequently located peripherally in non-smokers and women?",
+        "options": [
+          "A) Squamous cell carcinoma",
+          "B) Large cell neuroendocrine carcinoma",
+          "C) Adenocarcinoma",
+          "D) Small cell oat cell carcinoma"
+        ],
+        "correct": 2,
+        "hint": "It forms glandular structures and produces mucin.",
+        "explanation": "Adenocarcinoma is the most common histological type of lung cancer, typically presenting as a peripheral lung nodule, and is the most common subtype in non-smokers and females."
+      },
+      {
+        "pts": 40,
+        "q": "What anatomical extent defines an N2 lymph node classification in TNM staging for non-small cell lung cancer?",
+        "options": [
+          "A) Metastasis in ipsilateral peribronchial or hilar lymph nodes",
+          "B) Metastasis in ipsilateral mediastinal or subcarinal lymph nodes",
+          "C) Metastasis in contralateral mediastinal or supraclavicular lymph nodes",
+          "D) Absence of lymph node involvement"
+        ],
+        "correct": 1,
+        "hint": "Ipsilateral mediastinal or subcarinal nodal spread.",
+        "explanation": "TNM N staging for NSCLC: N1 = ipsilateral hilar/peribronchial; N2 = ipsilateral mediastinal and/or subcarinal; N3 = contralateral mediastinal/hilar or any supraclavicular."
+      },
+      {
+        "pts": 50,
+        "q": "A 60-year-old male smoker with a 3 cm peripheral right upper lobe adenocarcinoma (cT1c N0 M0) undergoes preoperative workup. FEV1 is 2.4 L (85% predicted) and DLCO is 80%. Heart function is normal. What is the definitive curative surgical intervention of choice?",
+        "options": [
+          "A) Anatomic lobectomy of the right upper lobe with mediastinal lymph node dissection",
+          "B) Non-anatomic wedge resection only without node sampling",
+          "C) Total pneumonectomy",
+          "D) Palliative external beam radiation alone"
+        ],
+        "correct": 0,
+        "hint": "Anatomic resection of the affected lung lobe with radical mediastinal lymphadenectomy.",
+        "explanation": "For Stage I NSCLC in medically fit patients, anatomic lobectomy with systematic mediastinal lymph node dissection is the gold standard curative surgical procedure."
+      }
+    ]
+  },
+  {
+    "name": "Surgical Infections",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How is a surgical infection fundamentally defined and distinguished from a medical infection?",
+        "options": [
+          "A) A surgical infection is caused strictly by viruses",
+          "B) A surgical infection requires surgical intervention (drainage, debridement, repair) in addition to antimicrobial therapy",
+          "C) A surgical infection resolves completely with oral antibiotics alone",
+          "D) A surgical infection occurs exclusively in pediatric patients"
+        ],
+        "correct": 1,
+        "hint": "Drug therapy alone is insufficient without mechanical/operative intervention.",
+        "explanation": "A surgical infection is defined as an infection that will not resolve with antimicrobial drugs alone, requiring surgical intervention (incision, drainage, debridement, source control) to achieve cure."
+      },
+      {
+        "pts": 20,
+        "q": "Under the CDC wound classification system, a surgical procedure where the alimentary or respiratory tract is entered under controlled conditions without unusual spillage is classified as:",
+        "options": [
+          "A) Clean (Class I)",
+          "B) Contaminated (Class III)",
+          "C) Clean-Contaminated (Class II)",
+          "D) Dirty-Infected (Class IV)"
+        ],
+        "correct": 2,
+        "hint": "Controlled entry into a mucosal tract without gross contamination.",
+        "explanation": "Wound categories: Clean (no mucosal entry); Clean-Contaminated (controlled mucosal entry without spillage); Contaminated (gross spillage / fresh trauma); Dirty (established infection / pus / old trauma)."
+      },
+      {
+        "pts": 30,
+        "q": "What is the primary causative organism in Clostridial myonecrosis (gas gangrene)?",
+        "options": [
+          "A) Clostridium perfringens",
+          "B) Streptococcus pyogenes",
+          "C) Pseudomonas aeruginosa",
+          "D) Staphylococcus epidermidis"
+        ],
+        "correct": 0,
+        "hint": "An anaerobic, Gram-positive, spore-forming bacillus producing alpha-toxin.",
+        "explanation": "Clostridium perfringens is isolated in ~80% of gas gangrene cases, producing lecithinase (alpha-toxin) that causes widespread tissue destruction and hemolysis."
+      },
+      {
+        "pts": 40,
+        "q": "Fournier's gangrene is a necrotizing fasciitis localized to which anatomical site?",
+        "options": [
+          "A) Upper extremity fascia",
+          "B) Anterior abdominal wall after laparotomy",
+          "C) Perineum, scrotum, and perianal region",
+          "D) Scalp and neck fascia"
+        ],
+        "correct": 2,
+        "hint": "Characterized by necrotic 'black spots' on scrotal or perineal skin.",
+        "explanation": "Fournier's gangrene is a fulminant polymicrobial necrotizing fasciitis involving the scrotum, perineum, and perianal tissues."
+      },
+      {
+        "pts": 50,
+        "q": "A patient developed severe scrotal pain, black necrotic skin patches, crepitus, and systemic shock 3 days after perianal abscess incision. What is the diagnosis and immediate resuscitation/management plan?",
+        "options": [
+          "A) Uncomplicated scrotal cellulitis; oral amoxicillin",
+          "B) Fournier's gangrene; aggressive emergency surgical debridement of all necrotic tissue, broad-spectrum IV antibiotics, and fluid resuscitation",
+          "C) Testicular torsion; manual detorsion in clinic",
+          "D) Hydrocele infection; warm compress application"
+        ],
+        "correct": 1,
+        "hint": "Perineal necrotizing fasciitis with black skin necrosis.",
+        "explanation": "Fournier's gangrene is a surgical emergency. Management requires immediate fluid resuscitation, broad-spectrum IV antibiotics covering aerobes/anaerobes, and emergent radical surgical debridement of all non-viable tissue."
+      }
+    ]
+  },
+  {
+    "name": "Thoracic Trauma",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the overarching clinical rule in evaluating acute thoracic trauma according to ATLS principles?",
+        "options": [
+          "A) Always obtain a chest CT scan before taking any vital signs",
+          "B) Perform immediate thoracotomy on every blunt trauma patient",
+          "C) Withhold analgesia until all rib fractures are plated",
+          "D) Treat unstable physiology before anatomy (treat life-threats immediately)"
+        ],
+        "correct": 3,
+        "hint": "Address airway, breathing, and circulation threats prior to anatomical imaging.",
+        "explanation": "In thoracic trauma, clinicians must always treat life-threatening physiological derangements (tension pneumothorax, massive hemothorax, airway obstruction) immediately before seeking anatomical confirmation."
+      },
+      {
+        "pts": 20,
+        "q": "How is a flail chest clinically defined?",
+        "options": [
+          "A) Fracture of a single rib in two places",
+          "B) Bilateral clavicular fractures",
+          "C) Fracture of 3 or more contiguous ribs in 2 or more places, creating an unstable chest wall segment that moves paradoxically during respiration",
+          "D) Simple sternal fracture without displaced rib fractures"
+        ],
+        "correct": 2,
+        "hint": "Multiple fractures in adjacent ribs causing paradoxical inward movement during inspiration.",
+        "explanation": "A flail chest occurs when 3 or more adjacent ribs are fractured in 2 or more locations, isolating a chest wall segment that moves paradoxically (inward on inspiration, outward on expiration)."
+      },
+      {
+        "pts": 30,
+        "q": "What immediate physical action must be taken when a patient presents with a sucking (open) chest wound?",
+        "options": [
+          "A) Completely suture the wound closed without a chest tube",
+          "B) Apply a three-sided vented occlusive dressing (or chest seal) and place a tube thoracostomy through a separate incision",
+          "C) Pack the chest cavity with dry gauze",
+          "D) Apply positive pressure mask ventilation without dressing"
+        ],
+        "correct": 1,
+        "hint": "A vented dressing allows air to escape during expiration but prevents air entry during inspiration.",
+        "explanation": "An open pneumothorax is managed immediately with a three-sided occlusive dressing (prevents air entry on inspiration while allowing egress on expiration) followed by tube thoracostomy."
+      },
+      {
+        "pts": 40,
+        "q": "What criteria define a MASSIVE hemothorax requiring immediate emergency thoracotomy?",
+        "options": [
+          "A) Drainage of 100 mL of blood over 24 hours",
+          "B) Immediate drainage of >1500 mL of blood upon chest tube insertion, OR ongoing blood loss >200 mL/hour for 2-4 consecutive hours",
+          "C) Presence of a small apical apical cap on chest radiograph",
+          "D) Hemothorax associated with a clavicle fracture"
+        ],
+        "correct": 1,
+        "hint": "1500 mL initial drain output or >200 mL/hr ongoing bleeding.",
+        "explanation": "Massive hemothorax indications for emergency thoracotomy: >1500 mL blood immediately drained on chest tube placement, OR ongoing output >200 mL/hour over 2-4 hours with hemodynamic instability."
+      },
+      {
+        "pts": 50,
+        "q": "A 28-year-old RTA victim arrives severe distress: RR 36, HR 140, BP 70/40 mmHg. Neck veins are distended, and left breath sounds are absent with hyperresonance to percussion. What is the immediate life-saving action?",
+        "options": [
+          "A) Wait for erect chest X-ray confirmation",
+          "B) Administer IV bolus of furosemide",
+          "C) Perform pericardiocentesis",
+          "D) Immediate needle decompression (or finger thoracostomy) in the left chest without waiting for X-ray, followed by tube thoracostomy"
+        ],
+        "correct": 3,
+        "hint": "Tension pneumothorax is a clinical diagnosis requiring immediate pressure relief.",
+        "explanation": "Hypotension, distended neck veins, absent breath sounds, and hyperresonance signal a tension pneumothorax. Immediate decompression (needle/finger thoracostomy) is mandatory before imaging."
+      }
+    ]
+  },
+  {
+    "name": "Vascular Disorders",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How is dry gangrene clinically distinguished from wet gangrene?",
+        "options": [
+          "A) Dry gangrene is an ischemic process without bacterial infection where tissue dries up and turns black; wet gangrene almost always involves bacterial infection and edema",
+          "B) Dry gangrene occurs only in organs with rich venous drainage",
+          "C) Wet gangrene is painless and non-infectious",
+          "D) Dry gangrene spreads rapidly within 2 hours causing septic shock"
+        ],
+        "correct": 0,
+        "hint": "One is pure ischemic mummification; the other involves superadded bacterial infection and edema.",
+        "explanation": "Dry gangrene results from arterial occlusion leading to ischemic tissue mummification without infection. Wet gangrene involves venous/arterial occlusion with superadded bacterial infection, edema, and rapid spread."
+      },
+      {
+        "pts": 20,
+        "q": "What pathological vessel change characterizes Monckeberg's arteriosclerosis commonly seen in diabetic peripheral vascular disease?",
+        "options": [
+          "A) Intimal dissection",
+          "B) Aneurysmal dilatation of the adventitia",
+          "C) Calcification of the tunica media ('lead pipe' non-compressible arteries)",
+          "D) Venous valve destruction"
+        ],
+        "correct": 2,
+        "hint": "Medial arterial calcification leading to falsely elevated Ankle-Brachial Index (ABI) values.",
+        "explanation": "Monckeberg's medial calcific sclerosis causes arterial wall calcification in the tunica media, making vessels rigid and non-compressible ('lead pipe' arteries) on ABI measurement."
+      },
+      {
+        "pts": 30,
+        "q": "In evaluating chronic lower limb ischemia, an Ankle-Brachial Index (ABI) value below what threshold indicates severe peripheral arterial disease?",
+        "options": [
+          "A) <1.2",
+          "B) >1.4",
+          "C) <0.9 (severe ischemia usually <0.5 or <0.4)",
+          "D) Exactly 1.0"
+        ],
+        "correct": 2,
+        "hint": "Normal ABI is 0.9 to 1.3.",
+        "explanation": "Normal ABI is 0.9–1.3. An ABI <0.9 indicates PAD; values <0.5 (or ankle pressure <50 mmHg) signify severe critical limb-threatening ischemia."
+      },
+      {
+        "pts": 40,
+        "q": "What foot amputation level is defined as disarticulation at the tarsometatarsal joint complex?",
+        "options": [
+          "A) Chopart amputation",
+          "B) Syme amputation",
+          "C) Lisfranc amputation",
+          "D) Transmetatarsal amputation"
+        ],
+        "correct": 2,
+        "hint": "Named after the French surgeon who described tarsometatarsal disarticulation.",
+        "explanation": "Lisfranc amputation = tarsometatarsal disarticulation. Chopart = midtarsal (talonavicular/calcaneocuboid) disarticulation. Syme = ankle disarticulation with heel pad preservation."
+      },
+      {
+        "pts": 50,
+        "q": "A 68-year-old male smoker with severe rest pain in his right foot develops a painful, purulent, malodorous black lesion on his 1st and 2nd toes with calf swelling and fever (38.5 °C). Pulses are absent. What condition is present and what is the management strategy?",
+        "options": [
+          "A) Dry gangrene; observe for auto-amputation",
+          "B) Infected wet gangrene with critical limb ischemia; broad-spectrum IV antibiotics, urgent surgical debridement/amputation of non-viable tissue, and vascular assessment for revascularization",
+          "C) Uncomplicated varicose ulcer; apply compression stockings",
+          "D) Superficial fungal infection; topical antifungals"
+        ],
+        "correct": 1,
+        "hint": "Superadded infection in ischemic gangrene requires urgent debridement and antibiotics.",
+        "explanation": "Wet gangrene is a surgical emergency. Treatment requires admission, broad-spectrum IV antibiotics, prompt surgical debridement or amputation of dead tissue to control sepsis, and revascularization."
+      }
+    ]
+  },
+  {
+    "name": "Breast Diseases & Malignancies",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What diagnostic framework constitutes 'Triple Assessment' in the evaluation of a palpable breast mass?",
+        "options": [
+          "A) Clinical examination, Breast imaging (Mammography/Ultrasound), and Core needle biopsy / Cytology",
+          "B) Blood test, CT scan, and PET scan",
+          "C) Genetic testing, MRI, and open excisional biopsy",
+          "D) Self-exam, thermography, and hormone levels"
+        ],
+        "correct": 0,
+        "hint": "Combines clinical, radiological, and pathological modalities.",
+        "explanation": "Triple Assessment is the gold standard for evaluating breast lesions: (1) Clinical examination, (2) Imaging (ultrasound <35 years, mammography >=35 years), and (3) Tissue biopsy (core needle biopsy)."
+      },
+      {
+        "pts": 20,
+        "q": "What pathological mechanism produces skin dimpling and nipple retraction in invasive breast carcinoma?",
+        "options": [
+          "A) Obstruction of dermal lymphatic channels by tumor emboli",
+          "B) Infection of Montgomery's glands",
+          "C) Tumor involvement and traction/shortening of Cooper's suspensory ligaments and lactiferous ducts",
+          "D) Rupture of a galactocele"
+        ],
+        "correct": 2,
+        "hint": "Fibrotic shortening of fibrous bands extending from deep fascia to dermis.",
+        "explanation": "Tumor infiltration causes desmoplasia and shortening of Cooper's ligaments (causing skin dimpling) and major lactiferous ducts (causing tethering and nipple inversion)."
+      },
+      {
+        "pts": 30,
+        "q": "What physical exam finding defines 'peau d'orange' of the breast, and what entity does it signify?",
+        "options": [
+          "A) Superficial venous thrombosis of the thoracoepigastric vein (Mondor's disease)",
+          "B) Thickened, edematous skin with prominent pitted hair follicles caused by dermal lymphatic tumor emboli; signifies Inflammatory Breast Cancer or locally advanced disease (T4b)",
+          "C) Benign fibroadenoma causing skin ulceration",
+          "D) Lactational mastitis with abscess formation"
+        ],
+        "correct": 1,
+        "hint": "Cutaneous edema where hair follicles are tethered, resembling an orange peel.",
+        "explanation": "Peau d'orange occurs when malignant cells block dermal lymphatics, causing skin edema. Tethered hair follicles create a pitted orange-peel appearance, categorizing the lesion as T4b / inflammatory cancer."
+      },
+      {
+        "pts": 40,
+        "q": "What is the primary objective of Sentinel Lymph Node Biopsy (SLNB) in early clinical N0 invasive breast cancer?",
+        "options": [
+          "A) Therapeutic resection of all Level I-III axillary lymph nodes",
+          "B) Excision of internal mammary lymph nodes",
+          "C) Identification and pathological sampling of the first draining axillary node(s) to accurately stage the axilla while avoiding unnecessary axillary lymph node dissection morbidity",
+          "D) Injection of local chemotherapy directly into the axilla"
+        ],
+        "correct": 2,
+        "hint": "Mapping the first node that receives lymphatic drainage from the primary tumor.",
+        "explanation": "SLNB identifies the primary filter node(s) using radiotracer/blue dye. If the sentinel node is negative, formal axillary dissection is safely avoided, reducing lymphedema risk."
+      },
+      {
+        "pts": 50,
+        "q": "A 52-year-old postmenopausal woman undergoes lumpectomy for a 1.8 cm invasive ductal carcinoma. Pathology shows clear surgical margins, 0/2 sentinel nodes involved, and immunohistochemistry reveals ER-positive, PR-positive, and HER2-negative status. What systemic adjuvant endocrine therapy is indicated?",
+        "options": [
+          "A) Trastuzumab (Herceptin) for 1 year",
+          "B) Tamoxifen combined with ovarian suppression",
+          "C) High-dose oral progesterone alone",
+          "D) Aromatase Inhibitor (e.g., Letrozole or Anastrozole) for 5 years"
+        ],
+        "correct": 3,
+        "hint": "First-line endocrine therapy in postmenopausal women with hormone-receptor-positive breast cancer.",
+        "explanation": "In postmenopausal women with ER/PR-positive HER2-negative early breast cancer, an Aromatase Inhibitor (letrozole, anastrozole, exemestane) for 5 years is the gold standard adjuvant endocrine treatment."
       }
     ]
   }
