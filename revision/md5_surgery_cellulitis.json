@@ -1,0 +1,605 @@
+{
+  "name": "Cellulitis",
+  "questions": [
+    {
+      "q": "Which layers of the skin and underlying soft tissue are primarily involved in cellulitis?",
+      "options": [
+        "A) Epidermis and stratum corneum only",
+        "B) Dermis and subcutaneous tissues",
+        "C) Muscle fascia and deep muscle fibers",
+        "D) Periosteum and compact bone"
+      ],
+      "correct": 1,
+      "hint": "Cellulitis affects deeper cutaneous structures below the epidermis without breaching the deep muscle fascia.",
+      "explanation": "Cellulitis is defined pathologically as an acute spreading bacterial infection involving the dermis and subcutaneous tissues."
+    },
+    {
+      "q": "According to surgical epidemiology, what anatomical site is most frequently affected by cellulitis, accounting for 75% to 90% of all cases?",
+      "options": [
+        "A) Upper extremity (forearm and hand)",
+        "B) Lower limb",
+        "C) Head and neck region",
+        "D) Anterior abdominal wall"
+      ],
+      "correct": 1,
+      "hint": "Gravity and venous/lymphatic stasis make this dependent extremity the predominant location.",
+      "explanation": "The lower limb is the most affected anatomical site in cellulitis, accounting for 75% to 90% of all clinical presentations."
+    },
+    {
+      "q": "Which cardinal clinical rule regarding symmetry strongly helps distinguish true cellulitis from dermatological mimics?",
+      "options": [
+        "A) Cellulitis is virtually always bilateral",
+        "B) Cellulitis is virtually always unilateral",
+        "C) Cellulitis always presents symmetrically on both extremities",
+        "D) Symmetrical involvement is required to confirm bacterial infection"
+      ],
+      "correct": 1,
+      "hint": "Bilateral red legs almost certainly indicate a non-infectious condition like stasis dermatitis.",
+      "explanation": "A key teaching point in cellulitis is that it is virtually always UNILATERAL. Bilateral presentation strongly points toward an alternative diagnosis such as venous stasis eczema or lipodermatosclerosis."
+    },
+    {
+      "q": "What mechanism allows bacterial entry leading to cellulitis in patients with dry, irritated, or intact-appearing skin?",
+      "options": [
+        "A) Penetration of bacteria through microscopic breaches or cracks in the skin barrier",
+        "B) Direct hematogenous seeding from the colon",
+        "C) Translocation across intact, non-disrupted stratum corneum",
+        "D) Secretion of bacterial enzymes that dissolve intact basement membranes without skin cracks"
+      ],
+      "correct": 0,
+      "hint": "Microscopic fissures in dry skin act as hidden portals of entry.",
+      "explanation": "Cellulitis frequently occurs where no obvious injury exists because dry, irritated, or chapped skin develops microscopic breaks that allow bacteria to breach the epidermal barrier."
+    },
+    {
+      "q": "What classic four local inflammatory signs characterize the clinical presentation of acute cellulitis?",
+      "options": [
+        "A) Pain, erythema (redness), edema (swelling), and warmth",
+        "B) Pallor, numbness, hypothermia, and atrophy",
+        "C) Hyperpigmentation, scaling, alopecia, and dry skin",
+        "D) Crepitus, purpura, anesthesia, and ulceration"
+      ],
+      "correct": 0,
+      "hint": "Corresponds to the classic Latin signs of inflammation: dolor, rubor, tumor, and calor.",
+      "explanation": "Cellulitis manifests as localized pain, erythema, edema, and warmth resulting from the host's acute inflammatory response to invading bacteria."
+    },
+    {
+      "q": "Systemic symptoms such as fever, chills, and malaise in a patient with cellulitis are often preceded by which clinical feature?",
+      "options": [
+        "A) Jaundice and pruritus",
+        "B) Sudden chest pain",
+        "C) Profuse watery diarrhea",
+        "D) Flu-like prodromal symptoms"
+      ],
+      "correct": 3,
+      "hint": "Patients frequently experience vague constitutional symptoms prior to the onset of overt cutaneous redness.",
+      "explanation": "The onset of visible skin inflammation and fever in cellulitis is often preceded by vague 'flu-like' prodromal symptoms."
+    },
+    {
+      "q": "How does cellulitis differ anatomically and histologically from erysipelas?",
+      "options": [
+        "A) Cellulitis is restricted to the epidermis, whereas erysipelas affects subcutaneous fat",
+        "B) Erysipelas is a viral infection, whereas cellulitis is fungal",
+        "C) Erysipelas involves the upper dermis and superficial lymphatics with sharply demarcated raised borders, while cellulitis involves deeper dermis and subcutaneous fat with less distinct borders",
+        "D) Erysipelas occurs exclusively on the feet, whereas cellulitis occurs only on the face"
+      ],
+      "correct": 2,
+      "hint": "One is more superficial with raised, distinct margins; the other is deeper with indistinct, spreading edges.",
+      "explanation": "Erysipelas is a superficial dermal infection with prominent lymphatic involvement and sharply demarcated, raised edges. Cellulitis affects the deeper dermis and subcutaneous tissue with flatter, less distinct margins."
+    },
+    {
+      "q": "Which interdigital skin condition is recognized as one of the most common occult portals of entry for lower limb cellulitis?",
+      "options": [
+        "A) Tinea pedis (athlete's foot)",
+        "B) Psoriasis vulgaris",
+        "C) Scabies infestation",
+        "D) Lichen planus"
+      ],
+      "correct": 0,
+      "hint": "Fungal infection between the toes creates maceration and painful fissures.",
+      "explanation": "Interdigital tinea pedis (athlete's foot) creates microscopic skin cracks and tissue breakdown between the toes, serving as a classic, high-risk portal of entry for bacterial cellulitis."
+    },
+    {
+      "q": "Which patient predisposing condition causes persistent lymphatic stasis and tissue edema, making it a major recurrent risk factor for lower leg cellulitis?",
+      "options": [
+        "A) Osteoarthritis of the knee",
+        "B) Essential hypertension",
+        "C) Chronic lymphedema / lymphoedema",
+        "D) Hyperthyroidism"
+      ],
+      "correct": 2,
+      "hint": "Impaired lymphatic clearance leads to protein-rich interstitial fluid accumulation that fosters bacterial growth.",
+      "explanation": "Lymphedema / chronic edema impairs local tissue clearance and immune surveillance, creating a major predisposing environment for primary and recurrent cellulitis."
+    },
+    {
+      "q": "Why does diabetes mellitus significantly increase both the risk and severity of cellulitis?",
+      "options": [
+        "A) Diabetes increases skin thickness and prevents antibiotic absorption",
+        "B) Hyperglycemia impairs neutrophil function, while peripheral neuropathy and microvascular disease compromise skin integrity and local perfusion",
+        "C) Diabetes eliminates normal skin bacterial flora entirely",
+        "D) Diabetics produce excess antibodies that neutralize beta-lactams"
+      ],
+      "correct": 1,
+      "hint": "Combines immune cell dysfunction with sensory loss and poor wound healing.",
+      "explanation": "Diabetes impairs host immunity (neutrophil chemotaxis and phagocytosis) and causes sensory neuropathy (unnoticed trauma) and peripheral vascular disease, drastically raising cellulitis risk."
+    },
+    {
+      "q": "Which bacterial pathogens are the most common causative organisms of cellulitis in immunocompetent adult hosts?",
+      "options": [
+        "A) Bacteroides fragilis and Clostridium perfringens",
+        "B) Pseudomonas aeruginosa and Escherichia coli",
+        "C) Group A beta-hemolytic Streptococcus (S. pyogenes) and Staphylococcus aureus",
+        "D) Neisseria gonorrhoeae and Haemophilus ducreyi"
+      ],
+      "correct": 2,
+      "hint": "Gram-positive cocci colonizing human skin and nasopharynx.",
+      "explanation": "Group A Streptococcus (S. pyogenes) and Staphylococcus aureus are responsible for the vast majority of non-purulent and purulent cellulitis cases in immunocompetent patients."
+    },
+    {
+      "q": "In neonates, which specific bacterial pathogen is a well-recognized cause of cellulitis?",
+      "options": [
+        "A) Helicobacter pylori",
+        "B) Group B Streptococcus (Streptococcus agalactiae)",
+        "C) Legionella pneumophila",
+        "D) Treponema pallidum"
+      ],
+      "correct": 1,
+      "hint": "This organism colonizes the maternal genitourinary tract and causes neonatal sepsis.",
+      "explanation": "Group B Streptococcus (GBS) is a primary pathogen responsible for cellulitis and sepsis in neonates."
+    },
+    {
+      "q": "Facial cellulitis in young children was historically associated with which specific encapsulated pathogen prior to widespread vaccination?",
+      "options": [
+        "A) Haemophilus influenzae type B (Hib)",
+        "B) Listeria monocytogenes",
+        "C) Corynebacterium diphtheriae",
+        "D) Bordetella pertussis"
+      ],
+      "correct": 0,
+      "hint": "An encapsulated Gram-negative rod prevented by a routine infant conjugate vaccine.",
+      "explanation": "Haemophilus influenzae type B (Hib) was a classic cause of pediatric facial cellulitis (often presenting with a bluish/purplish hue) before Hib conjugate vaccination."
+    },
+    {
+      "q": "Exposure to fresh water or brackish aquatic environments prior to developing aggressive cellulitis points to infection by which Gram-negative pathogen?",
+      "options": [
+        "A) Aeromonas hydrophila",
+        "B) Propionibacterium acnes",
+        "C) Streptococcus pneumoniae",
+        "D) Mycoplasma hominis"
+      ],
+      "correct": 0,
+      "hint": "A water-borne bacterium associated with freshwater swimming or leech therapy.",
+      "explanation": "Aeromonas hydrophila is strongly associated with soft tissue infections and cellulitis following freshwater exposure or trauma."
+    },
+    {
+      "q": "A patient who develops rapidly progressive bullous cellulitis after exposing an open skin wound to salt water or handling raw marine shellfish is infected by which virulent organism?",
+      "options": [
+        "A) Actinomyces israelii",
+        "B) Streptococcus agalactiae",
+        "C) Enterobius vermicularis",
+        "D) Vibrio vulnificus"
+      ],
+      "correct": 3,
+      "hint": "A halophilic marine Gram-negative bacterium causing fulminant septicemia in patients with chronic liver disease.",
+      "explanation": "Vibrio species (such as Vibrio vulnificus) cause necrotizing cutaneous infections and bullous cellulitis after saltwater exposure, especially in patients with underlying cirrhosis."
+    },
+    {
+      "q": "An occupational cellulitis of the hand ('erysipeloid') occurring in butchers, fishmongers, or poultry handlers is caused by which microorganism?",
+      "options": [
+        "A) Borrelia burgdorferi",
+        "B) Clostridium tetani",
+        "C) Chlamydia trachomatis",
+        "D) Erysipelothrix rhusiopathiae"
+      ],
+      "correct": 3,
+      "hint": "A Gram-positive rod acquired through handling raw meat, fish, or swine products.",
+      "explanation": "Erysipelothrix rhusiopathiae causes erysipeloid, an occupational skin infection seen in meat and fish handlers."
+    },
+    {
+      "q": "Which organisms must be considered in immunocompromised hosts (e.g., organ transplant recipients or severe neutropenia) presenting with cellulitis?",
+      "options": [
+        "A) Gram-negative enteric rods, Pneumococcus, Mycobacteria, and opportunistic fungi",
+        "B) Exclusively viral agents like Human Papillomavirus",
+        "C) Prions and viroids only",
+        "D) Normal skin flora without pathogenic potential"
+      ],
+      "correct": 0,
+      "hint": "Immunosuppression broadens the microbial spectrum beyond typical Gram-positive cocci.",
+      "explanation": "Immunocompromised hosts are susceptible to cellulitis caused by Gram-negative bacilli, Streptococcus pneumoniae, non-tuberculous Mycobacteria, and opportunistic fungi."
+    },
+    {
+      "q": "Cellulitis secondary to an animal bite (dog or cat) classically involves which fastidious bacterial organism?",
+      "options": [
+        "A) Bartonella henselae",
+        "B) Pasteurella multocida",
+        "C) Brucella abortus",
+        "D) Francisella tularensis"
+      ],
+      "correct": 1,
+      "hint": "Part of the normal oral flora of cats and dogs, causing rapid-onset local infection within 24 hours.",
+      "explanation": "Pasteurella multocida is present in the oral cavity of dogs and cats and is a primary pathogen in animal bite cellulitis."
+    },
+    {
+      "q": "Cellulitis developing around a human bite wound routinely involves polymicrobial oral flora including which anaerobic oral pathogen?",
+      "options": [
+        "A) Serratia marcescens",
+        "B) Proteus mirabilis",
+        "C) Eikenella corrodens",
+        "D) Yersinia pestis"
+      ],
+      "correct": 2,
+      "hint": "A fastidious Gram-negative anaerobe known for pitting agar plates and causing fight-bite injuries.",
+      "explanation": "Human bite wounds (and 'clenched-fist' injuries) transmit oral anaerobes including Eikenella corrodens alongside Streptococci and Staphylococci."
+    },
+    {
+      "q": "In intravenous drug users (IVDUs), cellulitis and subcutaneous abscesses frequently contain which resistant bacterial strain?",
+      "options": [
+        "A) Methicillin-Resistant Staphylococcus aureus (MRSA)",
+        "B) Treponema pertenue",
+        "C) Tropheryma whipplei",
+        "D) Coxiella burnetii"
+      ],
+      "correct": 0,
+      "hint": "A resistant Staphylococcal strain requiring vancomycin or linezolid.",
+      "explanation": "IV drug users have a high prevalence of colonizing and infectious Community-Acquired Methicillin-Resistant Staphylococcus aureus (CA-MRSA), often forming abscesses."
+    },
+    {
+      "q": "A 65-year-old female presents with bilateral lower leg redness, mild swelling, hyperpigmentation, and dry flaking skin for 6 months. There is no fever, leukocytosis, or local heat. What is the most likely diagnosis?",
+      "options": [
+        "A) Bilateral lower leg cellulitis",
+        "B) Gas gangrene",
+        "C) Acute necrotizing fasciitis",
+        "D) Venous stasis eczema (stasis dermatitis)"
+      ],
+      "correct": 3,
+      "hint": "Bilateral chronic involvement with hemosiderin staining points to venous insufficiency, not active infection.",
+      "explanation": "Venous stasis dermatitis presents bilaterally with chronic erythema, flaking, and hemosiderin staining. True cellulitis is virtually always unilateral and acute."
+    },
+    {
+      "q": "Which clinical feature strongly differentiates Deep Vein Thrombosis (DVT) from lower extremity cellulitis?",
+      "options": [
+        "A) DVT presents with prominent systemic high fever and skin warmth without venous distension",
+        "B) DVT typically lacks localized surface skin erythema/warmth and shows deep calf tenderness with positive Well's criteria and ultrasound clot visualization",
+        "C) DVT is caused by Group A Streptococcus infection",
+        "D) DVT is treated with high-dose intravenous flucloxacillin"
+      ],
+      "correct": 1,
+      "hint": "One is an intravascular thrombotic occlusion; the other is a soft tissue bacterial infection.",
+      "explanation": "DVT causes deep limb swelling and calf tenderness without the bright, spreading, warm cutaneous surface erythema typical of cellulitis. Venous duplex US confirms DVT."
+    },
+    {
+      "q": "A 50-year-old male presents with sudden, intense pain, swelling, and bright red skin overlying the first metatarsophalangeal (MTP) joint. There is no open wound. What condition must be considered in the differential diagnosis?",
+      "options": [
+        "A) Fournier's gangrene",
+        "B) Impetigo contagiosa",
+        "C) Acute podagra (gout)",
+        "D) Ecthyma gangrenosum"
+      ],
+      "correct": 2,
+      "hint": "Crystal-induced monoarthritis affecting the big toe joint.",
+      "explanation": "Acute gouty arthritis (podagra) causes intense localized peri-articular erythema, warmth, and severe pain that can closely mimic focal cellulitis."
+    },
+    {
+      "q": "What dermatological condition presents with painful, indurated, tender red nodules on the anterior shins and can be misdiagnosed as cellulitis?",
+      "options": [
+        "A) Alopecia areata",
+        "B) Tinea corporis",
+        "C) Pemphigus vulgaris",
+        "D) Erythema nodosum"
+      ],
+      "correct": 3,
+      "hint": "A delayed-type hypersensitivity panniculitis causing raised erythematous shins nodules.",
+      "explanation": "Erythema nodosum is a panniculitis characterized by tender, red, nodular lesions on the pretibial surfaces, often triggered by infections or drugs."
+    },
+    {
+      "q": "Lipodermatosclerosis is a chronic condition of the lower leg that mimics cellulitis. What classic physical appearance does the lower leg assume in late lipodermatosclerosis?",
+      "options": [
+        "A) Sunburst periosteal reaction",
+        "B) Cauliflower-like exophytic mass",
+        "C) Symmetrical hand-and-glove distribution",
+        "D) Inverted champagne bottle (or bowling pin) appearance"
+      ],
+      "correct": 3,
+      "hint": "Indurated, fibrotic lower calf with edema above the ankle crease.",
+      "explanation": "Chronic lipodermatosclerosis causes severe subcutaneous fibrosis and induration of the lower leg, giving it a characteristic 'inverted champagne bottle' contour."
+    },
+    {
+      "q": "Which inflammatory skin condition caused by direct exposure to an external allergen or irritant can mimic acute superficial cellulitis?",
+      "options": [
+        "A) Basal cell carcinoma",
+        "B) Melanoma",
+        "C) Contact dermatitis",
+        "D) Keratoacanthoma"
+      ],
+      "correct": 2,
+      "hint": "Presents with intense pruritus, vesicular eruptions, and linear distribution corresponding to exposure.",
+      "explanation": "Acute contact dermatitis causes localized erythema, edema, and vesiculation, often with prominent itching (pruritus) rather than severe deep pain."
+    },
+    {
+      "q": "What life-threatening necrotizing infection must be immediately ruled out when a patient diagnosed with 'cellulitis' presents with severe pain out of proportion to physical exam findings?",
+      "options": [
+        "A) Acne vulgaris",
+        "B) Superficial folliculitis",
+        "C) Necrotizing fasciitis",
+        "D) Seborrheic keratosis"
+      ],
+      "correct": 2,
+      "hint": "A fulminant infection tracking along fascial planes that demands emergency operative debridement.",
+      "explanation": "Pain out of proportion to visible skin changes is a red-flag hallmark of necrotizing fasciitis, signaling deep fascial necrosis."
+    },
+    {
+      "q": "Which vascular condition involving localized inflammation and thrombosis of superficial veins presents with a painful, erythematous, linear cord underneath the skin?",
+      "options": [
+        "A) Arteriovenous malformation",
+        "B) Superficial thrombophlebitis",
+        "C) Raynaud's phenomenon",
+        "D) Buerger's disease"
+      ],
+      "correct": 1,
+      "hint": "Palpable tender subcutaneous cord along a vein trajectory.",
+      "explanation": "Superficial thrombophlebitis causes localized warmth, erythema, and a characteristic palpable, tender venous cord along the course of a superficial vein."
+    },
+    {
+      "q": "Which systemic autoimmune small-vessel inflammatory condition can present with painful, palpable purpura and cutaneous red plaques on the lower limbs that mimic infectious cellulitis?",
+      "options": [
+        "A) Osteopetrosis",
+        "B) Cutaneous vasculitis",
+        "C) Achondroplasia",
+        "D) Paget's disease of bone"
+      ],
+      "correct": 1,
+      "hint": "Leukocytoclastic inflammation of dermal capillaries producing non-blanching purpuric spots.",
+      "explanation": "Cutaneous vasculitis presents with non-blanching, palpable purpura and erythematous patches that can be mistaken for bacterial cellulitis."
+    },
+    {
+      "q": "Panpanniculitis (inflammation of subcutaneous fat) presents with tender subcutaneous nodules. What systemic non-infectious organ disease is classically associated with enzymatic fat necrosis / panniculitis?",
+      "options": [
+        "A) Splenic rupture",
+        "B) Acute appendicitis",
+        "C) Peptic ulcer perforation",
+        "D) Acute or chronic pancreatitis"
+      ],
+      "correct": 3,
+      "hint": "Circulating pancreatic lipase digests subcutaneous adipose tissue.",
+      "explanation": "Pancreatic panniculitis results from circulating pancreatic enzymes (lipase) causing subcutaneous fat necrosis and erythematous nodules."
+    },
+    {
+      "q": "Is diagnostic blood testing or wound culture routinely required in a healthy adult presenting with uncomplicated, mild, localized lower leg cellulitis?",
+      "options": [
+        "A) Yes, every patient requires blood cultures and CT scan before starting oral antibiotics",
+        "B) Yes, lumbar puncture is required in all lower limb cellulitis cases",
+        "C) Yes, skin biopsy is mandatory to rule out fungal infection",
+        "D) No, workup is unnecessary in uncomplicated cellulitis with small area of involvement, minimal pain, and no systemic signs of illness"
+      ],
+      "correct": 3,
+      "hint": "Uncomplicated cellulitis is a clinical diagnosis; routine lab testing yields very low actionable results.",
+      "explanation": "In uncomplicated cellulitis lacking systemic toxicity or significant comorbidities, routine blood tests and cultures are unnecessary and not cost-effective."
+    },
+    {
+      "q": "What is the approximate positive culture yield of needle aspiration or leading-edge tissue biopsy in uncomplicated cellulitis without an abscess or bullae?",
+      "options": [
+        "A) Approximately 100%",
+        "B) Approximately 90%",
+        "C) Approximately 33% (one-third of cases)",
+        "D) Exactly 0%"
+      ],
+      "correct": 2,
+      "hint": "Bacteria in non-purulent cellulitis are sparse, leading to low culture positivity.",
+      "explanation": "Needle aspiration or biopsy of non-purulent cellulitis yields a positive bacterial culture in only about 25% to 33% of cases."
+    },
+    {
+      "q": "In complicated cellulitis where fluid-filled bullae or a localized subcutaneous abscess is present, what is the expected bacterial culture positivity rate from aspirated pus?",
+      "options": [
+        "A) Exactly 50%",
+        "B) Less than 5%",
+        "C) Approximately 90%",
+        "D) Culture is always sterile in abscesses"
+      ],
+      "correct": 2,
+      "hint": "Direct sampling of frank purulent material yields high pathogen identification.",
+      "explanation": "Aspirating purulent material from an abscess or intact bulla provides a high bacterial yield, positive in approximately 90% of cases."
+    },
+    {
+      "q": "What key finding on a plain soft tissue radiograph of a severely swollen, erythematous leg converts the diagnosis from simple cellulitis to a life-threatening surgical emergency?",
+      "options": [
+        "A) Joint space narrowing",
+        "B) Cortical bone hyperostosis",
+        "C) Mild soft tissue swelling",
+        "D) Subcutaneous gas (crepitus / soft tissue lucencies)"
+      ],
+      "correct": 3,
+      "hint": "Indicates gas-producing anaerobic infection in deep fascial planes.",
+      "explanation": "Subcutaneous gas on radiograph indicates gas-forming infection (necrotizing fasciitis or gas gangrene), mandating immediate surgical exploration."
+    },
+    {
+      "q": "How does point-of-care soft tissue ultrasonography assist in the management of complicated cellulitis?",
+      "options": [
+        "A) It measures arterial blood pressure directly",
+        "B) It identifies occult fluid collections (abscesses) requiring incision and drainage",
+        "C) It replaces the need for antibiotic therapy",
+        "D) It determines the exact species of bacteria present"
+      ],
+      "correct": 1,
+      "hint": "Distinguishes diffuse phlegmon/edema from a drainable hypoechoic pus pocket.",
+      "explanation": "Bedside ultrasound accurately detects subcutaneous fluid collections (abscesses) that require surgical drainage, shortening hospital stay."
+    },
+    {
+      "q": "If a patient with lower limb cellulitis develops visible red linear streaks extending proximally toward the groin along with tender regional lymph nodes, what complication has developed?",
+      "options": [
+        "A) Osteosarcoma",
+        "B) Deep vein thrombosis",
+        "C) Arterial embolization",
+        "D) Lymphangitis and lymphadenitis"
+      ],
+      "correct": 3,
+      "hint": "Inflammation spreading along subcutaneous lymphatic channels.",
+      "explanation": "Red streaks spreading proximally along lymphatic pathways represent lymphangitis, commonly accompanied by regional lymphadenitis."
+    },
+    {
+      "q": "What severe systemic bacterial complication can arise from untreated or rapidly spreading cellulitis, leading to hypotension, organ failure, and septic shock?",
+      "options": [
+        "A) Hypertrophic cardiomyopathy",
+        "B) Primary pulmonary fibrosis",
+        "C) Chronic renal amyloidosis",
+        "D) Septicemia (bloodstream infection / bacteremia)"
+      ],
+      "correct": 3,
+      "hint": "Invasive entry of bacteria from cutaneous tissue into the vascular circulation.",
+      "explanation": "Cellulitis can breach regional blood vessels, causing bacteremia/septicaemia, systemic inflammatory response syndrome (SIRS), and septic shock."
+    },
+    {
+      "q": "Direct spread of severe cellulitis into underlying osseous structures, particularly in patients with deep open ulcers or puncture wounds, causes which bone complication?",
+      "options": [
+        "A) Osteomyelitis",
+        "B) Osteopetrosis",
+        "C) Osteitis deformans",
+        "D) Osteosarcoma"
+      ],
+      "correct": 0,
+      "hint": "Infection of cortical bone and bone marrow.",
+      "explanation": "Contiguous spread of deep soft tissue infection into adjacent bone results in acute or chronic osteomyelitis."
+    },
+    {
+      "q": "Facial cellulitis involving the central 'danger triangle' of the face (periorbital / nasal region) carries a risk of retrograde infectious spread to which intracranial venous structure?",
+      "options": [
+        "A) Great cardiac vein",
+        "B) Portal vein",
+        "C) Cavernous sinus (causing cavernous sinus thrombosis)",
+        "D) Pulmonary vein"
+      ],
+      "correct": 2,
+      "hint": "Valveless facial veins drain retrogradely into this dural venous sinus at the base of the skull.",
+      "explanation": "Infections in the central face can spread via valveless ophthalmic veins to the cavernous sinus, leading to life-threatening cavernous sinus thrombosis."
+    },
+    {
+      "q": "What dermatological complication involves extensive dermal detachment and fluid-filled bullae formation on top of an area of severe cellulitis?",
+      "options": [
+        "A) Cutaneous leishmaniasis",
+        "B) Psoriasis vulgaris",
+        "C) Bullous cellulitis",
+        "D) Basal cell carcinoma"
+      ],
+      "correct": 2,
+      "hint": "Cellulitis accompanied by superficial epidermolytic or subepidermal fluid blisters.",
+      "explanation": "Severe local inflammation and edema in cellulitis can trigger subepidermal fluid accumulation, manifesting as bullous cellulitis."
+    },
+    {
+      "q": "What non-pharmacological physical intervention is recommended as a first-line adjunct in managing lower extremity cellulitis to reduce pain and edema?",
+      "options": [
+        "A) Bed rest and elevation of the affected limb above heart level",
+        "B) Strict limb dependency (hanging the leg down)",
+        "C) Vigorous deep tissue massage of the red skin",
+        "D) Application of hot water bottles directly to blisters"
+      ],
+      "correct": 0,
+      "hint": "Gravity assists venous and lymphatic drainage when the leg is raised.",
+      "explanation": "Limb elevation above heart level combined with bed rest promotes lymphatic and venous drainage, significantly reducing swelling, tissue tension, and pain."
+    },
+    {
+      "q": "What primary pharmacological treatment is mandatory to achieve cure and eradicate the bacterial pathogen in acute cellulitis?",
+      "options": [
+        "A) Topical antifungal cream monotherapy",
+        "B) High-dose oral corticosteroids alone",
+        "C) Systemic antibiotic therapy",
+        "D) Antihistamine tablets exclusively"
+      ],
+      "correct": 2,
+      "hint": "Antimicrobial drugs targeting Gram-positive skin flora.",
+      "explanation": "Targeted antibiotic therapy directed against the causative bacterial organisms (primarily Streptococci and Staphylococci) is the cornerstone of cellulitis management."
+    },
+    {
+      "q": "How should an outpatient presenting with mild, localized, uncomplicated cellulitis and no systemic toxicity be managed initially?",
+      "options": [
+        "A) Empirical oral antibiotic regimen targeting Streptococci and Staphylococci, with clinical re-evaluation in 24 to 48 hours",
+        "B) Immediate admission to the intensive care unit for triple IV therapy",
+        "C) Emergency surgical debridement under general anesthesia",
+        "D) Topical hydrocortisone cream without antibiotics"
+      ],
+      "correct": 0,
+      "hint": "Oral beta-lactam therapy with close outpatient follow-up.",
+      "explanation": "Mild uncomplicated cellulitis is treated effectively on an outpatient basis with oral beta-lactam antibiotics (e.g., cephalexin or flucloxacillin) and re-assessment in 24-48 hours."
+    },
+    {
+      "q": "Which class of oral antibiotics is commonly prescribed first-line for mild non-purulent cellulitis in a patient with no penicillin allergy?",
+      "options": [
+        "A) First-generation oral cephalosporin (e.g., Cephalexin) or Penicillinase-resistant penicillin (e.g., Flucloxacillin)",
+        "B) Oral Aminoglycosides (e.g., Gentamicin)",
+        "C) Oral Vancomycin",
+        "D) Oral Colistin"
+      ],
+      "correct": 0,
+      "hint": "Beta-lactam antibiotics providing excellent anti-streptococcal and anti-staphylococcal coverage.",
+      "explanation": "Cephalexin or flucloxacillin provides effective empirical oral coverage against Group A Streptococcus and MSSA in non-purulent cellulitis."
+    },
+    {
+      "q": "In a patient presenting with purulent cellulitis or a cutaneous abscess where CA-MRSA is suspected, which oral antibiotic option provides appropriate coverage?",
+      "options": [
+        "A) Amoxicillin monotherapy",
+        "B) Trimethoprim-sulfamethoxazole (TMP-SMX), Clindamycin, or Doxycycline",
+        "C) Ciprofloxacin monotherapy",
+        "D) Oral Penicillin V"
+      ],
+      "correct": 1,
+      "hint": "Agents active against Methicillin-Resistant S. aureus.",
+      "explanation": "TMP-SMX, doxycycline, or clindamycin provide effective empirical coverage for CA-MRSA in purulent cellulitis or drained abscesses."
+    },
+    {
+      "q": "What clinical indications dictate hospital admission and intravenous antibiotic therapy for cellulitis?",
+      "options": [
+        "A) Isolated 2 cm patch of redness on the forearm with normal vital signs",
+        "B) Severe cellulitis with systemic toxicity (fever, tachycardia, hypotension), rapid spreading, immunocompromised host, or failure of outpatient oral therapy",
+        "C) Patient preference for IV fluids without skin infection",
+        "D) Presence of mild athlete's foot between the toes"
+      ],
+      "correct": 1,
+      "hint": "Systemic signs of toxicity, spreading infection, or high-risk host factors mandate inpatient care.",
+      "explanation": "Hospital admission for IV antibiotics is indicated for severe cellulitis, systemic sepsis, rapidly advancing infection, immunocompromised status, or failure to respond to oral antibiotics after 48 hours."
+    },
+    {
+      "q": "If a patient presenting with localized cellulitis also has a fluctuant, tender, central subcutaneous fluid collection (abscess), what primary procedure must be performed alongside antibiotics?",
+      "options": [
+        "A) Tight elastic compression bandaging",
+        "B) Surgical incision and drainage (I&D)",
+        "C) Topical corticosteroid application",
+        "D) Continuous cold ice packing for 7 days"
+      ],
+      "correct": 1,
+      "hint": "Pus collections must be evacuated mechanically.",
+      "explanation": "Fluctuant subcutaneous abscesses require surgical incision and drainage to evacuate purulent material; antibiotics alone cannot penetrate encapsulated pus collections adequately."
+    },
+    {
+      "q": "Why is marking the outer border of erythema with a surgical pen on the patient's skin a valuable bedside practice when starting treatment for cellulitis?",
+      "options": [
+        "A) It allows objective daily monitoring of whether the infection is advancing beyond the line or receding with antibiotic treatment",
+        "B) The pen ink neutralizes bacterial exotoxins directly",
+        "C) It prevents skin breakdown permanently",
+        "D) It serves as a substitute for systemic antibiotics"
+      ],
+      "correct": 0,
+      "hint": "Delineates the initial boundary to track therapeutic progression or failure.",
+      "explanation": "Outlining the margin of erythema provides a clear visual baseline to evaluate treatment response: spreading beyond the margin indicates treatment failure or deeper infection, while receding erythema confirms improvement."
+    },
+    {
+      "q": "A pediatric patient presents with periorbital / facial cellulitis, high fever, and restriction of extraocular eye movements. What specialty referral and immediate action are required?",
+      "options": [
+        "A) Immediate referral to Ophthalmology / ENT for admission, contrast CT scan of orbits/paranasal sinuses, and IV antibiotics",
+        "B) Outpatient topical eye drops and discharge",
+        "C) Application of an eye patch without imaging",
+        "D) Reassurance and routine dental checkup in 6 months"
+      ],
+      "correct": 0,
+      "hint": "Periorbital/orbital cellulitis risks vision loss and intracranial extension.",
+      "explanation": "Facial/orbital cellulitis with eye movement restriction indicates true orbital cellulitis, requiring urgent ophthalmology review, CT imaging of orbits/sinuses, and inpatient IV antibiotic therapy."
+    },
+    {
+      "q": "What is the overall prognosis for uncomplicated cellulitis in immunocompetent patients when treated promptly with appropriate outpatient oral antibiotics?",
+      "options": [
+        "A) Poor, with >80% requiring amputation",
+        "B) Always results in chronic lifelong ulceration",
+        "C) Fatal in over half of all cases",
+        "D) Excellent, with effective cure achieved in well over 90% of patients without hospital admission"
+      ],
+      "correct": 3,
+      "hint": "Prompt targeted antibiotic therapy yields a very high cure rate.",
+      "explanation": "Uncomplicated cellulitis has an excellent prognosis, with successful resolution in >90% of patients treated with outpatient oral antibiotic regimens."
+    }
+  ]
+}
