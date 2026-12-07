@@ -1,0 +1,617 @@
+{
+  "name": "Burn Injury",
+  "questions": [
+    {
+      "q": "According to Jackson's burn zones model, which zone is the central area of maximal thermal damage characterized by tissue necrosis and irreversible protein denaturation?",
+      "options": [
+        "A) Zone of stasis",
+        "B) Zone of coagulation",
+        "C) Zone of hyperemia",
+        "D) Zone of edema"
+      ],
+      "correct": 1,
+      "hint": "Think of the innermost site where direct coagulative necrosis occurs immediately upon heat contact.",
+      "explanation": "Jackson's model divides burn wounds into 3 zones: the central Zone of Coagulation (irreversible tissue death and protein denaturation), the surrounding Zone of Stasis (decreased perfusion, salvageable with adequate resuscitation), and the outer Zone of Hyperemia (increased perfusion, full recovery expected)."
+    },
+    {
+      "q": "In Jackson's burn wound model, what happens to the Zone of Stasis if systemic fluid resuscitation is inadequate?",
+      "options": [
+        "A) It rapidly converts to healthy hyperemic tissue",
+        "B) It undergoes progressive tissue necrosis and converts to non-viable zone of coagulation",
+        "C) It undergoes immediate re-epithelialization within 24 hours",
+        "D) It forms a calcified scar without cell loss"
+      ],
+      "correct": 1,
+      "hint": "This zone is ischemic and vulnerable; without adequate blood flow, it worsens.",
+      "explanation": "The Zone of Stasis harbors compromised microcirculation. Inadequate resuscitation, hypovolemia, infection, or drying leads to progressive tissue ischemia and conversion into non-viable necrotic tissue (Zone of Coagulation)."
+    },
+    {
+      "q": "At what threshold temperature does human cutaneous protein denaturation and irreversible cellular damage begin?",
+      "options": [
+        "A) 37°C",
+        "B) 44°C",
+        "C) 40°C",
+        "D) 60°C"
+      ],
+      "correct": 1,
+      "hint": "Temperatures above this specific baseline level exceed the threshold of cellular thermal tolerance.",
+      "explanation": "Thermal injury causes cell death and protein denaturation at temperatures of 44°C (111°F) and above, with the rate of cellular destruction doubling for each degree rise above 44°C."
+    },
+    {
+      "q": "At what percentage of Total Body Surface Area (TBSA) burn does the local release of inflammatory cytokines trigger a generalized systemic capillary leak and systemic inflammatory response?",
+      "options": [
+        "A) 30% TBSA (or 15-20% in children)",
+        "B) 10% TBSA",
+        "C) 5% TBSA",
+        "D) 75% TBSA"
+      ],
+      "correct": 0,
+      "hint": "Major burns exceeding this threshold produce systemic effects rather than purely localized swelling.",
+      "explanation": "Inflammatory mediators (cytokines, prostaglandins, oxygen free radicals) released from damaged tissue exert a systemic effect when the burn area reaches approximately 30% TBSA in adults (or 15–20% in children), producing systemic capillary permeability and burn shock."
+    },
+    {
+      "q": "What cardiodynamic alteration is characteristically observed in major burn shock during the first 24 to 48 hours?",
+      "options": [
+        "A) Decreased myocardial contractility secondary to circulating Tumor Necrosis Factor-alpha (TNF-α)",
+        "B) Increased myocardial contractility and stroke volume",
+        "C) Systemic vasodilation with high cardiac output",
+        "D) Complete coronary artery occlusion"
+      ],
+      "correct": 0,
+      "hint": "Pro-inflammatory cytokines directly depress heart muscle function alongside intravascular volume loss.",
+      "explanation": "During early burn shock, coupled with hypovolemia from massive capillary permeability leak, circulating inflammatory cytokines such as Tumor Necrosis Factor-alpha (TNF-α) depress myocardial contractility."
+    },
+    {
+      "q": "What metabolic alteration is characteristic of the hypermetabolic phase following major severe burn injury?",
+      "options": [
+        "A) Reduction of basal metabolic rate to half of normal",
+        "B) Complete arrest of hepatic protein synthesis",
+        "C) Massive elevation of anabolic human growth hormone levels",
+        "D) Elevation of basal metabolic rate up to three times its normal baseline"
+      ],
+      "correct": 3,
+      "hint": "Massive catecholamine and glucagon surges drive extreme hypermetabolism and muscle proteolysis.",
+      "explanation": "Severe burns induce a long-lasting hypermetabolic response driven by elevated catecholamines, cortisol, and glucagon, elevating the basal metabolic rate up to 3 times normal and causing intense protein catabolism."
+    },
+    {
+      "q": "A burn wound that is red, painful, dry, blanches with pressure, and forms NO blisters involves which skin layer?",
+      "options": [
+        "A) Deep reticular dermis (Deep partial thickness)",
+        "B) Papillary dermis (Superficial partial thickness)",
+        "C) Epidermis only (Superficial / 1st degree)",
+        "D) Subcutaneous fat (Full thickness)"
+      ],
+      "correct": 2,
+      "hint": "Sunburn is the classic example of this shallowest burn depth.",
+      "explanation": "Superficial (1st degree) burns involve only the epidermis. They present with erythema, pain, and absence of blisters. Classic example: sunburn. Crucially, 1st degree burns are NOT included in calculating TBSA for fluid resuscitation."
+    },
+    {
+      "q": "Which clinical presentation is characteristic of a superficial partial-thickness (2nd degree) burn injury?",
+      "options": [
+        "A) Erythematous, intensely painful, wet wound with fluid-filled blisters that blanch briskly on pressure",
+        "B) Dry, painless, charred black leathery eschar",
+        "C) Pale white, non-blanching, hard skin that is entirely anesthetic",
+        "D) Soft tissue necrosis extending deep to fascia and bone"
+      ],
+      "correct": 0,
+      "hint": "This depth spares deep dermal appendages and nerve endings in the papillary dermis, causing severe pain and blisters.",
+      "explanation": "Superficial partial-thickness burns involve the epidermis and upper (papillary) dermis. They present as moist, pink/red, blistered, extremely painful wounds that blanch briskly and heal in 10-21 days without grafting."
+    },
+    {
+      "q": "How is a full-thickness (3rd degree) burn distinguished on clinical examination from a superficial partial-thickness burn?",
+      "options": [
+        "A) Full-thickness burns are extremely sensitive to light pinprick touch",
+        "B) Full-thickness burns present with thin, fluid-filled, fragile blisters",
+        "C) Full-thickness burns are dry, leathery or waxy white/charred, non-blanching, and anesthetic to pinprick",
+        "D) Full-thickness burns heal spontaneously within 5 days without scarring"
+      ],
+      "correct": 2,
+      "hint": "Complete destruction of dermal sensory nerve endings eliminates pain perception.",
+      "explanation": "Full-thickness (3rd degree) burns destroy the entire epidermis and dermis, including nerve endings, blood vessels, and hair follicles. The wound is dry, leathery/escharified, dark brown or waxy white, non-blanching, and painless (anesthetic)."
+    },
+    {
+      "q": "A 4th-degree burn is pathologically defined by destruction extending into which tissues?",
+      "options": [
+        "A) Epidermis and upper papillary dermis only",
+        "B) Subcutaneous fat, muscle, fascia, and underlying bone",
+        "C) Reticular dermis sparing hair follicles",
+        "D) Stratum corneum of palms and soles"
+      ],
+      "correct": 1,
+      "hint": "Injury penetrates deeper than skin and subcutaneous fat into skeletal support structures.",
+      "explanation": "Fourth-degree burns extend through the entire skin thickness and subcutaneous fat into deep structures such as fascia, muscle, tendon, and bone, often requiring extensive debridement or amputation."
+    },
+    {
+      "q": "Under the Rule of Nines for an adult patient, what percentage of TBSA is assigned to the anterior surface of ONE entire lower extremity?",
+      "options": [
+        "A) 4.5%",
+        "B) 18%",
+        "C) 9%",
+        "D) 36%"
+      ],
+      "correct": 2,
+      "hint": "An entire adult leg is 18%; the anterior aspect represents half of that.",
+      "explanation": "In adults under the Rule of Nines: Entire leg = 18%. Therefore, the anterior leg alone = 9% (and posterior leg = 9%). Entire head = 9% (front 4.5%, back 4.5%). Entire arm = 9%."
+    },
+    {
+      "q": "In estimating small or scattered, irregular burn areas, the patient's ENTIRE palmar surface (including fingers) represents approximately what percentage of their TBSA?",
+      "options": [
+        "A) 0.5%",
+        "B) 1%",
+        "C) 3%",
+        "D) 5%"
+      ],
+      "correct": 1,
+      "hint": "The palm plus fingers equals a handy 1-percent rule of thumb.",
+      "explanation": "The patient's entire hand (palm plus digits) represents approximately 1% of their TBSA. (The palm alone excluding fingers represents approximately 0.5% TBSA)."
+    },
+    {
+      "q": "Why is the Lund-Browder chart considered significantly more accurate than the Rule of Nines for estimating TBSA in pediatric burn victims?",
+      "options": [
+        "A) Children have proportionally larger heads and smaller lower extremities compared to adults, which changes with growth",
+        "B) Children have proportionally larger extremities and smaller heads",
+        "C) Children do not develop full-thickness burns",
+        "D) The Rule of Nines cannot be used for flame burns"
+      ],
+      "correct": 0,
+      "hint": "Infants have a large head-to-body ratio that gradually decreases as the legs grow.",
+      "explanation": "An infant's head accounts for up to 18% TBSA (versus 9% in adults), while their legs account for less (13.5% each versus 18% in adults). The Lund-Browder chart adjusts body segment percentages according to age."
+    },
+    {
+      "q": "When calculating Total Body Surface Area (TBSA) for fluid resuscitation, which depth of burn MUST be excluded from the percentage sum?",
+      "options": [
+        "A) Superficial (1st degree) burns",
+        "B) Superficial partial-thickness (2nd degree) burns",
+        "C) Deep partial-thickness (2nd degree) burns",
+        "D) Full-thickness (3rd degree) burns"
+      ],
+      "correct": 0,
+      "hint": "Shallow redness without dermal breach does not cause systemic fluid shifts.",
+      "explanation": "Superficial (1st degree) burns like simple sunburn are NOT included when calculating TBSA percentage for fluid resuscitation because the epidermal barrier remains functional and systemic capillary leak does not occur."
+    },
+    {
+      "q": "Which clinical finding is considered a red-flag sign of upper airway inhalation injury in a fire victim requiring urgent endotracheal intubation?",
+      "options": [
+        "A) Isolated chemical burn to the forearm",
+        "B) Superficial partial-thickness burns on the lower leg",
+        "C) Normal voice tone and clear oral mucous membranes",
+        "D) Carbonaceous (sooty) sputum, hoarseness, stridor, and singed nasal hairs"
+      ],
+      "correct": 3,
+      "hint": "Look for signs of soot deposition and upper airway narrowing in face/neck exposures.",
+      "explanation": "Signs of inhalation injury include carbonaceous sputum, hoarseness, stridor, singed nasal/facial hair, facial/lip edema, and blistering around the mouth. Impending airway compromise requires early intubation before edema occludes the glottis."
+    },
+    {
+      "q": "What is the half-life of carboxyhemoglobin (CoHb) when a carbon monoxide poisoning patient breathes 100% high-flow oxygen compared to room air?",
+      "options": [
+        "A) Increased to 8 hours",
+        "B) Unchanged at 12 hours regardless of oxygen concentration",
+        "C) Reduced from 24 hours to 10 hours",
+        "D) Reduced from 4 hours on room air to approximately 40 minutes on 100% oxygen"
+      ],
+      "correct": 3,
+      "hint": "High-concentration oxygen dramatically accelerates the displacement of bound CO from hemoglobin.",
+      "explanation": "Carboxyhemoglobin half-life is ~4 hours (240 minutes) on room air (21% O2), but decreases to ~40 minutes on 100% high-flow normobaric oxygen (and ~25 minutes in a hyperbaric oxygen chamber at 2 atmospheres)."
+    },
+    {
+      "q": "What physiological mechanism explains why Carbon Monoxide (CO) impairs tissue oxygen delivery beyond simply binding to hemoglobin?",
+      "options": [
+        "A) Carboxyhemoglobin shifts the oxygen-hemoglobin dissociation curve to the LEFT, inhibiting O2 release at tissue level",
+        "B) CO causes massive systemic hyperkalemia",
+        "C) CO destroys blood platelets",
+        "D) CO directly inhibits renal erythropoietin production"
+      ],
+      "correct": 0,
+      "hint": "Binding of CO to one heme site increases the affinity of remaining sites for bound oxygen.",
+      "explanation": "CO has 200x affinity for hemoglobin. Once bound, carboxyhemoglobin shifts the oxygen-hemoglobin dissociation curve to the LEFT (Haldane effect), increasing oxygen binding affinity and preventing release of remaining O2 to peripheral tissues."
+    },
+    {
+      "q": "What carboxyhemoglobin (CoHb) level range is typically associated with severe neurological toxicity including seizures, coma, and cardiovascular collapse?",
+      "options": [
+        "A) <10%",
+        "B) 40% to 50%",
+        "C) 10% to 20%",
+        "D) Exactly 2%"
+      ],
+      "correct": 1,
+      "hint": "At this concentration, nearly half of oxygen-carrying capacity is lost, producing profound brain and heart ischemia.",
+      "explanation": "CoHb levels: <10% asymptomatic (normal in heavy smokers); 10-20% headache/nausea/irritability; 20-40% severe headache, vomiting, confusion, arrhythmias; 40-50% seizures, coma, cardiovascular collapse; >60% frequently fatal."
+    },
+    {
+      "q": "According to American Burn Association (ABA) criteria, which patient presentation requires mandatory referral to a specialized Burn Center?",
+      "options": [
+        "A) Isolated 2% TBSA superficial sunburn on the back in a 30-year-old",
+        "B) Mild contact burn to the forearm measuring 1 cm",
+        "C) Partial-thickness burns >10% TBSA, any 3rd degree burn, or burns involving face, hands, feet, genitalia, or major joints",
+        "D) Superficial epidermal abrasions on the shin"
+      ],
+      "correct": 2,
+      "hint": "Referral is required for significant TBSA, full-thickness burns, or critical functional/cosmetic anatomical areas.",
+      "explanation": "ABA referral criteria include: partial-thickness burns >10% TBSA; any full-thickness (3rd degree) burn; burns to face, hands, feet, genitalia, perineum, or major joints; electrical, chemical, or inhalation injuries; and extremes of age."
+    },
+    {
+      "q": "What minimum TBSA threshold of 2nd degree burn mandates hospital admission in an adult patient?",
+      "options": [
+        "A) >15% TBSA (or >10% in children)",
+        "B) >5% TBSA",
+        "C) >2% TBSA",
+        "D) >50% TBSA"
+      ],
+      "correct": 0,
+      "hint": "At this percentage, systemic fluid shifts and monitoring dictate inpatient care.",
+      "explanation": "Standard admission criteria mandate hospital admission for partial-thickness burns exceeding 15% TBSA in adults (or >10% TBSA in children), as well as any patient with full-thickness burns, inhalation injury, or high-voltage electrical injury."
+    },
+    {
+      "q": "Using the Parkland formula, how is the 24-hour resuscitation fluid volume calculated for a 60 kg adult with a 30% TBSA partial-thickness burn?",
+      "options": [
+        "A) 2 mL x 60 kg x 30 = 3,600 mL Normal Saline",
+        "B) 10 mL x 60 kg x 30 = 18,000 mL Hypertonic Saline",
+        "C) 1 mL x 60 kg x 30 = 1,800 mL 5% Dextrose",
+        "D) 4 mL x 60 kg x 30 = 7,200 mL Ringer's Lactate"
+      ],
+      "correct": 3,
+      "hint": "Formula = 4 mL x weight (kg) x % TBSA burn.",
+      "explanation": "Parkland formula = 4 mL x body weight (kg) x % TBSA burn of Ringer's Lactate. For a 60 kg patient with 30% TBSA burn: 4 x 60 x 30 = 7,200 mL of Ringer's Lactate over the first 24 hours."
+    },
+    {
+      "q": "Over what precise time windows must the calculated 24-hour Parkland fluid volume be infused following a burn injury?",
+      "options": [
+        "A) Evenly divided as 1/24th of the total volume per hour for 24 hours",
+        "B) Half of the total volume given over the first 8 hours starting FROM THE TIME OF INJURY, and the remaining half over the next 16 hours",
+        "C) All fluid given in the first 4 hours of arrival to the hospital",
+        "D) One third in the first 12 hours, two thirds in the second day"
+      ],
+      "correct": 1,
+      "hint": "Timing starts from when the burn occurred, NOT from hospital arrival.",
+      "explanation": "Half of the calculated Parkland fluid volume is infused in the first 8 hours calculated FROM THE TIME OF BURN INJURY (not time of admission). The remaining half is administered over the subsequent 16 hours."
+    },
+    {
+      "q": "Why is Ringer's Lactate (crystalloid) the fluid of choice for acute burn resuscitation rather than 0.9% Normal Saline?",
+      "options": [
+        "A) Normal Saline causes severe hypoglycemia in adults",
+        "B) Ringer's Lactate contains human albumin",
+        "C) Large volumes of Normal Saline cause hyperchloremic metabolic acidosis",
+        "D) Normal Saline triggers immediate anaphylaxis"
+      ],
+      "correct": 2,
+      "hint": "Excessive intravenous chloride loading depresses serum bicarbonate and pH.",
+      "explanation": "Ringer's Lactate is the fluid of choice because its electrolyte composition resembles plasma. Infusing massive volumes of 0.9% Normal Saline causes hyperchloremic metabolic acidosis due to high chloride concentration (154 mEq/L)."
+    },
+    {
+      "q": "In young children (<20 kg) undergoing burn fluid resuscitation, what modification to maintenance fluids is mandatory to prevent a dangerous metabolic complication?",
+      "options": [
+        "A) Administration of oral antacids",
+        "B) Addition of high-dose potassium chloride to cause hyperkalemia",
+        "C) Complete restriction of sodium",
+        "D) Addition of 5% Dextrose to maintenance fluids to prevent hypoglycemia"
+      ],
+      "correct": 3,
+      "hint": "Pediatric liver glycogen stores are rapidly exhausted during hypermetabolic stress.",
+      "explanation": "Young children (<20 kg) have limited hepatic glycogen reserves and are highly prone to hypoglycemia during acute burn shock. Maintenance IV fluids must contain 5% Dextrose (e.g., D5 1/2 Normal Saline or D5 RL)."
+    },
+    {
+      "q": "What is the target urine output during fluid resuscitation in an adult burn patient (or child weighing >=30 kg)?",
+      "options": [
+        "A) 0.1 to 0.2 mL/kg/hour",
+        "B) >100 mL/kg/hour",
+        "C) 5 to 10 mL/kg/hour",
+        "D) 0.5 to 1.0 mL/kg/hour (approx. 30 to 50 mL/hour)"
+      ],
+      "correct": 3,
+      "hint": "Urine output is the primary physiological indicator of organ perfusion during resuscitation.",
+      "explanation": "Target end-organ perfusion urine output during burn resuscitation is 0.5 to 1.0 mL/kg/hour in adults (and children >=30 kg). In young children (<30 kg), the target is 1.0 to 2.0 mL/kg/hour."
+    },
+    {
+      "q": "During acute burn resuscitation, if an adult patient's urine output drops to 0.2 mL/kg/hour over 2 consecutive hours, how should IV fluid infusion rates be adjusted?",
+      "options": [
+        "A) Discontinue IV fluids immediately and administer bolus loop diuretics",
+        "B) Double the fluid rate every 10 minutes continuously",
+        "C) Increase the current hourly IV fluid infusion rate by one-third (33%)",
+        "D) Switch to oral plain water"
+      ],
+      "correct": 2,
+      "hint": "Titrate fluids incrementally by a third based on urinary response.",
+      "explanation": "Fluid resuscitation is titrated to response: if urine output falls below target (<0.5 mL/kg/hr in adults), increase IV fluid rate by 1/3 (33%). If urine output exceeds target (>1.0 mL/kg/hr), decrease fluid rate by 1/3."
+    },
+    {
+      "q": "What is the recommended first-aid duration for cooling small thermal burn wounds (<5% TBSA) immediately after injury?",
+      "options": [
+        "A) Apply ice cubes directly to skin for 3 hours",
+        "B) Immersion in boiling water for 5 minutes",
+        "C) Cool with cool/tepid tap water for up to 20 to 30 minutes",
+        "D) Application of butter or oil to the hot skin"
+      ],
+      "correct": 2,
+      "hint": "Cool water dissipates heat and halts thermal progression without causing frostbite.",
+      "explanation": "Immediate cooling with cool/tepid tap water (12-18°C) for up to 20-30 minutes dissipates heat, reduces pain, and limits burn depth progression in small burns (<5% TBSA). ICE MUST NEVER BE USED because it induces vasoconstriction and worsens tissue necrosis."
+    },
+    {
+      "q": "Why is direct application of ice or ice water strictly contraindicated in acute burn first aid?",
+      "options": [
+        "A) Ice causes immediate hyperthermia",
+        "B) Ice induces severe dermal vasoconstriction and hypothermia, deepening tissue ischemia and necrosis",
+        "C) Ice neutralizes topical antibiotics",
+        "D) Ice increases burn wound elasticity"
+      ],
+      "correct": 1,
+      "hint": "Freezing temperature causes dermal blood vessels to clamp shut, worsening blood flow to the zone of stasis.",
+      "explanation": "Ice causes intense tissue vasoconstriction, converting salvageable ischemic tissue (Zone of Stasis) into dead tissue (Zone of Coagulation) and risks systemic hypothermia."
+    },
+    {
+      "q": "What is a major clinical disadvantage or side effect associated with topical Mafenide Acetate (Sulfamylon) cream used in deep burn wound care?",
+      "options": [
+        "A) Complete lack of cartilage penetration",
+        "B) Carbonic anhydrase inhibition leading to metabolic acidosis and pain on application",
+        "C) Immediate thyroid suppression",
+        "D) Irreversible green skin staining"
+      ],
+      "correct": 1,
+      "hint": "This agent penetrates thick eschar and cartilage but inhibits an enzyme involved in renal bicarbonate absorption.",
+      "explanation": "Mafenide acetate (Sulfamylon) penetrates dense eschar and ear/nose cartilage well, but causes painful application and absorbs systemically to inhibit carbonic anhydrase, resulting in bicarbonate diuresis and metabolic acidosis."
+    },
+    {
+      "q": "What is a characteristic side effect of topical Silver Sulfadiazine (Flamazine) cream when applied to large burn surfaces?",
+      "options": [
+        "A) Acute hypertension",
+        "B) Severe metabolic alkalosis",
+        "C) Severe hypernatremia",
+        "D) Transient, self-limiting leukopenia (neutropenia) and skin staining"
+      ],
+      "correct": 3,
+      "hint": "It frequently causes a transient drop in white blood cell count in the first few days.",
+      "explanation": "Silver sulfadiazine is widely used for topical coverage, but can cause transient bone marrow suppression leading to self-limiting leukopenia (neutropenia) around day 2-4. It is also contraindicated in sulfa allergy and near delivery in pregnancy."
+    },
+    {
+      "q": "What surgical intervention is indicated within 48 to 72 hours post-burn to reduce burn wound sepsis, systemic inflammation, and length of hospital stay?",
+      "options": [
+        "A) Delayed conservative eschar sloughing over 6 weeks",
+        "B) Incision of unburned extremities",
+        "C) Application of tight circumferential compression bandages without debridement",
+        "D) Early tangential excision of deep/full-thickness burn eschar and immediate split-thickness skin grafting (STSG)"
+      ],
+      "correct": 3,
+      "hint": "Operative removal of dead eschar down to viable bleeding tissue followed by coverage.",
+      "explanation": "Early tangential excision and skin grafting (within 48-72 hours) removes dead necrotic eschar (the primary source of sepsis and inflammatory mediators), significantly reducing mortality, hospital stay, and hypertrophic scarring."
+    },
+    {
+      "q": "What emergent bedside surgical procedure is indicated for a circumferential full-thickness burn of the chest wall causing restricted ventilation?",
+      "options": [
+        "A) High-pressure mechanical inflation without surgery",
+        "B) Truncal vagotomy",
+        "C) Emergent escharotomy (incision through non-viable burn eschar into subcutaneous fat)",
+        "D) Immediate full-thickness skin grafting"
+      ],
+      "correct": 2,
+      "hint": "Incision through the rigid, non-yielding burned skin releases tourniquet-like mechanical restriction.",
+      "explanation": "Circumferential full-thickness burns of the chest or limbs form a rigid, non-distensible eschar. As edema accumulates, chest expansion is restricted (or limb compartment syndrome develops). Emergency escharotomy releases this pressure."
+    },
+    {
+      "q": "How does an escharotomy differ anatomically and procedurally from a fasciotomy?",
+      "options": [
+        "A) Escharotomy cuts into bone; fasciotomy cuts into hair follicles",
+        "B) Escharotomy is performed only in operating theaters under general anesthesia; fasciotomy is never performed in burns",
+        "C) Escharotomy cuts only through the burned skin eschar down to subcutaneous fat; fasciotomy opens the deep fascial compartments of muscle",
+        "D) They are completely identical procedures"
+      ],
+      "correct": 2,
+      "hint": "One relieves cutaneous restriction; the other relieves deep subfascial muscle compartment pressure.",
+      "explanation": "Escharotomy cuts through non-yielding burnt dermal eschar down into subcutaneous fat (does not cut muscle fascia). Fasciotomy extends deeper through the deep muscle fascia into anatomical compartments, required in high-voltage electrical injuries or un-relieved compartment syndrome."
+    },
+    {
+      "q": "Why do strong ALKALI chemical burns (e.g., sodium hydroxide, lye) generally produce deeper and more destructive tissue injury than strong acid burns?",
+      "options": [
+        "A) Alkalis induce immediate coagulation necrosis forming a protective dry barrier",
+        "B) Alkalis solidify cell membranes and block penetration",
+        "C) Alkalis evaporate instantly upon skin contact",
+        "D) Alkalis cause liquefactive necrosis, saponifying cutaneous lipids and continuing to penetrate deep tissues"
+      ],
+      "correct": 3,
+      "hint": "Bases dissolve tissue fats into a 'liquid soup' allowing ongoing deep penetration.",
+      "explanation": "Alkalis cause liquefactive necrosis and saponification of cell membrane lipids, dissolving tissue barriers and penetrating deeply into tissues. Acids cause coagulation necrosis, forming a firm, dry eschar that limits further acid penetration."
+    },
+    {
+      "q": "What is the cornerstone of immediate emergency management for cutaneous chemical burn exposures?",
+      "options": [
+        "A) Application of neutralizing chemical counter-agents (e.g., acid on alkali)",
+        "B) Immediate, profuse, continuous water lavage for at least 20 to 30 minutes",
+        "C) Application of thick greasy ointments before washing",
+        "D) Occlusive dressing placement without washing"
+      ],
+      "correct": 1,
+      "hint": "Dilution with copiously running water removes the agent and stops ongoing tissue damage.",
+      "explanation": "Immediate, continuous, high-volume water copiously flushing for 20-30+ minutes is essential to dilute and clear chemical agents. (Neutralizing agents are contraindicated because the exothermic neutralization reaction generates additional thermal heat!)."
+    },
+    {
+      "q": "Before initiating water lavage for a DRY chemical powder burn (e.g., dry lime), what crucial first step must be taken?",
+      "options": [
+        "A) Immediately apply wet towels",
+        "B) Apply topical silver sulfadiazine directly over the powder",
+        "C) Cover with petrolatum gauze",
+        "D) Gently brush off all dry chemical powder from the skin before water flushing"
+      ],
+      "correct": 3,
+      "hint": "Adding water to dry powder triggers an exothermic chemical reaction.",
+      "explanation": "Dry chemicals (such as dry lime or elemental sodium) react exothermically with water. Dry powders must be brushed off the skin thoroughly before initiating copious water irrigation."
+    },
+    {
+      "q": "Cutaneous exposure to Hydrofluoric Acid (HF) causes severe deep bone pain and tissue destruction through binding of fluoride ions to which essential serum electrolyte?",
+      "options": [
+        "A) Sodium",
+        "B) Potassium",
+        "C) Bicarbonate",
+        "D) Calcium (causing severe hypocalcemia requiring topical or IV Calcium Gluconate)"
+      ],
+      "correct": 3,
+      "hint": "Fluoride ions chelate divalent cations, triggering life-threatening cardiac arrhythmias if untreated.",
+      "explanation": "Hydrofluoric acid penetrates deeply and releases fluoride ions, which aggressively chelate tissue calcium and magnesium, causing agonizing pain, tissue liquefaction, and fatal hypocalcemia/cardiac arrest. Treatment involves topical/injected Calcium Gluconate."
+    },
+    {
+      "q": "In high-voltage electrical injuries (>1000 V), why is the visible cutaneous burn wound often misleading regarding the true extent of tissue damage?",
+      "options": [
+        "A) Electrical current travels internally along low-resistance deep tissues (nerves, blood vessels, muscle), causing massive occult deep muscle necrosis ('iceberg effect')",
+        "B) High voltage only damages hair shafts",
+        "C) Skin has the lowest resistance of all body tissues",
+        "D) High voltage causes no internal heat conversion"
+      ],
+      "correct": 0,
+      "hint": "Deep tissues generate tremendous heat as current passes, destroying muscle while overlying skin looks intact.",
+      "explanation": "Electrical current converts to heat proportional to tissue resistance. Nerves and blood vessels have low resistance and conduct current deep into limbs, causing massive deep muscle and periosteal necrosis ('iceberg effect') despite small skin entry/exit points."
+    },
+    {
+      "q": "Order the following human tissues from LOWEST electrical resistance to HIGHEST electrical resistance:",
+      "options": [
+        "A) Bone < Fat < Tendon < Skin < Muscle < Blood vessels < Nerve",
+        "B) Bone < Muscle < Nerve < Skin",
+        "C) Nerve < Blood vessels/blood < Muscle < Skin < Tendon < Fat < Bone",
+        "D) Skin < Bone < Nerve < Fat"
+      ],
+      "correct": 2,
+      "hint": "Nerves and blood-filled vessels conduct current best; dense bone resists current most.",
+      "explanation": "Tissue resistance to electrical current from lowest to highest: Nerve < Vessel/Blood < Muscle < Skin < Tendon < Fat < Bone. Bone has the highest electrical resistance and generates the most heat."
+    },
+    {
+      "q": "What severe systemic complication must be actively monitored and treated in a victim of high-voltage electrical burn with deep muscle necrosis?",
+      "options": [
+        "A) Primary pulmonary fibrosis",
+        "B) Acute hyperthyroidism",
+        "C) Acute Rhabdomyolysis and Myoglobinuric Acute Renal Failure",
+        "D) Pernicious anemia"
+      ],
+      "correct": 2,
+      "hint": "Massive muscle breakdown releases dark heme proteins that precipitate in kidney tubules.",
+      "explanation": "Massive deep muscle necrosis releases myoglobin into circulation (rhabdomyolysis). Myoglobin precipitates in renal tubules causing acute tubular necrosis and renal failure. Resuscitation mandates maintaining higher urine output (1.0-1.5 mL/kg/hr or 100-150 mL/hr in adults) and urinary alkalinization."
+    },
+    {
+      "q": "Which cutaneous manifestation is pathognomonic for a lightning strike injury ('splash' current)?",
+      "options": [
+        "A) Feathery, dendritic, fern-like erythematous skin patterns known as Lichtenberg figures (fractals)",
+        "B) Charred black leathery eschar on the soles",
+        "C) Deep liquefactive fat necrosis",
+        "D) Yellow xanthomas on eyelids"
+      ],
+      "correct": 0,
+      "hint": "Transient fern-like superficial arborizing skin marks caused by electron discharge along skin moisture lines.",
+      "explanation": "Lichtenberg figures (fractals or 'feathering') are transient, arborizing, dendritic skin patterns caused by lightning flashover current along skin moisture lines. They disappear within 24-48 hours and are pathognomonic for lightning injury."
+    },
+    {
+      "q": "Contact with Alternating Current (AC), such as household 110-220V power, frequently produces which dangerous physical phenomenon?",
+      "options": [
+        "A) Instantaneous outward repelling throw away from the source",
+        "B) Immediate hypothermia",
+        "C) Tetanic muscle contraction ('no-let-go' phenomenon) prolonging contact time, plus cardiac ventricular fibrillation",
+        "D) Severe hypercalcemia"
+      ],
+      "correct": 2,
+      "hint": "Low-frequency AC current triggers rapid involuntary muscle spasms that lock the hand onto the wire.",
+      "explanation": "Alternating Current (AC) at 50-60 Hz causes continuous tetanic muscle spasms that freeze the victim to the electrical conductor ('no-let-go' phenomenon), increasing exposure duration. AC is also 3-5x more dangerous for inducing ventricular fibrillation than DC."
+    },
+    {
+      "q": "What name is given to an acute stress-induced mucosal ulceration of the stomach or duodenum occurring in severely burned patients?",
+      "options": [
+        "A) Curling's ulcer",
+        "B) Cushing's ulcer",
+        "C) Cameron lesion",
+        "D) Dieulafoy lesion"
+      ],
+      "correct": 0,
+      "hint": "Stress ulceration arising specifically in severe burn trauma due to hypovolemia and mucosal ischemia.",
+      "explanation": "Curling's ulcer is an acute peptic erosion or ulceration of the stomach or duodenum occurring as a complication of severe burn injury, caused by splanchnic hypoperfusion and mucosal ischemia. Prophylactic H2-blockers or PPIs are routine."
+    },
+    {
+      "q": "What malignant transformation can develop years to decades later in a chronic, unhealed burn scar or non-healing burn ulceration?",
+      "options": [
+        "A) Marjolin's ulcer (Squamous Cell Carcinoma)",
+        "B) Basal cell carcinoma",
+        "C) Malignant melanoma",
+        "D) Gastrointestinal stromal tumor"
+      ],
+      "correct": 0,
+      "hint": "An aggressive cutaneous squamous cell carcinoma arising in chronic compromised scar tissue.",
+      "explanation": "Marjolin's ulcer is an aggressive squamous cell carcinoma arising in areas of chronic skin damage, classically within old, unstable, non-healing burn scars or sinus tracts years after the initial injury."
+    },
+    {
+      "q": "What is the single leading cause of late mortality (>3 to 5 days post-injury) in hospitalized severe burn patients?",
+      "options": [
+        "A) Acute hypovolemic shock",
+        "B) Burn wound sepsis, systemic inflammatory response syndrome (SIRS), and Multi-Organ Dysfunction Syndrome (MODS)",
+        "C) Hypothermia",
+        "D) Hypernatremia"
+      ],
+      "correct": 1,
+      "hint": "Loss of the skin's barrier allows bacterial colonization, leading to invasive blood-borne infection.",
+      "explanation": "While early burn deaths (first 24-48 hours) are caused by hypovolemic shock or asphyxia/CO poisoning, late burn mortality is overwhelmingly driven by invasive burn wound infection, sepsis, and multiorgan failure."
+    },
+    {
+      "q": "A patient pulled from a burning building has severe facial burns, confusion, headache, and an arterial blood gas showing severe metabolic acidosis. What co-ingested toxic gas must be strongly suspected alongside carbon monoxide?",
+      "options": [
+        "A) Nitrogen oxide",
+        "B) Hydrogen Cyanide (HCN) gas toxicity",
+        "C) Methane gas",
+        "D) Helium"
+      ],
+      "correct": 1,
+      "hint": "Produced by combustion of synthetic polymers, polyurethane, and wool in enclosed fires.",
+      "explanation": "Enclosed-space structural fires burn synthetic materials (plastics, polyurethane, nylon, wool), releasing Hydrogen Cyanide (HCN) gas. Cyanide inhibits cytochrome c oxidase, blocking cellular respiration and causing profound lactic acidosis and cardiac arrest."
+    },
+    {
+      "q": "Which topical antimicrobial agent applied to burn wounds is known to cause painless grey-black skin staining and electrolyte imbalances such as hyponatremia and hypocalcemia?",
+      "options": [
+        "A) Mafenide acetate",
+        "B) 0.5% Silver Nitrate solution",
+        "C) Bacitracin ointment",
+        "D) Chlorhexidine gluconate"
+      ],
+      "correct": 1,
+      "hint": "This liquid silver solution leaches electrolytes out of open burn wounds into the hypotonic dressing.",
+      "explanation": "Silver nitrate (0.5% solution) is an effective topical antimicrobial, but turns skin and bedding black on exposure to light and draws sodium and chloride out of the wound, causing hyponatremia and hypochloremia."
+    },
+    {
+      "q": "In an electrical burn patient with dark reddish-brown urine positive for blood on dipstick but with NO red blood cells visible on urine microscopy, what substance is present?",
+      "options": [
+        "A) Free urinary hemoglobin or myoglobin (from rhabdomyolysis)",
+        "B) Intact erythrocytes",
+        "C) Bilirubin crystals",
+        "D) Concentrated glucose"
+      ],
+      "correct": 0,
+      "hint": "Reagent strips detect heme moiety, which is positive for both hemoglobin and muscle breakdown protein.",
+      "explanation": "A urine dipstick positive for 'blood' without intact RBCs on microscopy indicates free myoglobin (from rhabdomyolysis) or free hemoglobin (from intravascular hemolysis). This alerts the clinician to impending acute tubular necrosis."
+    },
+    {
+      "q": "What nutritional route is strongly preferred in major burn patients to maintain gut mucosal integrity and prevent bacterial translocation?",
+      "options": [
+        "A) Early enteral nutrition (via nasogastric or nasojejunal tube) initiated within 6 to 12 hours post-injury",
+        "B) Total Parenteral Nutrition (TPN) via central line only",
+        "C) Complete NPO for 10 days",
+        "D) Clear liquid diet when fully healed"
+      ],
+      "correct": 0,
+      "hint": "Feeding the gut directly prevents mucosal atrophy and blunts the hypermetabolic response.",
+      "explanation": "Early enteral nutrition (within 6-12 hours of injury) maintains gut mucosal perfusion and barrier function, reduces bacterial translocation, decreases stress ulceration, and helps meet massive metabolic demands."
+    },
+    {
+      "q": "What is the primary indicator used to judge the adequacy of tissue perfusion during the first 24 hours of burn fluid resuscitation in a 5-year-old child (<30 kg)?",
+      "options": [
+        "A) Systolic blood pressure",
+        "B) Platelet count",
+        "C) Serum amylase level",
+        "D) Urine output (target 1.0 to 2.0 mL/kg/hour) and heart rate"
+      ],
+      "correct": 3,
+      "hint": "Blood pressure in children remains normal until late decompensated shock, making urine output and pulse better monitors.",
+      "explanation": "In young children, blood pressure is maintained by intense vasoconstriction until up to 30% volume loss occurs. Thus, hourly urine output (1-2 mL/kg/hr in kids <30 kg) and heart rate are far more sensitive measures of organ perfusion."
+    },
+    {
+      "q": "A 42-year-old utility line worker sustains a high-voltage electrical injury (12,000 V) with a small entry site on his right hand and an exit site on his left foot. On initial evaluation, his right forearm is tense, pale, and pulseless, and his urinary catheter drains dark port-wine urine (myoglobinuria). What two immediate clinical interventions are required for limb and organ salvage?",
+      "options": [
+        "A) Perform immediate surgical fasciotomy of the forearm compartments AND increase IV fluids to maintain urine output at 100-150 mL/hour with sodium bicarbonate for urinary alkalinization",
+        "B) Perform bedside escharotomy down to subcutaneous fat AND restrict IV fluid administration to prevent pulmonary edema",
+        "C) Apply topical silver sulfadiazine ointment AND initiate oral rehydration therapy immediately",
+        "D) Perform urgent above-elbow amputation AND place the patient on emergency hemodialysis without IV fluid boluses"
+      ],
+      "correct": 0,
+      "hint": "High-voltage current causes massive deep muscle necrosis beneath intact skin ('iceberg effect'); deep muscle swelling requires opening muscle fascia, while myoglobinuria requires high urine flow to protect renal tubules.",
+      "explanation": "High-voltage electrical injury causes deep tissue and muscle necrosis (rhabdomyolysis), leading to subfascial compartment syndrome and myoglobinuria. Unlike thermal burns requiring escharotomy (cutting through burned dermal eschar), deep muscle swelling requires a surgical FASCIOTOMY. To prevent myoglobin-induced acute tubular necrosis, IV fluid resuscitation must maintain a higher urine output (100–150 mL/hr in adults or 1.5–2.0 mL/kg/hr) combined with sodium bicarbonate to alkalinize the urine and increase myoglobin solubility."
+    }
+  ]
+}
