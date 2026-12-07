@@ -1848,12 +1848,17 @@
             const entries = Array.isArray(mapData[yr]) ? mapData[yr] : [];
             if (entries.length === 0) return;
 
-            if (!YEAR_SUBJECT_MAP[yr] || YEAR_SUBJECT_MAP[yr].length === 0) {
-              YEAR_SUBJECT_MAP[yr] = entries.map((e) => ({
-                id: e.id,
-                label: e.label || e.title || e.id
-              }));
-            }
+            const existingSubjects = Array.isArray(YEAR_SUBJECT_MAP[yr]) ? YEAR_SUBJECT_MAP[yr] : [];
+            const subjectMap = new Map(existingSubjects.map((s) => [s.id, s]));
+            entries.forEach((e) => {
+              if (e && e.id) {
+                subjectMap.set(e.id, {
+                  id: e.id,
+                  label: e.label || e.title || subjectMap.get(e.id)?.label || e.id
+                });
+              }
+            });
+            YEAR_SUBJECT_MAP[yr] = Array.from(subjectMap.values());
 
             await Promise.all(
               entries.map(async (entry) => {
@@ -1866,14 +1871,18 @@
 
                 for (const filePath of fileList) {
                   try {
-                    const cleanPath = String(filePath).replace(/^\.\//, "");
-                    const fRes = await fetch(`./${cleanPath}`, { cache: "no-store" });
+                    const normalized = String(filePath)
+                      .replace(/^\.?\//, "")
+                      .replace(/^revision\//, "");
+                    const fRes = await fetch(`./revision/${normalized}`, { cache: "no-store" });
                     if (fRes.ok) {
                       const fJson = await fRes.json();
                       if (Array.isArray(fJson)) {
                         topicsCollected.push(...fJson);
                       } else if (fJson && Array.isArray(fJson.topics)) {
                         topicsCollected.push(...fJson.topics);
+                      } else if (fJson && Array.isArray(fJson.questions)) {
+                        topicsCollected.push(fJson);
                       }
                     }
                   } catch (_) {}
