@@ -1,4 +1,4 @@
-const CACHE_NAME = "sixseven-game-v4";
+const CACHE_NAME = "sixseven-game-v5";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const CORE_ASSETS = [
   "./icon-192.png",
   "./icon-512.png",
   "./subjects.json",
+  "./revision/revision_map.json",
   "./surgery.json",
   "./obgy.json",
   "./internal_medicine.json",
@@ -42,12 +43,43 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
+function isFreshFirstRequest(request, url) {
+  return (
+    request.mode === "navigate" ||
+    url.pathname.endsWith(".html") ||
+    url.pathname.endsWith(".json") ||
+    url.pathname.includes("/revision/")
+  );
+}
+
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
 
   // Never intercept cross-origin Firebase/CDN calls
   if (url.origin !== self.location.origin) return;
+
+  if (isFreshFirstRequest(request = event.request, url)) {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(async () => {
+          const cached = await caches.match(request);
+          if (cached) return cached;
+          if (request.mode === "navigate") {
+            return caches.match("./index.html");
+          }
+          return Response.error();
+        })
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(event.request).then((cached) => {
