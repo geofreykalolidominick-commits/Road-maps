@@ -1,0 +1,605 @@
+{
+  "name": "Vascular Disorders",
+  "questions": [
+    {
+      "q": "What is the primary pathological distinction between Arteriosclerosis and Atherosclerosis?",
+      "options": [
+        "A) Arteriosclerosis is a general term for arterial wall thickening/stiffening, whereas Atherosclerosis is a specific form involving intimal lipid and plaque accumulation",
+        "B) Arteriosclerosis affects only veins, whereas atherosclerosis affects only capillaries",
+        "C) Atherosclerosis is caused exclusively by viral infections, whereas arteriosclerosis is congenital",
+        "D) They are completely unrelated conditions affecting different organ systems"
+      ],
+      "correct": 0,
+      "hint": "One is the broader umbrella term for arterial hardening; the other is the lipid-driven subcategory.",
+      "explanation": "Arteriosclerosis refers broadly to the thickening, loss of elasticity, and hardening of arterial walls. Atherosclerosis is a specific type of arteriosclerosis driven by lipid accumulation, cell debris, and fibrous plaque formation within the arterial intima."
+    },
+    {
+      "q": "Which cellular component of the arterial wall forms the innermost lining that maintains vascular tone, smooth blood flow, and acts as the initial site of injury in atherosclerosis?",
+      "options": [
+        "A) Tunica adventitia",
+        "B) Endothelium (endothelial cell layer)",
+        "C) Internal elastic lamina",
+        "D) Vascular smooth muscle cells"
+      ],
+      "correct": 1,
+      "hint": "The single layer of epithelial cells directly facing the circulating blood stream.",
+      "explanation": "Arteries are lined by a delicate single layer of endothelial cells (the endothelium). Endothelial injury caused by hypertension, smoking, or hyperlipidemia triggers the entire atherogenic cascade."
+    },
+    {
+      "q": "What initial step triggers the formation of an atherosclerotic plaque following endothelial damage?",
+      "options": [
+        "A) Ingress of Low-Density Lipoprotein (LDL) cholesterol across the damaged endothelium into the subendothelial arterial wall",
+        "B) Direct bacterial invasion of the tunica media",
+        "C) Massive localized venous thrombosis",
+        "D) Spontaneous rupture of the external elastic lamina"
+      ],
+      "correct": 0,
+      "hint": "Circulating 'bad' cholesterol crosses the breached endothelial barrier.",
+      "explanation": "When the endothelium is damaged, circulating LDL cholesterol enters the vessel wall, where it becomes oxidized. Monocytes/macrophages then migrate in to engulf the lipid, forming foam cells and initiating plaque growth."
+    },
+    {
+      "q": "What cell type engulfs oxidized LDL cholesterol within the subendothelial space to form 'foam cells' in early atherosclerotic lesions?",
+      "options": [
+        "A) Neutrophils",
+        "B) Macrophages (derived from circulating monocytes)",
+        "C) Red blood cells",
+        "D) Basophils"
+      ],
+      "correct": 1,
+      "hint": "Monocytes enter the vascular wall and transform into scavenger immune cells.",
+      "explanation": "Circulating blood monocytes adhere to injured endothelium, migrate into the intima, and differentiate into macrophages. They ingest oxidized LDL via scavenger receptors, transforming into lipid-laden foam cells."
+    },
+    {
+      "q": "Which major cardiovascular disease manifestation results from sudden rupture of an unstable coronary atherosclerotic plaque leading to acute thrombosis?",
+      "options": [
+        "A) Myocardial Infarction (Heart Attack)",
+        "B) Stable Angina Pectoris",
+        "C) Aortic Coarctation",
+        "D) Dry Gangrene of the hand"
+      ],
+      "correct": 0,
+      "hint": "Acute necrosis of cardiac muscle following sudden vessel occlusion.",
+      "explanation": "While stable plaques cause gradual luminal narrowing and predictable exertional angina, acute plaque rupture exposes thrombogenic subendothelial matrix, causing rapid occlusive thrombosis and Myocardial Infarction (MI)."
+    },
+    {
+      "q": "How does a Transient Ischemic Attack (TIA) differ clinically from an Ischemic Stroke in cerebrovascular disease?",
+      "options": [
+        "A) TIA involves temporary arterial blockage with neurological symptoms that resolve completely without permanent brain infarction",
+        "B) TIA causes massive permanent intracranial hemorrhage",
+        "C) TIA affects only the spinal cord, never the brain",
+        "D) TIA lasts for more than 30 days continuous"
+      ],
+      "correct": 0,
+      "hint": "A temporary 'warning' focal neurological deficit without permanent dead brain tissue.",
+      "explanation": "TIAs represent focal neurological deficits caused by transient brain ischemia without permanent tissue infarction (typically resolving within 24 hours), serving as crucial warning signs for impending full stroke."
+    },
+    {
+      "q": "What is the classic clinical symptom of lower extremity Peripheral Artery Disease (PAD) caused by exertional muscle ischemia?",
+      "options": [
+        "A) Intermittent Claudication (pain in calf/thigh/buttock muscles during walking that is relieved by rest)",
+        "B) Continuous burning pain at rest that worsens with leg elevation",
+        "C) Painless leg swelling and hyperpigmentation",
+        "D) Sudden severe chest pain radiating to the back"
+      ],
+      "correct": 0,
+      "hint": "Muscle aching induced by exercise when oxygen demand exceeds arterial supply.",
+      "explanation": "Intermittent claudication is the hallmark symptom of moderate PAD. Arterial narrowings restrict the required surge in blood flow during walking, causing ischemic muscle pain that resolves after a brief period of rest."
+    },
+    {
+      "q": "Which lifestyle modification and medical therapy combination is proven to slow the progression of atherosclerosis and lower heart attack and stroke risks?",
+      "options": [
+        "A) Smoking cessation, healthy low-fat diet, regular exercise, plus antihypertensive and lipid-lowering (statin) medications",
+        "B) High-fat diet, sedentary rest, and high-dose vitamin C monotherapy",
+        "C) High-dose oral corticosteroids and complete fluid restriction",
+        "D) Intravenous antibiotics for 6 months"
+      ],
+      "correct": 0,
+      "hint": "Modifying major cardiovascular risk factors (smoking, lipids, BP, inactivity).",
+      "explanation": "Atherosclerosis management centers on aggressive risk factor control: stopping smoking, eating a healthy diet, exercising, and taking medications for hypertension and hyperlipidemia (e.g., statins)."
+    },
+    {
+      "q": "What surgical procedure involves harvesting a healthy blood vessel (e.g., saphenous vein or internal mammary artery) to route blood flow around a severely occluded arterial segment?",
+      "options": [
+        "A) Coronary / Peripheral Artery Bypass Grafting (CABG / Bypass surgery)",
+        "B) Endarterectomy without grafting",
+        "C) Chemical Sclerotherapy",
+        "D) Open Disarticulation"
+      ],
+      "correct": 0,
+      "hint": "Creating a conduit or detour around the site of blockage.",
+      "explanation": "Bypass surgery uses a healthy donor vessel (such as the great saphenous vein or internal thoracic artery) to construct a detour around a segment of artery blocked by advanced atherosclerotic plaque."
+    },
+    {
+      "q": "How is Gangrene defined pathologically?",
+      "options": [
+        "A) Necrosis of body tissue accompanied by putrefaction resulting from critical loss of blood supply",
+        "B) Acute sterile hyperplastic tissue growth",
+        "C) Benign fat deposition in subcutaneous tissue",
+        "D) Reversible hypertrophy of vascular smooth muscle"
+      ],
+      "correct": 0,
+      "hint": "Tissue death due to ischemia, often followed by bacterial decay.",
+      "explanation": "Gangrene is defined as tissue necrosis (cell death) resulting from inadequate blood supply (ischemia), which often undergoes secondary bacterial putrefaction."
+    },
+    {
+      "q": "Which form of gangrene is characterized by dark brown/black, shriveled, mummified tissue without active bacterial infection, typically seen in diabetic peripheral arterial disease?",
+      "options": [
+        "A) Dry Gangrene",
+        "B) Wet Gangrene",
+        "C) Gas Gangrene",
+        "D) Internal Gangrene"
+      ],
+      "correct": 0,
+      "hint": "Ischemic tissue dries out and turns black with a clear line of demarcation, lacking active purulent infection.",
+      "explanation": "Dry gangrene occurs from gradual arterial occlusion in distal extremities (hands/feet). The tissue becomes cold, dry, shriveled, and dark brown/black with a sharp line of demarcation between living and dead tissue, usually without bacterial infection."
+    },
+    {
+      "q": "How does Wet Gangrene differ fundamental from Dry Gangrene in its pathophysiology and clinical urgency?",
+      "options": [
+        "A) Wet gangrene involves active bacterial infection, severe tissue edema/blistering, rapid tissue destruction, and high risk of life-threatening sepsis requiring emergency surgical intervention",
+        "B) Wet gangrene is completely painless and never requires surgery",
+        "C) Wet gangrene affects only bone tissue",
+        "D) Wet gangrene develops exclusively in frozen tissues"
+      ],
+      "correct": 0,
+      "hint": "Infection + impaired venous drainage leads to swollen, purulent, rapidly spreading necrosis.",
+      "explanation": "Wet gangrene occurs when necrotic ischemic tissue becomes superinfected by bacteria. Occluded venous drainage leads to fluid accumulation, swelling, malodorous purulent discharge, and rapid spread toward systemic sepsis, making it a surgical emergency."
+    },
+    {
+      "q": "Which organism is the classic primary cause of Gas Gangrene (clostridial myonecrosis), producing destructive toxins and gas within infected muscle and soft tissue planes?",
+      "options": [
+        "A) Clostridium perfringens",
+        "B) Streptococcus pyogenes",
+        "C) Staphylococcus epidermidis",
+        "D) Escherichia coli"
+      ],
+      "correct": 0,
+      "hint": "An anaerobic spore-forming Gram-positive rod.",
+      "explanation": "Gas gangrene is a life-threatening form of wet gangrene caused by anaerobic Clostridium species (predominantly Clostridium perfringens). The bacteria release alpha-toxins that destroy cell membranes and ferment tissue sugars into gas."
+    },
+    {
+      "q": "What characteristic physical examination finding is elicited when light pressure is applied over skin affected by Gas Gangrene?",
+      "options": [
+        "A) Soft tissue crepitus (crackling noise/sensation caused by trapped subcutaneous gas)",
+        "B) Stony dullness",
+        "C) Brawny hyperpigmentation with zero swelling",
+        "D) Pulsatile thrill"
+      ],
+      "correct": 0,
+      "hint": "Gas bubbles in tissue planes crackle under fingertips.",
+      "explanation": "Gas produced by clostridial metabolism accumulates in muscle and subcutaneous fat, producing soft tissue crepitus—a distinct crackling sound and sensation on palpation."
+    },
+    {
+      "q": "Without rapid surgical debridement and antibiotic therapy, within what timeframe can untreated Gas Gangrene progress to patient death?",
+      "options": [
+        "A) Within 48 hours",
+        "B) 6 months",
+        "C) 1 year",
+        "D) Exactly 30 days"
+      ],
+      "correct": 0,
+      "hint": "Fulminant gas-producing anaerobic infection causes rapid overwhelming toxemia.",
+      "explanation": "Gas gangrene is an extremely aggressive medical and surgical emergency. Toxemia, myonecrosis, and septic shock can progress rapidly, causing death within 48 hours if left untreated."
+    },
+    {
+      "q": "What clinical syndrome can rapidly evolve if bacterial infection and gangrenous tissue toxins enter the systemic blood circulation?",
+      "options": [
+        "A) Systemic Sepsis and Septic Shock",
+        "B) Mild essential hypertension",
+        "C) Acute osteoarthrosis",
+        "D) Primary polycythemia"
+      ],
+      "correct": 0,
+      "hint": "Systemic inflammatory response to circulating infection characterized by severe hypotension.",
+      "explanation": "Bacterial translocation and toxic products from gangrenous tissue entering the bloodstream trigger sepsis, leading to refractory hypotension (septic shock), multi-organ failure, and high mortality."
+    },
+    {
+      "q": "How is a true Amputation defined surgically, in contrast to a Disarticulation?",
+      "options": [
+        "A) Amputation is the removal of a limb or body part through a bone; Disarticulation is removal through a joint",
+        "B) Amputation is removal through a joint; Disarticulation is removal through a bone",
+        "C) Amputation applies only to fingers; Disarticulation applies only to toes",
+        "D) They are completely synonymous terms for muscle biopsy"
+      ],
+      "correct": 0,
+      "hint": "Cutting across a long bone vs transecting through the joint space.",
+      "explanation": "By definition, an amputation is the transection and removal of a body part through a specific bone, whereas a disarticulation removes the part directly through a anatomical joint space without cutting bone."
+    },
+    {
+      "q": "Which medical condition represents the leading cause of non-traumatic lower extremity amputations worldwide?",
+      "options": [
+        "A) Peripheral vascular disease associated with Diabetes Mellitus",
+        "B) Congenital bone dysplasia",
+        "C) Primary bone osteosarcoma",
+        "D) Acute viral neuritis"
+      ],
+      "correct": 0,
+      "hint": "Microvascular and macrovascular disease combined with peripheral neuropathy.",
+      "explanation": "Complications of Diabetes Mellitus—specifically peripheral neuropathy, micro- and macrovascular disease, non-healing ulcers, and secondary osteomyelitis—account for over 70% of non-traumatic lower extremity amputations."
+    },
+    {
+      "q": "What anatomical landmark defines an Above-Knee Amputation (AKA or transfemoral amputation)?",
+      "options": [
+        "A) Transection performed through the femur bone",
+        "B) Transection through the tibia and fibula",
+        "C) Removal of the foot at the talonavicular joint",
+        "D) Excision of the metatarsals only"
+      ],
+      "correct": 0,
+      "hint": "Transfemoral level above the knee joint.",
+      "explanation": "An Above-Knee Amputation (AKA or transfemoral amputation) involves dividing the soft tissues and transecting through the femur bone above the knee joint."
+    },
+    {
+      "q": "What anatomical level defines a Below-Knee Amputation (BKA or transtibial amputation)?",
+      "options": [
+        "A) Transection through the tibia and fibula bones below the knee joint",
+        "B) Transection through the femoral neck",
+        "C) Removal of the calcaneus bone only",
+        "D) Excision of the patella exclusively"
+      ],
+      "correct": 0,
+      "hint": "Transtibial level preserving the native knee joint.",
+      "explanation": "A Below-Knee Amputation (BKA or transtibial amputation) cuts through the tibia and fibula below the knee joint, preserving the knee joint to allow superior prosthetic rehabilitation."
+    },
+    {
+      "q": "What surgical procedure defines a Syme Amputation of the lower extremity?",
+      "options": [
+        "A) Ankle disarticulation with removal of the malleoli and attachment of the heel fat pad over the distal tibia",
+        "B) Amputation through the mid-shaft of the femur",
+        "C) Removal of the 1st toe ray only",
+        "D) Transmetatarsal amputation across all 5 metatarsal necks"
+      ],
+      "correct": 0,
+      "hint": "Ankle disarticulation utilizing the durable plantar heel skin flap for weight-bearing.",
+      "explanation": "A Syme amputation is an ankle disarticulation. The tibia and fibula malleoli are trimmed flush, and the durable plantar heel fat pad is preserved and anchored over the end of the tibia to create a end-weight-bearing stump."
+    },
+    {
+      "q": "In midfoot and forefoot amputations, what anatomical boundary separates a Chopart amputation from a Lisfranc amputation?",
+      "options": [
+        "A) Chopart is a transverse midtarsal disarticulation (talonavicular and calcaneocuboid joints); Lisfranc is a tarsometatarsal disarticulation",
+        "B) Chopart is through the femur; Lisfranc is through the tibia",
+        "C) Chopart is disarticulation of the toes; Lisfranc is hip disarticulation",
+        "D) They are identical procedures on different feet"
+      ],
+      "correct": 0,
+      "hint": "Midtarsal joint level vs tarsometatarsal joint level.",
+      "explanation": "Chopart amputation is a midtarsal disarticulation separating the hindfoot (talus/calcaneus) from the forefoot at the talonavicular and calcaneocuboid joints. Lisfranc amputation is a tarsometatarsal disarticulation separating the metatarsals from the cuneiforms/cuboid."
+    },
+    {
+      "q": "What essential mechanical role does the plantar skin flap serve during lower extremity amputation (such as BKA or Syme)?",
+      "options": [
+        "A) Provides durable, specialized, highly vascular skin adapted to withstand pressure and weight-bearing over the bony stump",
+        "B) Accelerates bone marrow growth into the prosthesis",
+        "C) Eliminates the need for post-operative compression bandages",
+        "D) Secretes local antibiotic peptides"
+      ],
+      "correct": 0,
+      "hint": "Plantar skin is anatomically designed for weight bearing.",
+      "explanation": "Plantar skin and its underlying fat pad possess thick specialized keratinized epithelium and connective tissue septa designed to absorb vertical weight-bearing forces, making long posterior/plantar flaps optimal for stump coverage."
+    },
+    {
+      "q": "What underlying vascular defect causes the formation of Varicose Veins in the lower extremities?",
+      "options": [
+        "A) Incompetence or weakness of the one-way venous valves resulting in retrograde venous blood pooling and elevated venous pressure",
+        "B) Complete calcification of the femoral artery",
+        "C) Spasm of the precapillary sphincters",
+        "D) Absence of deep muscle fascia in the leg"
+      ],
+      "correct": 0,
+      "hint": "Failure of venous valves allows blood to flow backward and pool under gravity.",
+      "explanation": "Varicose veins occur when one-way venous valves become incompetent or damaged. Gravity causes venous blood to pool backward (venous reflux), raising hydrostatic pressure and causing superficial veins to become dilated, tortuous, and elongated."
+    },
+    {
+      "q": "Where are Varicose Veins most commonly located in the human body?",
+      "options": [
+        "A) Superficial veins of the lower extremities (legs and ankles)",
+        "B) Deep veins of the upper arm",
+        "C) Subclavian artery branches",
+        "D) Pulmonary capillaries"
+      ],
+      "correct": 0,
+      "hint": "Veins subjected to the highest hydrostatic gravitational column of blood.",
+      "explanation": "Because the lower limbs endure the highest hydrostatic column pressure while standing, varicose veins most frequently involve the superficial venous systems (great and small saphenous veins) of the legs and ankles."
+    },
+    {
+      "q": "Which factor is a major recognized risk factor for developing lower extremity Varicose Veins?",
+      "options": [
+        "A) Familial history, increasing age, female sex, pregnancy, obesity, and prolonged standing occupations",
+        "B) High athletic activity in adolescents",
+        "C) Vegan diet",
+        "D) Chronic low blood pressure"
+      ],
+      "correct": 0,
+      "hint": "Heredity, hormonal influences, abdominal pressure, and standing occupations.",
+      "explanation": "Varicose veins strongly run in families. Additional risk factors include female sex, pregnancy (increased circulating volume and pelvic venous compression), obesity, advancing age, and standing for long periods."
+    },
+    {
+      "q": "What classic symptoms do patients with symptomatic Varicose Veins report in their lower legs?",
+      "options": [
+        "A) Leg heaviness, dull aching pain, burning sensation, fatigue, and ankle swelling that worsens after prolonged standing",
+        "B) Sharp resting pain that is relieved by hanging the leg over the bed",
+        "C) Complete loss of motor function in the toes",
+        "D) High fever with localized muscle rigidity"
+      ],
+      "correct": 0,
+      "hint": "Dull ache and heaviness that builds up as venous blood pools during the day.",
+      "explanation": "Venous congestion causes leg heaviness, aching, throbbing, fatigue, and dependent edema. Symptoms worsen after standing or sitting for extended periods and are typically relieved by leg elevation."
+    },
+    {
+      "q": "What skin changes can develop over the lower medial leg in advanced Chronic Venous Insufficiency resulting from severe varicose veins?",
+      "options": [
+        "A) Hyperpigmentation (hemosiderin staining), venous eczema, induration (lipodermatosclerosis), and shallow venous ulceration near the medial malleolus",
+        "B) Pale, shiny, hairless skin with painful black eschars on the toes",
+        "C) Multiple localized subcutaneous calcified nodules",
+        "D) Spontaneous arterial spurting from the nail beds"
+      ],
+      "correct": 0,
+      "hint": "Extravasated red blood cells breakdown into iron pigment, triggering chronic inflammation and stasis ulcers.",
+      "explanation": "Chronic high venous pressure drives red blood cells into the dermis. Hemoglobin breakdown causes brown hemosiderin hyperpigmentation, stasis dermatitis, lipodermatosclerosis (thickened skin), and eventually venous stasis ulcers near the medial malleolus."
+    },
+    {
+      "q": "In evaluating a patient with extensive varicose veins, why is it essential to rule out Deep Vein Thrombosis (DVT)?",
+      "options": [
+        "A) Deep venous occlusion forces blood flow into superficial veins; ablating superficial veins without a patent deep system can cause severe venous gangrene",
+        "B) DVT causes immediate bone fractures",
+        "C) Superficial veins always turn into deep veins over time",
+        "D) DVT is completely asymptomatic in 100% of cases"
+      ],
+      "correct": 0,
+      "hint": "Superficial veins act as critical collateral outflow if the deep veins are blocked.",
+      "explanation": "If the deep venous system is obstructed by DVT, the superficial varicose veins serve as the primary venous return for the limb. Destroying or ligating superficial veins when deep veins are occluded causes severe limb edema or venous gangrene."
+    },
+    {
+      "q": "What conservative management measures are recommended for first-line treatment of mild Varicose Veins and chronic venous stasis?",
+      "options": [
+        "A) Graduated compression stockings, periodic leg elevation above heart level, regular walking exercise, and avoiding prolonged static sitting/standing",
+        "B) Bed rest with leg dependency and tight tourniquets around the thigh",
+        "C) High-dose oral anticoagulants for 2 years",
+        "D) Application of hot mustard plasters"
+      ],
+      "correct": 0,
+      "hint": "External mechanical support + gravity drainage + calf muscle pump activation.",
+      "explanation": "Conservative therapy focuses on counteracting gravity: wearing graduated compression stockings (forces fluid into deep system), elevating legs when resting, and walking to activate the calf muscle pump."
+    },
+    {
+      "q": "What minimally invasive procedure involves injecting a chemical sclerosant solution directly into varicose veins to induce endothelial inflammation, thrombosis, and fibrotic closure?",
+      "options": [
+        "A) Sclerotherapy",
+        "B) Surgical stripping",
+        "C) Bypass grafting",
+        "D) Angioplasty"
+      ],
+      "correct": 0,
+      "hint": "Chemical ablation using irritant liquid or foam.",
+      "explanation": "Sclerotherapy involves injecting a chemical agent (e.g., polidocanol or sodium tetradecyl sulfate) into spider or small varicose veins. The chemical damages the endothelium, causing vein thrombosis, fibrotic collapse, and permanent occlusion."
+    },
+    {
+      "q": "How do modern Endovenous Thermal Ablation techniques (Laser or Radiofrequency) treat incompetent saphenous trunks in varicose vein disease?",
+      "options": [
+        "A) A catheter delivers thermal energy to the internal vein wall, causing collagen contraction, fibrotic closure, and obliteration of the vein lumen",
+        "B) Thermal probes cut the vein into multiple pieces that are removed through open incisions",
+        "C) Thermal energy freezes the vein to -180°C",
+        "D) Thermal ablation dissolves nearby arterial plaques"
+      ],
+      "correct": 0,
+      "hint": "Heat delivered inside the vein cooks and seals the vessel closed.",
+      "explanation": "Endovenous Laser Ablation (EVLA) or Radiofrequency Ablation (RFA) passes a catheter inside the diseased saphenous vein. Thermal energy heats the vein wall, denaturing collagen and sealing the lumen shut without open stripping."
+    },
+    {
+      "q": "What classic surgical procedure involves tying off the saphenofemoral junction and physically pulling out the main diseased great saphenous vein from the leg?",
+      "options": [
+        "A) High Ligation and Saphenous Stripping",
+        "B) Transmetatarsal Amputation",
+        "C) Femoral-Popliteal Bypass",
+        "D) Endarterectomy"
+      ],
+      "correct": 0,
+      "hint": "Formal open ligation of the junction followed by stripping the vein wire out.",
+      "explanation": "High ligation and stripping is the traditional open surgical repair: the great saphenous vein is ligated flush at the saphenofemoral junction (Crossectomy) and the trunk is stripped out using a flexible stripper wire."
+    },
+    {
+      "q": "What physical property of arteries is lost in advanced Atherosclerosis, converting them into rigid, non-compliant vessels ('lead pipe arteries')?",
+      "options": [
+        "A) Elasticity and flexibility of the arterial wall",
+        "B) Ability to carry hemoglobin",
+        "C) Endothelial cell membrane lipid bilayer",
+        "D) Smooth muscle cell nuclei"
+      ],
+      "correct": 0,
+      "hint": "Loss of vascular compliance due to medial calcification and intima fibrosis.",
+      "explanation": "Healthy arteries are compliant and elastic. Chronic atherosclerosis and medial calcification (Mönckeberg sclerosis / 'lead pipe arteries') replace elastic fibers with dense collagen and calcium, making vessels stiff and rigid."
+    },
+    {
+      "q": "Which major risk factor for Atherosclerosis is considered modifiable through dietary and medical interventions?",
+      "options": [
+        "A) Serum Hypercholesterolemia (elevated LDL cholesterol)",
+        "B) Increasing chronological age",
+        "C) Male biological sex",
+        "D) Family genetic inheritance"
+      ],
+      "correct": 0,
+      "hint": "Lipid levels can be lowered with statins and diet, unlike age or genetics.",
+      "explanation": "While age, sex, and genetics are non-modifiable risk factors, elevated serum LDL cholesterol (hypercholesterolemia) is highly modifiable through diet, weight loss, and lipid-lowering drugs (statins)."
+    },
+    {
+      "q": "What vascular bed is affected when atherosclerotic narrowing causes Angina Pectoris?",
+      "options": [
+        "A) Coronary arterial circulation",
+        "B) Carotid arterial circulation",
+        "C) Renal arterial circulation",
+        "D) Mesenteric arterial circulation"
+      ],
+      "correct": 0,
+      "hint": "Arteries supplying blood to the myocardium.",
+      "explanation": "Atherosclerotic stenoses in the coronary arteries impair blood flow to the heart muscle, producing exertional chest pain (angina pectoris) when myocardial oxygen demand rises."
+    },
+    {
+      "q": "What serious condition can develop in a patient with severe Peripheral Artery Disease if minor cutaneous trauma occurs on an ischemic foot?",
+      "options": [
+        "A) Non-healing Ischemic Ulceration or Gangrene",
+        "B) Immediate healing within 24 hours",
+        "C) Rapid formation of varicose veins",
+        "D) Spontaneous muscle hypertrophy"
+      ],
+      "correct": 0,
+      "hint": "Inadequate arterial blood flow prevents wound repair, leading to tissue necrosis.",
+      "explanation": "In severe PAD (critical limb ischemia), baseline blood flow is barely adequate for resting tissue. Any minor wound or pressure sore cannot heal due to lack of oxygen and nutrients, progressing to painful ischemic ulcers and gangrene."
+    },
+    {
+      "q": "How does Endovascular Angioplasty and Stenting expand an atherosclerotic arterial stenosis?",
+      "options": [
+        "A) A balloon catheter is inflated inside the narrowed artery to stretch the lumen and crush plaque, followed by stent deployment to keep the vessel open",
+        "B) The artery is surgically excised and replaced with a plastic tube",
+        "C) Chemical solvents are injected to dissolve the calcium within 5 seconds",
+        "D) A laser burns away the outer adventitia"
+      ],
+      "correct": 0,
+      "hint": "Balloon expansion and metallic mesh stent insertion via a catheter.",
+      "explanation": "Percutaneous transluminal angioplasty (PTA) uses a balloon-tipped catheter to stretch the stenotic vessel lumen and compress atheromatous plaque. A metallic stent is then expanded to maintain luminal patency."
+    },
+    {
+      "q": "What type of gangrene develops when blood supply to an internal abdominal organ (e.g., strangulated small intestine or appendix) is completely cut off?",
+      "options": [
+        "A) Internal Gangrene",
+        "B) Superficial Dry Gangrene",
+        "C) Primary Cutaneous Gangrene",
+        "D) Frostbite"
+      ],
+      "correct": 0,
+      "hint": "Tissue death occurring inside a body cavity.",
+      "explanation": "Internal gangrene affects internal organs (such as the intestine, gallbladder, or appendix) when their blood supply is obstructed (e.g., volvulus, strangulated hernia, or embolus), causing visceral infarction and peritonitis."
+    },
+    {
+      "q": "What distinct color progression is observed in skin affected by Dry Gangrene as it shrivels and dies?",
+      "options": [
+        "A) Progresses from brown to purplish-blue to dark black",
+        "B) Progresses from bright green to yellow to stark white",
+        "C) Remains normal skin color throughout",
+        "D) Turns bright neon red permanently"
+      ],
+      "correct": 0,
+      "hint": "Hemoglobin breakdown turns dry ischemic skin dark black.",
+      "explanation": "As tissue dries out and hemoglobin breaks down without active blood flow, skin color converts from initial pallor/duskiness to purplish-blue, dark brown, and finally dry, shriveled black."
+    },
+    {
+      "q": "Why is Wet Gangrene considered an IMMEDIATE life-threatening medical emergency compared to simple Dry Gangrene?",
+      "options": [
+        "A) Rapid bacterial proliferation and toxin release in wet gangrene leads to overwhelming systemic sepsis, shock, and organ failure",
+        "B) Wet gangrene causes immediate blindness in all cases",
+        "C) Wet gangrene spreads instantly to the opposite lung",
+        "D) Dry gangrene is always fatal within 1 hour"
+      ],
+      "correct": 0,
+      "hint": "Bacterial sepsis and septic shock.",
+      "explanation": "Wet gangrene combines tissue necrosis with active bacterial infection. Bacteria and liquefactive toxins enter the venous and lymphatic circulation, causing fulminant septic shock and death unless urgently debrided."
+    },
+    {
+      "q": "In surgical management of gangrene, what primary objective does Debridement achieve?",
+      "options": [
+        "A) Surgical excision of all non-viable, necrotic, infected tissue to halt infection spread and promote healing of healthy surrounding tissue",
+        "B) Sterilization of the skin surface with thermal cauterization only",
+        "C) Permanent closure of all local arteries",
+        "D) Immediate lengthening of the limb"
+      ],
+      "correct": 0,
+      "hint": "Removal of dead tissue (source control).",
+      "explanation": "Debridement is the mechanical or surgical removal of devitalized, necrotic, and infected tissue. Removing dead tissue eliminates the bacterial culture medium, halting infection and allowing healthy bleeding margins to heal."
+    },
+    {
+      "q": "When is Amputation indicated as the definitive surgical treatment for limb gangrene?",
+      "options": [
+        "A) When tissue necrosis is extensive, infection is uncontrollable/life-threatening, or the limb is non-viable and non-reconstructable",
+        "B) Whenever a patient develops a minor superficial callus",
+        "C) As a routine preventive measure in all diabetic patients at age 50",
+        "D) Only if blood pressure is completely normal"
+      ],
+      "correct": 0,
+      "hint": "Irreversible extensive loss of viability or life-threatening sepsis.",
+      "explanation": "Amputation is indicated when tissue necrosis is extensive, revascularization is impossible, or life-threatening sepsis threatens patient survival ('life over limb')."
+    },
+    {
+      "q": "What term describes the complete surgical removal of a body part directly through a joint space without cutting through bone?",
+      "options": [
+        "A) Disarticulation",
+        "B) Amputation",
+        "C) Osteotomy",
+        "D) Endarterectomy"
+      ],
+      "correct": 0,
+      "hint": "Separating the joint capsule and ligaments.",
+      "explanation": "Disarticulation is the surgical separation and removal of a limb segment through a joint space (e.g., knee disarticulation, hip disarticulation, ankle disarticulation)."
+    },
+    {
+      "q": "What level of amputation is performed through the femur bone in the thigh?",
+      "options": [
+        "A) Above-Knee Amputation (AKA / Transfemoral)",
+        "B) Below-Knee Amputation (BKA / Transtibial)",
+        "C) Syme Amputation",
+        "D) Transmetatarsal Amputation"
+      ],
+      "correct": 0,
+      "hint": "Transfemoral level.",
+      "explanation": "An Above-Knee Amputation (AKA or transfemoral) transects through the femur bone, indicated when knee preservation is impossible due to extensive necrosis or poor lower leg perfusion."
+    },
+    {
+      "q": "What level of amputation transects through the tibia and fibula bones in the lower leg?",
+      "options": [
+        "A) Below-Knee Amputation (BKA / Transtibial)",
+        "B) Above-Knee Amputation (AKA / Transfemoral)",
+        "C) Hip Disarticulation",
+        "D) Chopart Amputation"
+      ],
+      "correct": 0,
+      "hint": "Transtibial level preserving the native knee.",
+      "explanation": "A Below-Knee Amputation (BKA or transtibial) transects through the tibia and fibula, preserving the knee joint for significantly better mobility and lower energy expenditure during prosthetic rehabilitation."
+    },
+    {
+      "q": "What type of foot amputation separates all five metatarsal bones near their mid-shafts, preserving the ankle and heel?",
+      "options": [
+        "A) Transmetatarsal Amputation (TMA)",
+        "B) Syme Amputation",
+        "C) Above-Knee Amputation",
+        "D) Chopart Amputation"
+      ],
+      "correct": 0,
+      "hint": "Transecting across the mid-metatarsal shafts.",
+      "explanation": "A Transmetatarsal Amputation (TMA) cuts across the shafts of all five metatarsal bones, preserving the tarsal joints, ankle, heel, and calf muscles for near-normal end-bearing ambulation."
+    },
+    {
+      "q": "How does elevation of the affected lower extremity help relieve mild symptoms in Varicose Veins?",
+      "options": [
+        "A) Uses gravity to assist venous blood return toward the heart, reducing lower leg hydrostatic pressure and edema",
+        "B) Increases arterial blood pressure in the feet",
+        "C) Permanently repairs destroyed venous valves",
+        "D) Dissolves local blood clots automatically"
+      ],
+      "correct": 0,
+      "hint": "Gravity assists blood flow toward the heart.",
+      "explanation": "Elevating the legs above heart level allows gravity to drain pooled blood out of dilated superficial veins, immediately lowering local hydrostatic pressure and reducing aching, heaviness, and ankle swelling."
+    },
+    {
+      "q": "Which thermal ablation method uses a flexible radiofrequency catheter inserted into a varicose vein to deliver heat and seal the vessel?",
+      "options": [
+        "A) Radiofrequency Ablation (RFA)",
+        "B) Cryotherapy",
+        "C) Open Crossectomy",
+        "D) Direct Sclerotherapy"
+      ],
+      "correct": 0,
+      "hint": "Uses radiofrequency electrical energy to generate thermal closing of the vein.",
+      "explanation": "Radiofrequency Ablation (RFA) uses high-frequency electrical energy transmitted via an endovenous catheter to heat the vein wall to ~120°C, causing collagen contraction and complete lumen occlusion."
+    },
+    {
+      "q": "In summary, what fundamental pathological triad connects Atherosclerosis, Gangrene, and Amputation in surgical vascular practice?",
+      "options": [
+        "A) Atherosclerosis causes arterial stenosis/occlusion, leading to tissue ischemia and Gangrene, which frequently mandates surgical Amputation when non-viable",
+        "B) Gangrene causes Atherosclerosis, which then turns into Varicose Veins",
+        "C) Amputation is performed first to prevent Atherosclerosis from developing",
+        "D) Varicose veins cause arterial calcification and Gas Gangrene"
+      ],
+      "correct": 0,
+      "hint": "Progression from chronic arterial blockage to tissue death and eventual limb loss.",
+      "explanation": "Atherosclerosis causes progressive arterial narrowing and ischemia. Uncorrected critical ischemia leads to tissue death (Gangrene), which ultimately requires surgical Amputation when tissue is non-salvageable or life-threateningly infected."
+    }
+  ]
+}
