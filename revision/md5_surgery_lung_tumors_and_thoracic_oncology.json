@@ -1,0 +1,605 @@
+{
+  "name": "Lung Tumors & Thoracic Oncology",
+  "questions": [
+    {
+      "q": "According to global cancer statistics presented in thoracic surgical oncology, approximately how many deaths are attributed to lung cancer worldwide each year?",
+      "options": [
+        "A) 1.6 million deaths",
+        "B) 500,000 deaths",
+        "C) 10 million deaths",
+        "D) 100,000 deaths"
+      ],
+      "correct": 0,
+      "hint": "Lung cancer remains the leading cause of cancer-related mortality globally.",
+      "explanation": "Worldwide, lung cancer is estimated to cause approximately 1.6 million deaths annually, making it the leading cause of cancer deaths in adults."
+    },
+    {
+      "q": "What proportion of lung cancer patients present with advanced-stage (Stage III or IV) disease at the time of initial clinical presentation?",
+      "options": [
+        "A) Less than 10%",
+        "B) Approximately 90%",
+        "C) Exactly 25%",
+        "D) 50%"
+      ],
+      "correct": 1,
+      "hint": "Insidious early growth means the vast majority of patients present late.",
+      "explanation": "Because early-stage lung tumors are largely asymptomatic, up to 90% of patients present with advanced disease at initial presentation."
+    },
+    {
+      "q": "According to the 2021 WHO classification of lung tumors, which histological subtype is categorized under Non-Small Cell Lung Cancer (NSCLC)?",
+      "options": [
+        "A) High-grade bronchial carcinoid",
+        "B) Small cell carcinoma",
+        "C) Adenocarcinoma",
+        "D) Primary pulmonary lymphoma"
+      ],
+      "correct": 2,
+      "hint": "The most common NSCLC histology, especially in non-smokers and females.",
+      "explanation": "WHO classifies primary lung carcinomas into Non-Small Cell (Adenocarcinoma, Squamous Cell, Large Cell, Adenosquamous, Sarcomatoid) and Small Cell Carcinoma."
+    },
+    {
+      "q": "What is the single leading environmental risk factor responsible for approximately 80% to 90% of all lung cancer deaths?",
+      "options": [
+        "A) Dietary beta-carotene",
+        "B) Radon gas exposure",
+        "C) Asbestos exposure",
+        "D) Cigarette smoking"
+      ],
+      "correct": 3,
+      "hint": "Cigarette smoking increases lung cancer risk 20-fold.",
+      "explanation": "Cigarette smoking is the leading risk factor, responsible for roughly 80% to 90% of lung cancer deaths and increasing risk by 20 times."
+    },
+    {
+      "q": "What odorless, colorless radioactive gas found in soil and rock represents the SECOND leading cause of lung cancer overall (and the leading cause in non-smokers)?",
+      "options": [
+        "A) Radon gas",
+        "B) Methane",
+        "C) Carbon monoxide",
+        "D) Nitrogen dioxide"
+      ],
+      "correct": 0,
+      "hint": "A radioactive decay product of natural uranium in soil.",
+      "explanation": "Radon gas is a colorless, odorless gas produced by natural radioactive decay of uranium in soil and rock. It is the second leading cause of lung cancer overall."
+    },
+    {
+      "q": "Exposure to which industrial building chemical acts synergistically with cigarette smoking to drastically multiply the risk of developing lung cancer (and malignant mesothelioma)?",
+      "options": [
+        "A) Silica dust",
+        "B) Asbestos fibers",
+        "C) Lead paint",
+        "D) Benzene"
+      ],
+      "correct": 1,
+      "hint": "Inhaled mineral fibers that cause pleural plaque formation and parenchymal fibrosis.",
+      "explanation": "Asbestos exposure is a major occupational hazard that acts synergistically with tobacco smoke to significantly elevate the risk of bronchogenic carcinoma and mesothelioma."
+    },
+    {
+      "q": "Which dietary supplement, when taken by active heavy smokers, was paradoxically shown in clinical trials to INCREASE the risk of developing lung cancer?",
+      "options": [
+        "A) Calcium carbonate",
+        "B) Vitamin C",
+        "C) High-dose Beta-carotene supplements",
+        "D) Omega-3 fatty acids"
+      ],
+      "correct": 2,
+      "hint": "An antioxidant provitamin A precursor that proved harmful in heavy smokers.",
+      "explanation": "Large clinical trials (e.g., CARET trial) demonstrated that high-dose beta-carotene supplementation in active smokers increased rather than decreased lung cancer incidence."
+    },
+    {
+      "q": "What primary organs are the most common sources of SECONDARY (metastatic) tumors spreading to the lungs via the bloodstream?",
+      "options": [
+        "A) Prostate gland only",
+        "B) Thyroid gland exclusively",
+        "C) Glioblastoma multiforme",
+        "D) Colon, Breast, Kidney (Renal Cell), and Sarcomas"
+      ],
+      "correct": 3,
+      "hint": "Vascular venous drainage from these organs traps malignant emboli in pulmonary capillaries.",
+      "explanation": "Secondary (metastatic) lung lesions commonly originate from primary carcinomas of the colon, breast, kidney (renal cell carcinoma), or bone/soft tissue sarcomas."
+    },
+    {
+      "q": "What anatomical boundary separates the upper lobe from the lower lobe in the LEFT lung?",
+      "options": [
+        "A) Oblique fissure",
+        "B) Horizontal fissure",
+        "C) Transverse fissure",
+        "D) Ligamentum arteriosum"
+      ],
+      "correct": 0,
+      "hint": "The left lung has two lobes separated by a single major fissure.",
+      "explanation": "The left lung contains two lobes (superior and inferior) separated by a single Oblique fissure. (The right lung has both oblique and horizontal fissures)."
+    },
+    {
+      "q": "Which anatomical structure is present exclusively in the RIGHT lung, dividing the upper lobe from the middle lobe?",
+      "options": [
+        "A) Lingula",
+        "B) Horizontal fissure",
+        "C) Cardiac notch",
+        "D) Subclavian groove"
+      ],
+      "correct": 1,
+      "hint": "Runs horizontally at approximately the level of the 4th costal cartilage.",
+      "explanation": "The right lung possesses three lobes (superior, middle, inferior) separated by the Horizontal fissure (between superior and middle lobes) and the Oblique fissure."
+    },
+    {
+      "q": "What anatomical structure of the left upper lobe serves as the embryological and functional equivalent of the right lung's middle lobe?",
+      "options": [
+        "A) Superior segment of lower lobe",
+        "B) Cardiac notch",
+        "C) Lingula (superior and inferior lingular segments)",
+        "D) Apex"
+      ],
+      "correct": 2,
+      "hint": "A tongue-like projection of the left upper lobe lying anteriorly over the heart.",
+      "explanation": "The lingula is an anatomical projection of the left upper lobe (comprising superior and inferior lingular segments) that corresponds embryologically to the right middle lobe."
+    },
+    {
+      "q": "In the TNM 9th Edition classification of lung cancer, how is a primary tumor categorized if its maximum diameter is 1 cm or less (<= 1 cm)?",
+      "options": [
+        "A) T2a",
+        "B) T1b",
+        "C) T1c",
+        "D) T1a"
+      ],
+      "correct": 3,
+      "hint": "The smallest subgroup of T1 tumors.",
+      "explanation": "Under the proposed 9th edition TNM classification: T1a <= 1 cm; T1b > 1 cm to <= 2 cm; T1c > 2 cm to <= 3 cm."
+    },
+    {
+      "q": "Under TNM 9th Edition staging, what T category applies to a primary lung tumor measuring between >2 cm and <= 3 cm in greatest dimension?",
+      "options": [
+        "A) T1c",
+        "B) T1a",
+        "C) T2a",
+        "D) T3"
+      ],
+      "correct": 0,
+      "hint": "Upper size limit for T1 before crossing into T2 at >3 cm.",
+      "explanation": "T1c is defined as a solitary tumor measuring greater than 2 cm but less than or equal to 3 cm in greatest dimension."
+    },
+    {
+      "q": "Under TNM 9th Edition staging, a lung tumor measuring >3 cm but <= 4 cm is classified as which T descriptor?",
+      "options": [
+        "A) T2b",
+        "B) T2a",
+        "C) T1c",
+        "D) T3"
+      ],
+      "correct": 1,
+      "hint": "First subgroup of T2 tumors.",
+      "explanation": "T2a is defined as a tumor > 3 cm to <= 4 cm. T2b is defined as > 4 cm to <= 5 cm."
+    },
+    {
+      "q": "What primary tumor size range defines a T3 lung cancer lesion under the 9th Edition TNM staging system?",
+      "options": [
+        "A) > 3 cm to <= 5 cm",
+        "B) > 7 cm",
+        "C) > 5 cm to <= 7 cm",
+        "D) < 2 cm"
+      ],
+      "correct": 2,
+      "hint": "Size threshold between 5 cm and 7 cm.",
+      "explanation": "T3 is defined as a tumor measuring greater than 5 cm but less than or equal to 7 cm in greatest dimension (or invasion of chest wall/phrenic nerve/separate tumor nodule in the same lobe)."
+    },
+    {
+      "q": "A lung cancer tumor that exceeds 7 cm (> 7 cm) in maximum diameter is automatically categorized as which T stage?",
+      "options": [
+        "A) T3",
+        "B) T2b",
+        "C) T1c",
+        "D) T4"
+      ],
+      "correct": 3,
+      "hint": "The largest T-size category.",
+      "explanation": "Tumors > 7 cm in maximum diameter are classified as T4 based on size alone (or invasion of mediastinum, heart, great vessels, trachea, esophagus, or vertebra)."
+    },
+    {
+      "q": "In lung cancer N-staging, how is nodal spread designated if metastasis is present in IPSILATERAL peribronchial or IPSILATERAL hilar lymph nodes (Station 10 to 14)?",
+      "options": [
+        "A) N1",
+        "B) N2",
+        "C) N3",
+        "D) N0"
+      ],
+      "correct": 0,
+      "hint": "First level of regional lymph node involvement within the lung hilum.",
+      "explanation": "N1 represents metastasis in ipsilateral peribronchial and/or ipsilateral hilar lymph nodes and intrapulmonary nodes (Stations 10-14)."
+    },
+    {
+      "q": "Metastasis to IPSILATERAL mediastinal or subcarinal lymph nodes (Stations 1 to 9) is classified as which N stage?",
+      "options": [
+        "A) N1",
+        "B) N2",
+        "C) N3",
+        "D) N0"
+      ],
+      "correct": 1,
+      "hint": "Mediastinal nodes on the SAME side as the primary lung tumor.",
+      "explanation": "N2 represents metastasis in ipsilateral mediastinal and/or subcarinal lymph nodes (Stations 1-9)."
+    },
+    {
+      "q": "Metastasis to CONTRALATERAL mediastinal or CONTRALATERAL hilar lymph nodes, or any supraclavicular lymph nodes, is classified as which N stage?",
+      "options": [
+        "A) N2",
+        "B) N1",
+        "C) N3",
+        "D) N0"
+      ],
+      "correct": 2,
+      "hint": "Crossed-over mediastinal or neck supraclavicular nodal spread that precludes primary curative surgical resection.",
+      "explanation": "N3 indicates metastasis in contralateral mediastinal, contralateral hilar, or scalene/supraclavicular lymph nodes on either side."
+    },
+    {
+      "q": "In M-staging for lung cancer, how is a case classified if malignant pleural or pericardial effusion, or separate tumor nodules in the CONTRALATERAL lung lobe, are identified?",
+      "options": [
+        "A) M1b",
+        "B) M1c1",
+        "C) M1c2",
+        "D) M1a"
+      ],
+      "correct": 3,
+      "hint": "Intrathoracic distant spread within the pleural or contralateral lung space.",
+      "explanation": "M1a represents intrathoracic distant spread: separate tumor nodule(s) in a contralateral lobe, or pleural/pericardial nodules, or malignant pleural/pericardial effusion."
+    },
+    {
+      "q": "How is a single extra-thoracic distant metastasis (e.g., a single isolated brain or adrenal gland lesion) classified under M-staging?",
+      "options": [
+        "A) M1b",
+        "B) M1a",
+        "C) M1c1",
+        "D) M1c2"
+      ],
+      "correct": 0,
+      "hint": "Oligometastatic disease involving a single extra-thoracic organ.",
+      "explanation": "M1b represents a single extra-thoracic metastasis in a single organ (e.g., solitary brain or adrenal metastasis)."
+    },
+    {
+      "q": "What M descriptor is assigned when a patient presents with MULTIPLE extra-thoracic metastases in a SINGLE organ system versus MULTIPLE organ systems?",
+      "options": [
+        "A) M1a vs M1b",
+        "B) M1c1 (single organ system) vs M1c2 (multiple organ systems)",
+        "C) M1b vs M1c1",
+        "D) M2a vs M2b"
+      ],
+      "correct": 1,
+      "hint": "M1c is subdivided into c1 (one organ system) and c2 (multiple organ systems).",
+      "explanation": "M1c1 = multiple extra-thoracic lesions in a single organ system. M1c2 = multiple extra-thoracic lesions in multiple organ systems."
+    },
+    {
+      "q": "Which pulmonary function test (PFT) parameter is the most critical predictor of post-operative respiratory reserve before planning a major lung resection (lobectomy or pneumonectomy)?",
+      "options": [
+        "A) Total Lung Capacity (TLC) alone",
+        "B) Peak Expiratory Flow Rate (PEFR) alone",
+        "C) Forced Expiratory Volume in 1 second (FEV1) and Diffusing Capacity of the Lung for Carbon Monoxide (DLCO)",
+        "D) Oxygen saturation on room air alone"
+      ],
+      "correct": 2,
+      "hint": "Calculates predicted post-operative (ppo) ventilatory and gas exchange function.",
+      "explanation": "Preoperative FEV1 and DLCO (expressed as % predicted) are essential to calculate predicted post-operative (ppoFEV1 and ppoDLCO) values to ensure the patient tolerates lung volume reduction."
+    },
+    {
+      "q": "What predicted post-operative FEV1 (ppoFEV1) or ppoDLCO threshold value (percentage of predicted) indicates high surgical risk, prompting further quantitative exercise testing (e.g., CPET / VO2 max)?",
+      "options": [
+        "A) ppoFEV1 > 80%",
+        "B) ppoFEV1 = 100%",
+        "C) ppoFEV1 > 60%",
+        "D) ppoFEV1 or ppoDLCO < 30% to 40%"
+      ],
+      "correct": 3,
+      "hint": "A low predicted reserve (<30-40%) raises the threat of post-op respiratory failure.",
+      "explanation": "A ppoFEV1 or ppoDLCO <30-40% indicates elevated risk for post-resection mortality and morbidity, requiring formal cardiopulmonary exercise testing (CPET) to measure VO2 max."
+    },
+    {
+      "q": "What surgical procedure is universally accepted as the GOLD STANDARD anatomical resection for localized Non-Small Cell Lung Cancer (Stage I and Stage II)?",
+      "options": [
+        "A) Anatomical Lobectomy with systematic lymph node dissection",
+        "B) Non-anatomical Wedge resection alone",
+        "C) Total Pneumonectomy for all tumors",
+        "D) Pleurectomy"
+      ],
+      "correct": 0,
+      "hint": "Resection of the entire affected anatomical lobe alongside regional hilar and mediastinal lymph nodes.",
+      "explanation": "Anatomical Lobectomy combined with systematic mediastinal lymph node dissection is the gold standard surgical intervention for fit patients with localized stage I and II NSCLC."
+    },
+    {
+      "q": "Under what specific clinical circumstance is a sublobar WEDGE RESECTION indicated for a suspected primary lung tumor?",
+      "options": [
+        "A) Central T4 tumor invading the pulmonary artery",
+        "B) Diagnostic biopsy or small peripheral lesion in a patient with severely compromised pulmonary reserve unable to tolerate lobectomy",
+        "C) N2 mediastinal nodal disease",
+        "D) Routine care for all 10 cm tumors"
+      ],
+      "correct": 1,
+      "hint": "A parenchymal-sparing, non-anatomical excision used when lung function is poor.",
+      "explanation": "Non-anatomical wedge resection is indicated as a diagnostic biopsy or for small peripheral T1a tumors in elderly or compromised patients whose poor baseline PFTs preclude formal lobectomy."
+    },
+    {
+      "q": "What surgical option involves anatomical removal of an individual bronchopulmonary segment (e.g., trisegmentectomy or superior segmentectomy) while preserving remaining lobar tissue?",
+      "options": [
+        "A) Pneumonectomy",
+        "B) Sleeve resection",
+        "C) Segmentectomy",
+        "D) Extended carinal resection"
+      ],
+      "correct": 2,
+      "hint": "Anatomical sublobar resection ligating individual segmental pulmonary artery, vein, and bronchus.",
+      "explanation": "Segmentectomy is an anatomical sublobar resection that isolates and divides the individual segmental bronchus and vessels, preserving adjacent healthy parenchyma in early NSCLC."
+    },
+    {
+      "q": "What radical operation involves surgical excision of an ENTIRE lung (left or right) and when is it required?",
+      "options": [
+        "A) Segmentectomy; required for small peripheral T1a nodules",
+        "B) Wedge resection; required for N3 disease",
+        "C) Sleeve lobectomy; required for pleural effusion",
+        "D) Pneumonectomy; required for central, locally advanced tumors involving the main bronchus or pulmonary artery origin where lobectomy cannot achieve R0 margin"
+      ],
+      "correct": 3,
+      "hint": "Removal of the entire lung when a tumor spans the main hilum.",
+      "explanation": "Pneumonectomy is the complete excision of one entire lung, indicated for large central tumors invading the main bronchus or main pulmonary artery where sleeve lobectomy is technically impossible."
+    },
+    {
+      "q": "What specialized parenchymal-sparing surgical technique avoids pneumonectomy by excising a segment of the main bronchus containing a central tumor and re-anastomosing the distal lobar bronchus to the proximal main airway?",
+      "options": [
+        "A) Sleeve Lobectomy (Bronchoplasty)",
+        "B) Extrapleural pneumonectomy",
+        "C) Wedge resection",
+        "D) Decortication"
+      ],
+      "correct": 0,
+      "hint": "Removes a ring of bronchus like shortening a shirt sleeve to preserve healthy lower lobes.",
+      "explanation": "Sleeve lobectomy resects the involved lobar orifice and a circumferential ring of main bronchus, re-joining the healthy distal bronchus to the trachea/mainstem to spare remaining lung tissue."
+    },
+    {
+      "q": "What surgical approach is the standard open technique for major lung resections, providing broad exposure of the thoracic cavity through the 4th or 5th intercostal space?",
+      "options": [
+        "A) Median sternotomy",
+        "B) Posterolateral thoracotomy",
+        "C) Kocher incision",
+        "D) Pfannenstiel incision"
+      ],
+      "correct": 1,
+      "hint": "Classic thoracic incision curving beneath the scapula.",
+      "explanation": "Posterolateral thoracotomy is the traditional open surgical exposure for complex lung resections, dividing latissimus dorsi and entering the 4th or 5th intercostal space."
+    },
+    {
+      "q": "What minimally invasive surgical technique utilizes video cameras and small port incisions without rib spreading to perform lobectomy and mediastinal lymph node dissection?",
+      "options": [
+        "A) Open posterolateral thoracotomy",
+        "B) Laparoscopy",
+        "C) Video-Assisted Thoracoscopic Surgery (VATS)",
+        "D) Mediastinoscopy"
+      ],
+      "correct": 2,
+      "hint": "Minimally invasive video-guided thoracic surgery.",
+      "explanation": "VATS lobectomy accomplishes full anatomical resection and lymphadenectomy using thoracoscopic instruments through 1 to 3 small chest wall incisions without mechanical rib spreading."
+    },
+    {
+      "q": "What key oncological principle defines an 'R0 resection' in lung cancer surgery?",
+      "options": [
+        "A) Microscopic residual tumor left at the bronchial margin (R1)",
+        "B) Gross macroscopic tumor remaining in the chest (R2)",
+        "C) Resection performed without lymph node sampling",
+        "D) Complete microscopic and macroscopic tumor excision with clear, tumor-free surgical margins"
+      ],
+      "correct": 3,
+      "hint": "Complete surgical removal with no cancer cells at the resection edge.",
+      "explanation": "An R0 resection is defined as complete gross and microscopic tumor removal with histologically negative resection margins (bronchial, vascular, and parenchymal)."
+    },
+    {
+      "q": "What intraoperative finding or technical challenge is a primary reason for converting a minimally invasive VATS lobectomy to an open thoracotomy?",
+      "options": [
+        "A) Dense anthracofibrotic lymph nodes fused to major pulmonary vessels, central vascular invasion, or uncontrollable intraoperative bleeding",
+        "B) Small 1 cm peripheral nodule",
+        "C) Absence of pleural adhesions",
+        "D) Patient age <50 years"
+      ],
+      "correct": 0,
+      "hint": "Vascular injuries or calcified hilar nodes surrounding the pulmonary artery.",
+      "explanation": "Reasons for conversion from VATS to open thoracotomy include severe anthracofibrotic/calcified hilar lymph nodes adhering to pulmonary vessels, vascular tears, or inability to achieve R0 margins."
+    },
+    {
+      "q": "What cardiac arrhythmia is the single most common early postoperative complication following major lung resection (occurring in 15% to 30% of patients)?",
+      "options": [
+        "A) Ventricular Fibrillation",
+        "B) Atrial Fibrillation (AF)",
+        "C) Third-degree AV block",
+        "D) Sinus bradycardia"
+      ],
+      "correct": 1,
+      "hint": "Supraventricular arrhythmia triggered by surgical manipulation, atrial stretch, and autonomic flux.",
+      "explanation": "Postoperative Atrial Fibrillation (POAF) is the most common cardiac complication after thoracic surgery, peaking around post-op day 2-3 and managed with rate control or amiodarone."
+    },
+    {
+      "q": "What life-threatening post-pneumonectomy pulmonary complication presents 1 to 5 days after surgery with progressive dyspnea, hypoxemia, and bilateral pulmonary edema without fluid overload or cardiac failure?",
+      "options": [
+        "A) Acute myocardial infarction",
+        "B) Tension pneumothorax on the operated side",
+        "C) Post-pneumonectomy Pulmonary Edema (ALI / ARDS)",
+        "D) Bronchial asthma exacerbation"
+      ],
+      "correct": 2,
+      "hint": "Non-cardiogenic acute lung injury caused by hyperperfusion of the single remaining lung.",
+      "explanation": "Post-pneumonectomy pulmonary edema is a devastating form of Acute Lung Injury (ALI) triggered by excessive fluid administration and elevated microvascular pressure in the single remaining lung. Mortality exceeds 50%."
+    },
+    {
+      "q": "What serious post-operative airway complication presents with persistent massive air leak in chest drains, subcutaneous emphysema, or lung collapse following lobectomy or pneumonectomy?",
+      "options": [
+        "A) Pulmonary embolism",
+        "B) Atelectasis",
+        "C) Horner syndrome",
+        "D) Bronchopleural Fistula (BPF)"
+      ],
+      "correct": 3,
+      "hint": "A breakdown or dehiscence of the bronchial stump suture line.",
+      "explanation": "Bronchopleural Fistula (BPF) is a pathologic communication between the bronchial stump and the pleural cavity caused by stump necrosis or suture failure, leading to massive continuous air leak and empyema."
+    },
+    {
+      "q": "What physical exam finding or clinical sign is characteristic of a Pancoast (Superior Sulcus) tumor located at the extreme apex of the lung?",
+      "options": [
+        "A) Horner syndrome (ipsilateral ptosis, miosis, anhidrosis) and shoulder/arm pain along the C8-T1 dermatome",
+        "B) Bitemporal hemianopia",
+        "C) Ascites and caput medusae",
+        "D) Bilateral lower limb spasticity"
+      ],
+      "correct": 0,
+      "hint": "Apical tumor invading the stellate sympathetic ganglion and brachial plexus.",
+      "explanation": "Pancoast tumors occur in the apical superior sulcus. Local invasion of the cervical sympathetic chain (stellate ganglion) produces Horner syndrome (ptosis, miosis, anhidrosis), while invasion of the C8-T1 brachial plexus causes shoulder and arm pain."
+    },
+    {
+      "q": "Superior Vena Cava (SVC) syndrome in lung cancer is caused by extrinsic compression or tumor invasion of the SVC. What classic clinical features present on examination?",
+      "options": [
+        "A) Lower extremity edema and ascites only",
+        "B) Facial and neck swelling/edema, distended neck and upper chest veins, facial plethora, and dyspnea",
+        "C) Cold, pulseless left hand",
+        "D) Jaundice and right upper quadrant tenderness"
+      ],
+      "correct": 1,
+      "hint": "Obstruction of venous return from the head, neck, and upper limbs to the right atrium.",
+      "explanation": "SVC syndrome results from SVC obstruction (most commonly by small cell or right upper lobe NSCLC), causing facial/neck edema, dilated collateral veins over the upper chest wall, plethora, and dyspnea."
+    },
+    {
+      "q": "Which paraneoplastic endocrine syndrome is classically associated with SQUAMOUS CELL CARCINOMA of the lung due to ectopic tumor secretion?",
+      "options": [
+        "A) Syndrome of Inappropriate Antidiuretic Hormone (SIADH) causing hyponatremia",
+        "B) Ectopic ACTH secretion causing Cushing syndrome",
+        "C) Parathyroid Hormone-related Peptide (PTHrp) secretion causing Hypercalcemia",
+        "D) Insulin secretion causing hypoglycemia"
+      ],
+      "correct": 2,
+      "hint": "Remember the mnemonic: Squamous = sCa+2 (Calcium).",
+      "explanation": "Squamous cell lung carcinoma is classically associated with paraneoplastic hypercalcemia driven by tumor secretion of PTHrp (Parathyroid Hormone-related Peptide)."
+    },
+    {
+      "q": "Which two paraneoplastic syndromes are classically produced by SMALL CELL LUNG CARCINOMA (SCLC) due to its neuroendocrine origin?",
+      "options": [
+        "A) Hypercalcemia and Hypoglycemia",
+        "B) Hyperthyroidism and Acromegaly",
+        "C) Hyperuricemia and Gout",
+        "D) SIADH (hyponatremia) and Ectopic ACTH (Cushing syndrome)"
+      ],
+      "correct": 3,
+      "hint": "Neuroendocrine tumor secreting vasopressin or adrenocorticotropic hormone.",
+      "explanation": "Small Cell Lung Cancer (SCLC) is a high-grade neuroendocrine tumor that frequently produces SIADH (leading to dilutional hyponatremia) and ectopic ACTH secretion (Cushing syndrome)."
+    },
+    {
+      "q": "What autoantibody-mediated paraneoplastic neurological syndrome associated with Small Cell Lung Cancer presents with proximal muscle weakness that paradoxically IMPROVES with repeated muscle exertion?",
+      "options": [
+        "A) Lambert-Eaton Myasthenic Syndrome (LEMS)",
+        "B) Myasthenia Gravis",
+        "C) Guillain-Barré syndrome",
+        "D) Amyotrophic Lateral Sclerosis"
+      ],
+      "correct": 0,
+      "hint": "Antibodies against presynaptic voltage-gated calcium channels.",
+      "explanation": "Lambert-Eaton Myasthenic Syndrome (LEMS) is caused by autoantibodies against presynaptic voltage-gated calcium channels in SCLC, producing lower limb weakness that improves with repeated muscle contraction."
+    },
+    {
+      "q": "According to official USPSTF and thoracic oncology guidelines, what eligibility criteria define candidates for annual low-dose CT (LDCT) lung cancer screening?",
+      "options": [
+        "A) All adults over 30 years old regardless of smoking",
+        "B) Adults aged 50 to 80 years with a >= 20 pack-year smoking history who currently smoke or quit within the past 15 years",
+        "C) Only non-smokers over 70 years old",
+        "D) Anyone with a positive family history regardless of age"
+      ],
+      "correct": 1,
+      "hint": "Age 50-80 with 20+ pack-years.",
+      "explanation": "Lung cancer screening guidelines recommend annual Low-Dose CT (LDCT) for adults aged 50-80 years who have a 20+ pack-year smoking history and currently smoke or quit within 15 years."
+    },
+    {
+      "q": "What is the expected 5-year overall survival rate for patients diagnosed with Stage I localized Non-Small Cell Lung Cancer following complete surgical resection?",
+      "options": [
+        "A) Less than 5%",
+        "B) Exactly 100%",
+        "C) 60% to 80%",
+        "D) 20% to 30%"
+      ],
+      "correct": 2,
+      "hint": "Early localized stage carries the best long-term cure rates.",
+      "explanation": "Stage I localized NSCLC treated with complete surgical resection yields an encouraging 5-year overall survival rate of 60% to 80%."
+    },
+    {
+      "q": "What is the typical 5-year overall survival rate for Stage III locally advanced lung cancer?",
+      "options": [
+        "A) 80% to 90%",
+        "B) 0%",
+        "C) 50% to 60%",
+        "D) 20% to 30%"
+      ],
+      "correct": 3,
+      "hint": "N2/N3 nodal or T3/T4 invasion reduces 5-year survival to under one-third.",
+      "explanation": "Stage III NSCLC carries a 5-year survival rate of approximately 20% to 30%, reflecting regional nodal involvement or extensive local invasion."
+    },
+    {
+      "q": "What non-invasive imaging modality is most sensitive for staging distant metastases (M-staging) in mediastinal lymph nodes, bone, and liver in lung cancer patients?",
+      "options": [
+        "A) 18F-FDG PET-CT scan",
+        "B) Plain chest radiograph",
+        "C) Barium swallow",
+        "D) Abdominal ultrasound alone"
+      ],
+      "correct": 0,
+      "hint": "Combines metabolic glucose uptake with anatomical CT cross-sections.",
+      "explanation": "18F-FDG PET-CT scan is the most sensitive non-invasive imaging modality for identifying occult nodal and distant metabolic metastases in lung cancer staging."
+    },
+    {
+      "q": "Why is Routine Brain MRI recommended in the preoperative staging workup of clinical Stage II, III, and IV Non-Small Cell Lung Cancer patients even if neurological exam is normal?",
+      "options": [
+        "A) Brain MRI measures pulmonary compliance",
+        "B) Lung cancer has a high propensity for asymptomatic brain metastases that convert treatment from curative surgery to systemic/radiotherapy",
+        "C) Brain MRI is required for local anesthesia administration",
+        "D) Brain MRI predicts post-op cardiac arrhythmias"
+      ],
+      "correct": 1,
+      "hint": "Lung cancer frequently seeds the brain silently.",
+      "explanation": "Asymptomatic brain metastases occur in up to 10-15% of advanced NSCLC patients; detecting them on brain MRI prevents non-beneficial thoracotomy."
+    },
+    {
+      "q": "What invasive staging procedure uses an endoscope fitted with ultrasound to perform real-time transbronchial needle aspiration (TBNA) of mediastinal lymph node stations (Stations 2, 4, 7)?",
+      "options": [
+        "A) Open cervical mediastinoscopy",
+        "B) Diagnostic laparoscopy",
+        "C) Endobronchial Ultrasound-guided Transbronchial Needle Aspiration (EBUS-TBNA)",
+        "D) Percutaneous liver biopsy"
+      ],
+      "correct": 2,
+      "hint": "Minimally invasive ultrasound needle sampling through the bronchial wall.",
+      "explanation": "EBUS-TBNA allows outpatient minimally invasive sampling of mediastinal and hilar lymph node stations under direct ultrasound visualization."
+    },
+    {
+      "q": "What surgical staging procedure involves a small transverse incision above the suprasternal notch to directly visualize and biopsy pretracheal and subcarinal mediastinal lymph nodes?",
+      "options": [
+        "A) Chamberlin procedure (Anterior mediastinotomy)",
+        "B) Video-assisted thoracoscopy",
+        "C) Tracheostomy",
+        "D) Cervical Mediastinoscopy"
+      ],
+      "correct": 3,
+      "hint": "Classic gold-standard surgical approach to the superior mediastinum.",
+      "explanation": "Cervical mediastinoscopy is a surgical staging procedure that enters the pretracheal space above the sternal notch to sample lymph node stations 2, 4, and 7."
+    },
+    {
+      "q": "How does Small Cell Lung Cancer (SCLC) differ fundamentally from Non-Small Cell Lung Cancer (NSCLC) in its primary management approach?",
+      "options": [
+        "A) SCLC is considered a systemic disease early and is primarily treated with Chemoradiotherapy rather than surgery, whereas early NSCLC is treated primarily with Surgical Resection",
+        "B) SCLC is treated exclusively with surgery; NSCLC is never operated on",
+        "C) SCLC requires no treatment",
+        "D) SCLC and NSCLC have identical surgical indications at all stages"
+      ],
+      "correct": 0,
+      "hint": "SCLC disseminates early and responds rapidly to platinum-based chemotherapy and radiation.",
+      "explanation": "Small Cell Lung Cancer grows rapidly and metastasizes early. Except for rare T1-2N0 clinical lesions, SCLC is treated systemically with chemotherapy and radiation rather than primary surgical resection."
+    },
+    {
+      "q": "In a post-thoracotomy patient, what chest tube drainage finding or air leak pattern requires immediate surgical re-exploration?",
+      "options": [
+        "A) Drainage of 20 mL clear serous fluid over 24 hours",
+        "B) Continuous massive bleeding >200 mL/hr for 2-3 consecutive hours or sudden torrential blood loss >1000 mL upon drain insertion",
+        "C) Absence of air bubbles during coughing",
+        "D) Serosanguinous output of 50 mL in 8 hours"
+      ],
+      "correct": 1,
+      "hint": "High-volume active thoracic hemorrhage indicating surgical vessel disruption.",
+      "explanation": "Chest tube blood output >200 mL/hr for 2-4 hours (or immediate >1000-1500 mL) signals active major bleeding, mandating emergency re-thoracotomy."
+    }
+  ]
+}
