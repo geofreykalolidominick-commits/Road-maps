@@ -1,0 +1,605 @@
+{
+  "name": "Hemorrhage & Surgical Bleeding",
+  "questions": [
+    {
+      "q": "What proportion of intraoperative and early postoperative surgical hemorrhage is attributable to technical factors (e.g., inadequate vessel ligation or cautery) rather than underlying coagulopathy?",
+      "options": [
+        "A) 75% to 90%",
+        "B) 10% to 25%",
+        "C) Less than 5%",
+        "D) Exactly 50%"
+      ],
+      "correct": 0,
+      "hint": "The vast majority of operative bleeding stems from surgical technique rather than bleeding disorders.",
+      "explanation": "Approximately 75% to 90% of intraoperative and early postoperative bleeding is caused by technical surgical factors (such as slipped ligatures, missed vessel disruption, or un-cauterized bleeding points) rather than congenital or acquired coagulopathies."
+    },
+    {
+      "q": "How is arterial hemorrhage clinically distinguished from venous and capillary bleeding on physical examination?",
+      "options": [
+        "A) Bright red blood that spurts in a jet rising and falling in sync with the arterial pulse",
+        "B) Dark red or purplish blood with a steady, continuous, non-pulsatile flow",
+        "C) Slow, oozing reddish-pink blood from diffuse tissue surfaces",
+        "D) Dark brown fluid with gas bubbles under low pressure"
+      ],
+      "correct": 0,
+      "hint": "High systemic arterial pressure causes oxygenated blood to pulsate with heart contractions.",
+      "explanation": "Arterial hemorrhage is recognized as bright red (highly oxygenated) blood spurting as a jet that rises and falls synchronously with the arterial pulse."
+    },
+    {
+      "q": "What physical characteristics define venous hemorrhage, and what causes the blood color to darken further during severe ongoing bleeding?",
+      "options": [
+        "A) Dark red blood flowing steadily and copiously, which darkens further due to excessive tissue oxygen desaturation and respiratory depression",
+        "B) Bright red spurting blood under high pressure",
+        "C) Clear yellow fluid oozing from dermal capillaries",
+        "D) Frothy pink sputum flowing from large veins"
+      ],
+      "correct": 0,
+      "hint": "Venous blood is deoxygenated, and severe hypovolemia increases peripheral oxygen extraction.",
+      "explanation": "Venous hemorrhage presents as a dark red, steady, and copious flow. In severe shock or respiratory depression, increased peripheral tissue oxygen extraction and desaturation cause the blood to darken even further."
+    },
+    {
+      "q": "What is the typical presentation of capillary hemorrhage, and in which congenital condition can it become life-threatening if unchecked?",
+      "options": [
+        "A) Bright red, rapid, diffuse oozing; Hemophilia (Factor VIII deficiency)",
+        "B) Dark venous pooling; Von Willebrand disease",
+        "C) High-pressure jet spurting; Hemophilia B",
+        "D) Pulsatile squirts; Factor V Leiden"
+      ],
+      "correct": 0,
+      "hint": "Diffuse oozing from microvessels that fails to clot due to missing intrinsic factor VIII.",
+      "explanation": "Capillary hemorrhage manifests as a bright red, rapid ooze. If it continues for hours, it can cause severe blood loss, particularly in patients with Hemophilia (Factor VIII deficiency) who lack functional intrinsic coagulation."
+    },
+    {
+      "q": "How is Primary Hemorrhage defined chronologically in relation to surgical trauma or injury?",
+      "options": [
+        "A) Bleeding that occurs at the exact time of the initial injury or surgical incision",
+        "B) Bleeding that occurs 7 to 14 days postoperatively due to wound infection",
+        "C) Bleeding that occurs 24 hours after the operation during physical therapy",
+        "D) Recurrent bleeding occurring 1 month after discharge"
+      ],
+      "correct": 0,
+      "hint": "Immediate onset when blood vessels are cut or torn.",
+      "explanation": "Primary hemorrhage occurs immediately at the time of injury or operation as a direct result of transecting or incising blood vessels."
+    },
+    {
+      "q": "Reactionary hemorrhage typically develops within what timeframe post-surgery, and what primary factors trigger it?",
+      "options": [
+        "A) Within 24 hours (usually 4 to 6 hours), caused by a rise in blood pressure, slipping of ligatures, dislodgement of clot, or coughing/vomiting",
+        "B) At 7 to 14 days, caused by bacterial tissue erosion and sloughing",
+        "C) At 30 days, caused by late prosthetic graft infection",
+        "D) Immediately during skin incision before closure"
+      ],
+      "correct": 0,
+      "hint": "Occurs when the patient wakes up, recovers from shock, and experiences elevated venous or arterial pressure.",
+      "explanation": "Reactionary hemorrhage occurs within 24 hours (most commonly 4 to 6 hours) postoperatively. It is triggered as blood pressure recovers from shock, venous filling restores, or coughing/vomiting increases venous pressure, dislodging un-anchored clots or slipping ligatures."
+    },
+    {
+      "q": "Why is reactionary venous hemorrhage particularly dangerous following a thyroidectomy?",
+      "options": [
+        "A) Postoperative coughing, straining, or vomiting raises cervical venous pressure, leading to rapid deep cervical hematoma formation and life-threatening airway compression",
+        "B) It leads to immediate hepatic failure",
+        "C) It causes severe lower limb ischemia",
+        "D) It converts into secondary arterial arterial bleeding within 1 hour"
+      ],
+      "correct": 0,
+      "hint": "Pressure accumulation beneath the deep cervical fascia compresses the trachea.",
+      "explanation": "Venous pressure spikes from coughing or retching after thyroidectomy can cause reactionary venous bleeding into the unyielding deep fascial neck compartment, forming a hematoma that rapidly compresses the trachea and causes airway obstruction."
+    },
+    {
+      "q": "What surgical danger is associated with a penetrating injury to the femoral triangle ('butcher's thigh')?",
+      "options": [
+        "A) Removing a first-aid dressing that appears to have controlled bleeding can unleash sudden, fatal primary or reactionary venous/arterial exsanguination",
+        "B) It causes instant renal artery thrombosis",
+        "C) It always heals spontaneously without surgery",
+        "D) It only damages superficial cutaneous lymphatics"
+      ],
+      "correct": 0,
+      "hint": "Femoral vessel injury inside the groin triangle can re-bleed massive volumes the moment surface tamponade is removed.",
+      "explanation": "Injuries to the femoral triangle ('butcher's thigh') involve major high-flow vessels (femoral artery and vein). Removing a first-aid pressure dressing outside an operating room can disrupt tamponade, resulting in fatal exsanguination."
+    },
+    {
+      "q": "When does Secondary Hemorrhage typically occur, and what is its fundamental pathological cause?",
+      "options": [
+        "A) At 7 to 14 days postoperatively, caused by local tissue infection and septic sloughing of an arterial wall",
+        "B) Within 2 hours of surgery, caused by hypothermia",
+        "C) At 6 weeks, caused by keloid scar formation",
+        "D) Immediately during vessel clamping"
+      ],
+      "correct": 0,
+      "hint": "Infection erodes the vessel wall 1 to 2 weeks after surgery.",
+      "explanation": "Secondary hemorrhage occurs 7 to 14 days after surgery or injury. It is caused by bacterial infection that induces liquefactive necrosis and sloughing of the vessel wall."
+    },
+    {
+      "q": "What characteristic warning sign classically precedes a sudden, life-threatening secondary hemorrhage?",
+      "options": [
+        "A) 'Warning' minor red blood staining on the wound dressing (or minor warning hematemesis) hours or days prior to major rupture",
+        "B) High fever without skin changes",
+        "C) Complete numbness of the operative site",
+        "D) Sudden drop in body temperature to 32°C"
+      ],
+      "correct": 0,
+      "hint": "A small 'herald' or warning bleed appears on the dressing before catastrophic wall rupture.",
+      "explanation": "Secondary hemorrhage is classically heralded by 'warning hemorrhages'—small, bright red blood stains on the dressing or minor herald hematemesis—indicating early vessel wall erosion before major catastrophic rupture occurs."
+    },
+    {
+      "q": "Following which routine general surgical procedure is secondary hemorrhage a well-known, hazardous complication around post-op days 7 to 10?",
+      "options": [
+        "A) Hemorrhoidectomy",
+        "B) Inguinal hernia mesh repair",
+        "C) Laparoscopic cholecystectomy",
+        "D) Thyroid lobectomy"
+      ],
+      "correct": 0,
+      "hint": "Shedding of tissue pedicles in a contaminated bacterial environment causes late anorectal bleeding.",
+      "explanation": "Secondary hemorrhage is a classic complication of anorectal procedures such as hemorrhoidectomy around post-op days 7 to 10 when vascular pedicle ligatures slough off in a contaminated bacterial field."
+    },
+    {
+      "q": "How are Revealed (External) and Concealed (Internal) hemorrhages differentiated?",
+      "options": [
+        "A) Revealed bleeding is directly visible on the surface; concealed bleeding occurs inside body cavities or compartments without external visibility",
+        "B) Revealed bleeding is invisible inside body cavities; concealed bleeding is visible on the skin",
+        "C) Revealed bleeding occurs only in arteries; concealed bleeding occurs only in veins",
+        "D) They are synonymous terms for capillary oozing"
+      ],
+      "correct": 0,
+      "hint": "One is directly visible to the eye; the other hides inside closed anatomical spaces.",
+      "explanation": "Revealed (external) hemorrhage is directly visible (e.g., open wound). Concealed (internal) hemorrhage accumulates invisibly inside body cavities or tissue spaces (e.g., ruptured spleen, retroperitoneum, or fractured femur)."
+    },
+    {
+      "q": "Which clinical scenario illustrates a CONCEALED internal hemorrhage becoming REVEALED externally?",
+      "options": [
+        "A) Bleeding peptic ulcer manifesting as hematemesis or melena",
+        "B) A closed spleen laceration with intact capsule",
+        "C) Intracranial epidural hematoma",
+        "D) Fractured shaft of femur with closed thigh swelling"
+      ],
+      "correct": 0,
+      "hint": "Internal gastrointestinal mucosal bleeding exits through the mouth or anus.",
+      "explanation": "A bleeding peptic ulcer originates internally (concealed), but becomes revealed externally when the patient vomits blood (hematemesis) or passes altered blood per rectum (melena)."
+    },
+    {
+      "q": "Under ATLS criteria, what parameters define Class I Hemorrhagic Shock in an adult (70 kg)?",
+      "options": [
+        "A) Blood loss 1500–2000 mL (30–40% BV), Pulse >120 bpm, Decreased BP, Urine output 5–15 mL/hr",
+        "B) Blood loss <750 mL (<15% BV), Pulse <100 bpm, Normal BP, Normal/Increased pulse pressure, Urine output >30 mL/hr",
+        "C) Blood loss >2000 mL (>40% BV), Pulse >140 bpm, Negligible urine output",
+        "D) Blood loss 750–1500 mL (15–30% BV), Pulse >100 bpm, Decreased pulse pressure"
+      ],
+      "correct": 1,
+      "hint": "Minimal volume loss equivalent to a blood donation, with full physiological compensation.",
+      "explanation": "Class I hemorrhage involves blood loss up to 750 mL (<15% total blood volume). HR is <100 bpm, BP and pulse pressure are normal, RR is 14–20, and urine output is >30 mL/hr."
+    },
+    {
+      "q": "What key physiological change distinguishes Class II Hemorrhagic Shock (750–1500 mL / 15–30% BV) from Class I shock?",
+      "options": [
+        "A) Severe hypotension with systolic BP <60 mmHg",
+        "B) Tachycardia (HR >100 bpm) and a NARROWED (decreased) pulse pressure, though systolic BP remains normal",
+        "C) Complete loss of consciousness and anuria",
+        "D) Bradycardia with HR <50 bpm"
+      ],
+      "correct": 1,
+      "hint": "Sympathetic vasoconstriction elevates diastolic BP, narrowing the gap between systolic and diastolic pressure.",
+      "explanation": "In Class II shock (750–1500 mL loss), compensatory catecholamine release causes arteriolar vasoconstriction, elevating diastolic pressure. This NARROWS the pulse pressure and produces mild tachycardia (HR >100), even though systolic BP remains normal."
+    },
+    {
+      "q": "At what ATLS hemorrhage class (blood loss 1500–2000 mL / 30–40% BV) does overt SYSTOLIC HYPOTENSION first manifest alongside severe tachycardia (HR >120) and oliguria (5–15 mL/hr)?",
+      "options": [
+        "A) Class I",
+        "B) Class III",
+        "C) Class II",
+        "D) Class IV"
+      ],
+      "correct": 1,
+      "hint": "Compensatory mechanisms fail to maintain systolic blood pressure once 30% of blood volume is lost.",
+      "explanation": "Class III hemorrhage (1500–2000 mL / 30–40% loss) represents decompensated shock: compensatory mechanisms can no longer sustain systolic pressure, resulting in overt hypotension, marked tachycardia (HR >120), confusion, and oliguria (5–15 mL/hr)."
+    },
+    {
+      "q": "What clinical features characterize Class IV Hemorrhagic Shock (>2000 mL / >40% BV loss)?",
+      "options": [
+        "A) Pulse rate <100, normal BP, urine output >30 mL/hr",
+        "B) Pulse rate >140 bpm, severe hypotension, narrow pulse pressure, negligible urine output, and lethargic/confused mental status",
+        "C) Pulse rate 100–120, normal pulse pressure, urine output 20–30 mL/hr",
+        "D) Increased pulse pressure and polyuria"
+      ],
+      "correct": 1,
+      "hint": "Profound, immediately life-threatening shock requiring rapid blood product transfusion and operative control.",
+      "explanation": "Class IV shock (>2000 mL / >40% blood loss) is immediately life-threatening: severe tachycardia (HR >140), severe hypotension, barely palpable pulses, negligible urine output, and cold/pale/lethargic state."
+    },
+    {
+      "q": "What is the primary objective of local hemostasis in surgical practice?",
+      "options": [
+        "A) To promote systemic hypercoagulability throughout the vascular tree",
+        "B) To interrupt or prevent the flow of blood from a disrupted vessel by mechanical, thermal, or chemical means",
+        "C) To increase systemic venous pressure to match arterial pressure",
+        "D) To dissolve fibrin clots rapidly at the incision site"
+      ],
+      "correct": 1,
+      "hint": "Stops local blood egress at the specific transected or incised vessel wall defect.",
+      "explanation": "The fundamental goal of local hemostasis is to prevent or halt blood flow from a disrupted vessel wall defect, accomplished by mechanical, thermal, or chemical methods."
+    },
+    {
+      "q": "What classic intraoperative vascular maneuver utilizes mechanical digital/clamp pressure across the hepatoduodenal ligament to control hepatic hemorrhage?",
+      "options": [
+        "A) Kocher maneuver",
+        "B) Pringle maneuver",
+        "C) Mattox maneuver",
+        "D) Cattell-Braasch maneuver"
+      ],
+      "correct": 1,
+      "hint": "Clamping the portal vein and hepatic artery in the free edge of the lesser omentum.",
+      "explanation": "The Pringle maneuver compresses the inflow vessels (hepatic artery and portal vein) within the hepatoduodenal ligament to temporarily halt bleeding from the liver parenchyma or cystic artery."
+    },
+    {
+      "q": "What major anatomical advantage does direct digital pressure offer over hemostatic clamps when controlling active arterial bleeding?",
+      "options": [
+        "A) Clamps produce permanent chemical sterilization",
+        "B) Digital pressure is less traumatic to the delicate intima of blood vessels than mechanical clamps",
+        "C) Digital pressure can be maintained indefinitely without assistance",
+        "D) Clamps accelerate local endothelial regrowth"
+      ],
+      "correct": 1,
+      "hint": "Fingertip pressure avoids crushing the internal vascular endothelial lining.",
+      "explanation": "Direct digital pressure is effective and far less traumatic to the vessel wall than clamps, which cause localized intimal damage and subsequent risk of thrombosis."
+    },
+    {
+      "q": "Why is a transfixion suture (suture-ligature) specifically indicated for securing large, high-pressure pulsating arteries rather than a simple tie?",
+      "options": [
+        "A) Transfixion sutures dissolve within 2 minutes",
+        "B) Transfixion passes through the vessel wall tissue to prevent the knot from slipping off due to arterial pulsation and longitudinal movement",
+        "C) Transfixion avoids touching the vessel wall entirely",
+        "D) Simple ligatures cause instant arterial wall calcification"
+      ],
+      "correct": 1,
+      "hint": "Anchoring the suture into the vessel wall prevents the knot from sliding off the pulsating stump.",
+      "explanation": "For large pulsating arteries under high pressure, a simple tie can slip off. A transfixion suture penetrates the vessel wall before tying, anchoring the ligature securely against pulsation and longitudinal movement."
+    },
+    {
+      "q": "When using surgical packs to control diffuse capillary oozing, why are COLD wet packs physiologically superior to excessive heat?",
+      "options": [
+        "A) Heat causes local vasoconstriction; cold causes vasodilation",
+        "B) Excessive heat denatures protein and can increase bleeding, whereas cold induces local vascular spasm and increases endothelial adhesiveness",
+        "C) Cold packs dissolve fibrin clots instantly",
+        "D) Heat neutralizes systemic heparin"
+      ],
+      "correct": 1,
+      "hint": "Cooling induces smooth muscle constriction and platelet adhesion without burning tissue.",
+      "explanation": "Unless heat is carefully controlled, excessive thermal heat increases local hyperemia and bleeding. Cold wet packs promote hemostasis by inducing local arteriolar vasoconstriction and increasing endothelial platelet adhesiveness."
+    },
+    {
+      "q": "How does Beeswax (Bone wax) achieve hemostasis when applied to cut bone surfaces (e.g., sternotomy or cranial surgery)?",
+      "options": [
+        "A) It activates factor XIII chemically",
+        "B) It acts as a mechanical barrier packing into cancellous bone pores to physically occlude bleeding osseous channels",
+        "C) It generates intense thermal cauterization",
+        "D) It induces systemic vasoconstriction"
+      ],
+      "correct": 1,
+      "hint": "Smears into the bleeding marrow space to plug marrow channels mechanically.",
+      "explanation": "Bone wax (beeswax) achieves hemostasis purely by mechanical tamponade, plugging the open, non-collapsible bleeding channels within cancellous bone."
+    },
+    {
+      "q": "By what physical mechanism does the Harmonic Scalpel cut and coagulate tissue during surgery?",
+      "options": [
+        "A) High-voltage electrical current arcing between two electrodes",
+        "B) High-frequency ultrasonic blade vibration at 55 kHz that denatures tissue proteins into a cohesive coagulum",
+        "C) Cryogenic freezing at -180°C",
+        "D) Chemical application of concentrated thrombin"
+      ],
+      "correct": 1,
+      "hint": "Ultrasonic mechanical vibration converts friction into low-temperature protein coagulation without electrical flow.",
+      "explanation": "The Harmonic Scalpel converts electrical energy into mechanical ultrasonic vibration (55 kHz). The rapid blade motion denatures hydrogen bonds in protein, creating a sticky coagulum that seals vessels without passing electrical current through the patient."
+    },
+    {
+      "q": "Why is a return grounding plate mandatory beneath the patient when monopolar electrocautery is used in the operating room?",
+      "options": [
+        "A) To prevent the patient from moving on the operating table",
+        "B) To provide a broad, low-density exit path for electrical current, preventing severe localized skin burns at non-target sites",
+        "C) To increase the voltage applied to the surgical tip",
+        "D) To absorb spilled surgical irrigation fluids"
+      ],
+      "correct": 1,
+      "hint": "Disperses electrical energy safely over a large skin area to avoid contact burns.",
+      "explanation": "Monopolar electrocautery passes electrical current through the patient's body. The grounding plate provides a large surface area for current exit, dispersing energy density to prevent localized high-heat skin burns."
+    },
+    {
+      "q": "How does topical iced saline lavage control acute gastrointestinal mucosal bleeding (e.g., esophageal or gastric erosions)?",
+      "options": [
+        "A) It dissolves mucosal blood clots to expose underlying ulcers",
+        "B) It induces local arteriolar vasoconstriction and increases local intravascular blood viscosity",
+        "C) It activates systemic Factor IX",
+        "D) It neutralizes stomach acid permanently"
+      ],
+      "correct": 1,
+      "hint": "Cold temperature shrinks local vessel caliber and thickens blood flow locally.",
+      "explanation": "Direct cooling with iced saline controls mucosal oozing by triggering reflex arteriolar vasoconstriction and increasing local blood viscosity/hematocrit at the bleeding surface."
+    },
+    {
+      "q": "At what temperature range do cryogenic surgical probes induce tissue, capillary, and arteriolar necrosis through cell dehydration and lipid destruction?",
+      "options": [
+        "A) 0°C to 10°C",
+        "B) 37°C to 42°C",
+        "C) -20°C to -180°C",
+        "D) -1°C to -5°C"
+      ],
+      "correct": 2,
+      "hint": "Extreme sub-zero freezing used to destroy tumors or vascular tissue.",
+      "explanation": "Cryogenic procedures use extreme sub-zero temperatures between -20°C and -180°C (-4°F to -292°F) to freeze tissue, causing cell dehydration, lipid membrane destruction, and focal vascular necrosis."
+    },
+    {
+      "q": "What is the primary mechanism of action of topical or injected Epinephrine used in local hemostasis (e.g., tonsillectomy or endoscopic ulcer therapy)?",
+      "options": [
+        "A) Direct chemical conversion of fibrinogen to fibrin",
+        "B) Mechanical swelling inside capillary lumens",
+        "C) Stimulation of alpha-1 adrenergic receptors causing potent local vasoconstriction",
+        "D) Inhibition of factor Xa"
+      ],
+      "correct": 2,
+      "hint": "Sympathomimetic alpha-1 receptor activation clamps down small resistance arterioles.",
+      "explanation": "Epinephrine acts as an alpha-1 adrenergic agonist, inducing potent local arteriolar vasoconstriction to reduce blood flow at oozing surgical sites."
+    },
+    {
+      "q": "What special property distinguishes Oxidized Regenerated Cellulose (Surgicel) from other topical absorbable hemostatic agents?",
+      "options": [
+        "A) It requires preparation with warm saline",
+        "B) It causes severe systemic hypertension",
+        "C) It possesses inherent low-pH bactericidal activity and absorbs within 1 to 2 weeks",
+        "D) It must be removed surgically after 24 hours"
+      ],
+      "correct": 2,
+      "hint": "Its acidic nature gives it antimicrobial action alongside clot-forming mesh structure.",
+      "explanation": "Oxidized Regenerated Cellulose (ORC / Surgicel) forms a dark gel when exposed to blood. Due to its low pH, it exhibits inherent bactericidal activity in vitro and absorbs completely within 1 to 2 weeks."
+    },
+    {
+      "q": "What is the typical tissue absorption timeframe for a purified Gelatin Sponge (Gelfoam) left in a surgical cavity?",
+      "options": [
+        "A) 2 to 8 minutes",
+        "B) 1 year",
+        "C) 4 to 6 weeks",
+        "D) Absorbed immediately in seconds"
+      ],
+      "correct": 2,
+      "hint": "Takes roughly one month for macrophage clearance in soft tissues.",
+      "explanation": "Purified gelatin sponge (Gelfoam) liquefies over 2 to 5 days in mucosal spaces and absorbs completely within 4 to 6 weeks when implanted in soft tissue."
+    },
+    {
+      "q": "How does topical bovine or human Thrombin powder accelerate local hemostasis when applied to bleeding tissue?",
+      "options": [
+        "A) It acts as a mechanical barrier like bone wax",
+        "B) It induces severe vasoconstriction via alpha receptors",
+        "C) It directly cleaves fibrinogen into fibrin, bypassing early steps of the coagulation cascade",
+        "D) It chelates calcium ions"
+      ],
+      "correct": 2,
+      "hint": "Bypasses the intrinsic and extrinsic pathway steps to form a fibrin mesh directly.",
+      "explanation": "Topical Thrombin acts directly on native fibrinogen, converting it to fibrin to form an immediate stable clot independent of early clotting factor deficiencies."
+    },
+    {
+      "q": "How does operating room patient positioning (e.g., Trendelenburg or head-up tilt) influence surgical bleeding?",
+      "options": [
+        "A) Positioning has zero physical effect on blood pressure",
+        "B) Placing the head up reduces lower extremity bleeding",
+        "C) Elevating the surgical site slightly above heart level reduces local venous hydrostatic pressure and oozing",
+        "D) Trendelenburg position increases cerebral venous drainage"
+      ],
+      "correct": 2,
+      "hint": "Gravity lowers venous pressure in elevated anatomical regions.",
+      "explanation": "Positioning the surgical field slightly above heart level utilizes gravity to lower local venous pressure, significantly reducing venous oozing during surgery."
+    },
+    {
+      "q": "When operating on large neck or subclavicular veins with the patient in a head-up position, what dangerous surgical complication must be prevented if a vein is opened?",
+      "options": [
+        "A) Hyperkalemic cardiac arrest",
+        "B) Rapid hypothermia",
+        "C) Venous Air Embolism (negative intrathoracic pressure sucking ambient air into the open vein)",
+        "D) Acute gastric distension"
+      ],
+      "correct": 2,
+      "hint": "Negative pressure above heart level can pull atmospheric gas into large open veins.",
+      "explanation": "When open veins located above heart level experience negative gravitational pressure, ambient air can be sucked directly into the central venous circulation, causing a dangerous air embolism."
+    },
+    {
+      "q": "In surgical visual estimation of acute hemorrhage, a soft blood clot the size of a patient's clenched fist represents approximately what volume of blood loss?",
+      "options": [
+        "A) 50 mL",
+        "B) 100 mL",
+        "C) 500 mL",
+        "D) 2,000 mL"
+      ],
+      "correct": 2,
+      "hint": "A handy surgical rule of thumb equating one fist-sized clot to half a liter.",
+      "explanation": "In clinical surgical practice, a blood clot approximately the size of a clenched adult fist corresponds to roughly 500 mL of blood loss."
+    },
+    {
+      "q": "What volume of concealed tissue blood loss is typically associated with moderate swelling in a closed fracture of the tibial shaft?",
+      "options": [
+        "A) 50 to 100 mL",
+        "B) 3000 to 4000 mL",
+        "C) 500 to 1500 mL",
+        "D) Negligible (<10 mL)"
+      ],
+      "correct": 2,
+      "hint": "Closed lower leg fractures can sequester up to 1.5 liters in muscle compartments.",
+      "explanation": "A closed fracture of the tibia with moderate soft tissue swelling can conceal between 500 mL and 1500 mL of hematoma within the lower leg compartments."
+    },
+    {
+      "q": "What volume of concealed blood loss can accumulate within the thigh tissues in a closed fracture of the femoral shaft?",
+      "options": [
+        "A) 100 to 200 mL",
+        "B) Over 5000 mL",
+        "C) 500 to 2000 mL (1 to 2 Liters)",
+        "D) Exactly 50 mL"
+      ],
+      "correct": 2,
+      "hint": "Large thigh muscles can expand to hold up to 2 liters of blood without external skin breach.",
+      "explanation": "A closed femoral shaft fracture with moderate thigh swelling can sequester 500 to 2000 mL (up to 2 Liters) of concealed blood loss, sufficient to trigger Class II or Class III shock."
+    },
+    {
+      "q": "In the gravimetric method of measuring intraoperative blood loss, how is weighed sponge mass converted to liquid volume?",
+      "options": [
+        "A) 1 gram of weight increase = 10 mL of blood",
+        "B) 10 grams = 1 mL of blood",
+        "C) 1 gram of weight increase = 1 mL of blood loss",
+        "D) Weight cannot be converted to volume"
+      ],
+      "correct": 2,
+      "hint": "Direct 1:1 metric conversion based on the density of blood.",
+      "explanation": "The gravimetric method weighs dry surgical sponges before use and subtracts this from the wet post-use weight. Assuming a blood density near 1.0 g/mL, 1 gram of weight increase equals 1 mL of blood loss."
+    },
+    {
+      "q": "Why does standard gravimetric swab weighing frequently UNDERESTIMATE true intraoperative blood loss during prolonged open abdominal procedures?",
+      "options": [
+        "A) Cotton sponges absorb air nitrogen",
+        "B) Blood weight decreases as it clots",
+        "C) Water content evaporates rapidly from blood-soaked sponges into ambient operating room air before weighing",
+        "D) Saline irrigation adds weight"
+      ],
+      "correct": 2,
+      "hint": "Evaporation of water into dry ambient air lightens the sponges before weighing.",
+      "explanation": "In large open operations, water evaporates rapidly from blood-soaked sponges exposed to ambient air before weighing. To minimize this error, discarded sponges should be transferred immediately into sealed polythene bags."
+    },
+    {
+      "q": "To correct for evaporative and tissue fluid losses during major surgeries like partial gastrectomy or abdominoperineal resection, by what factor must the measured swab weight total be multiplied?",
+      "options": [
+        "A) Multiply by 0.1",
+        "B) No correction is ever used",
+        "C) Multiply by 10",
+        "D) Multiply by a factor of 1.5 to 2.0"
+      ],
+      "correct": 3,
+      "hint": "Multiply total weighed sponge loss by 1.5 for major open surgery (and up to 2.0 for huge abdominothoracic cases).",
+      "explanation": "Because evaporative water loss and unmeasured tissue pooling lead to gross underestimation, the measured swab weighing total is multiplied by a factor of 1.5 for procedures like gastrectomy, and up to 2.0 for large abdominothoracic or abdominoperineal operations."
+    },
+    {
+      "q": "When calculating intraoperative blood loss in a suction canister that contains both aspirated blood and surgical irrigation fluid, what formula is applied?",
+      "options": [
+        "A) Total Canister Volume + Irrigation Volume",
+        "B) Ignore canister volume completely",
+        "C) Total Canister Volume divided by 2",
+        "D) Total Canister Volume - Volume of Irrigation Fluid Used"
+      ],
+      "correct": 3,
+      "hint": "Subtract the known volume of poured wash fluid from the total fluid in the suction bottle.",
+      "explanation": "To accurately estimate true blood loss in suction bottles, the total volume of irrigation fluid poured into the surgical field must be subtracted from the total volume collected in the suction canister."
+    },
+    {
+      "q": "Why is aggressive pain control and sedation important in a postoperative recovery patient to prevent reactionary hemorrhage?",
+      "options": [
+        "A) Pain increases liver metabolism of coagulation factors",
+        "B) Restlessness decreases cardiac output",
+        "C) Sedatives directly activate thrombin",
+        "D) Postoperative pain, restlessness, coughing, and vomiting raise venous and arterial blood pressure, dislodging soft vascular clots"
+      ],
+      "correct": 3,
+      "hint": "Straining and high blood pressure push off fresh intravascular clots.",
+      "explanation": "Postoperative agitation, pain, coughing, or retching elevates systemic arterial and venous pressures, which can blow off fresh platelet plugs or slip unsecured ties, precipitating reactionary bleeding."
+    },
+    {
+      "q": "A posterior duodenal ulcer eroding through the gut wall classically causes severe arterial gastrointestinal hemorrhage by eroding which major blood vessel?",
+      "options": [
+        "A) Left gastric artery",
+        "B) Superior mesenteric artery",
+        "C) Splenic artery",
+        "D) Gastroduodenal artery"
+      ],
+      "correct": 3,
+      "hint": "This artery runs directly posterior to the first part of the duodenum.",
+      "explanation": "Posterior duodenal ulcers erode directly into the gastroduodenal artery (GDA) running behind the duodenal bulb, causing massive upper GI arterial bleeding."
+    },
+    {
+      "q": "An ulcer located high on the lesser curvature of the stomach (Johnson Type I or IV) causes severe hematemesis by eroding which artery?",
+      "options": [
+        "A) Inferior phrenic artery",
+        "B) Right gastroepiploic artery",
+        "C) Short gastric arteries",
+        "D) Left gastric artery"
+      ],
+      "correct": 3,
+      "hint": "The principal artery running along the lesser curvature of the stomach.",
+      "explanation": "Lesions along the lesser curve of the stomach erode the left gastric artery, which supplies the lesser curvature."
+    },
+    {
+      "q": "Under the Forrest classification for endoscopic stigmata of peptic ulcer hemorrhage, how are Grade Ia and Grade Ib distinguished?",
+      "options": [
+        "A) Ia is clean base; Ib is pigmented spot",
+        "B) Ia is venous; Ib is capillary",
+        "C) Ia is adherent clot; Ib is non-bleeding visible vessel",
+        "D) Ia is spurting arterial bleeding; Ib is active oozing bleeding"
+      ],
+      "correct": 3,
+      "hint": "Spurt versus ooze.",
+      "explanation": "Forrest Grade Ia represents active spurting arterial hemorrhage (highest rebleed risk). Forrest Grade Ib represents active oozing hemorrhage."
+    },
+    {
+      "q": "What endoscopic finding defines a Forrest Grade IIa peptic ulcer lesion, and what is its rebleeding risk if left untreated?",
+      "options": [
+        "A) Clean ulcer base; <5% rebleed risk",
+        "B) Active spurting blood; 100% risk",
+        "C) Flat dark spot; <10% risk",
+        "D) Non-bleeding visible vessel in the ulcer bed; approximately 40% to 50% rebleed risk requiring endoscopic therapy"
+      ],
+      "correct": 3,
+      "hint": "A visible vascular stub sitting in the ulcer base that is not actively spurting at the moment of inspection.",
+      "explanation": "Forrest Grade IIa is a non-bleeding visible vessel (a protruding pseudoaneurysm or vascular plug). Without thermal or mechanical clip therapy, rebleeding occurs in 40% to 50% of cases."
+    },
+    {
+      "q": "When performing open surgical control for a bleeding posterior duodenal ulcer through a duodenotomy, what classic three-point suture technique is executed?",
+      "options": [
+        "A) A single superficial tie around the pylorus",
+        "B) Ligation of the portal vein",
+        "C) Complete gastrectomy with Roux-en-Y reconstruction in all cases",
+        "D) Three-point ligation: placing transfixion sutures above and below the ulcer in the gastroduodenal artery, plus a U-stitch for the transverse pancreatic branch"
+      ],
+      "correct": 3,
+      "hint": "Ligate the vessel proximally, distally, and secure the collateral pancreatic branch.",
+      "explanation": "Surgical under-running of a bleeding posterior duodenal ulcer requires a three-point suture technique: stitching above the ulcer (proximal GDA), below the ulcer (distal GDA), and a U-stitch to control the transverse pancreatic artery branch."
+    },
+    {
+      "q": "What is the rationale behind 'Permissive Hypotension' (target MAP ~50–65 mmHg or SBP ~80–90 mmHg) during active non-compressible surgical hemorrhage prior to definitive surgical hemostasis?",
+      "options": [
+        "A) Low BP causes immediate cessation of heart contractions",
+        "B) High BP is required to prevent hypothermia",
+        "C) Permissive hypotension is used to induce deep coma",
+        "D) Over-resuscitation with high-pressure fluid boluses 'pops the clot' and dilutes clotting factors, worsening ongoing internal hemorrhage"
+      ],
+      "correct": 3,
+      "hint": "Avoiding aggressive fluid overloading prevents dislodging fresh soft vascular thrombi before surgical control.",
+      "explanation": "Permissive hypotension maintains adequate organ perfusion (MAP ~50–65 mmHg) while avoiding aggressive fluid administration that raises intravascular pressure, disrupts soft hemostatic clots ('pops the clot'), and causes dilutional coagulopathy."
+    },
+    {
+      "q": "What three physiological derangements comprise the lethal triad in severe, massive surgical hemorrhage?",
+      "options": [
+        "A) Hypoglycemia, Hyperkalemia, and Hyponatremia",
+        "B) Jaundice, Anemia, and Leukopenia",
+        "C) Hyperthermia, Alkalosis, and Thrombocytosis",
+        "D) Hypothermia, Metabolic Acidosis, and Coagulopathy"
+      ],
+      "correct": 3,
+      "hint": "Cold patient + acidotic tissue + non-clotting blood = lethal spiral.",
+      "explanation": "The trauma 'lethal triad' consists of Hypothermia, Metabolic Acidosis, and Coagulopathy. Each worsens the others, leading to irreversible circulatory failure unless halted by damage control surgery and balanced blood transfusion."
+    },
+    {
+      "q": "What balanced blood component ratio (Packed Red Blood Cells : Fresh Frozen Plasma : Platelets) is recommended in modern Massive Transfusion Protocols (MTP) for severe traumatic hemorrhage?",
+      "options": [
+        "A) 10 PRBC : 1 FFP : 0 Platelets",
+        "B) Crystalloid fluids only without blood",
+        "C) 5 PRBC : 0 FFP : 2 Platelets",
+        "D) 1 PRBC : 1 FFP : 1 Unit Platelets (1:1:1 balanced ratio)"
+      ],
+      "correct": 3,
+      "hint": "Replicates whole blood composition to prevent dilutional coagulopathy.",
+      "explanation": "Modern damage control resuscitation employs a balanced 1:1:1 ratio of PRBCs, FFP, and Platelets to mimic whole blood and prevent dilutional coagulopathy during massive transfusion."
+    },
+    {
+      "q": "Based on landmark trauma clinical trials (CRASH-2), within what precise timeframe must Tranexamic Acid (TXA) be administered to significantly reduce mortality from severe traumatic hemorrhage?",
+      "options": [
+        "A) TXA is given 1 week post-operatively",
+        "B) Between 12 and 24 hours post-injury",
+        "C) Only after 48 hours in the ICU",
+        "D) Within 3 hours of injury (ideally within 1 hour)"
+      ],
+      "correct": 3,
+      "hint": "Early administration halts hyperfibrinolysis; giving TXA after 3 hours provides no benefit and may increase harm.",
+      "explanation": "CRASH-2 demonstrated that giving Tranexamic Acid (1g IV load over 10 min followed by 1g over 8 hours) within 3 hours of injury significantly reduces mortality from bleeding. Administration delayed beyond 3 hours loses efficacy and may increase mortality."
+    }
+  ]
+}
