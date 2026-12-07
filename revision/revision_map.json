@@ -37,9 +37,20 @@
       "label": "Surgery",
       "files": [
         "revision/md5_surgery_acute_abdomen_general_overview.json",
+        "revision/md5_surgery_breast_diseases_and_malignancies.json",
+        "revision/md5_surgery_burn_injury.json",
+        "revision/md5_surgery_cellulitis.json",
+        "revision/md5_surgery_congenital_heart_disease.json",
+        "revision/md5_surgery_diabetic_foot.json",
         "revision/md5_surgery_dysphagia_esophageal_motility_and_esophageal_cancer.json",
+        "revision/md5_surgery_gastric_malignancies.json",
+        "revision/md5_surgery_hemorrhage_and_surgical_bleeding.json",
+        "revision/md5_surgery_lung_tumors_and_thoracic_oncology.json",
         "revision/md5_surgery_peptic_ulcer_disease_and_h_pylori.json",
-        "revision/md5_surgery_gastric_malignancies.json"
+        "revision/md5_surgery_pleural_effusion_empyema.json",
+        "revision/md5_surgery_surgical_infections_soft_tissue_infections.json",
+        "revision/md5_surgery_thoracic_trauma.json",
+        "revision/md5_surgery_vascular_disorders.json"
       ]
     },
     {
