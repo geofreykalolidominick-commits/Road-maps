@@ -1,0 +1,605 @@
+{
+  "name": "Surgical Infections & Soft Tissue Infections",
+  "questions": [
+    {
+      "q": "What fundamental clinical characteristic distinguishes a surgical infection from a purely medical infection?",
+      "options": [
+        "A) Surgical infections respond exclusively to oral antipyretics",
+        "B) Surgical infections typically require physical surgical intervention (source control like debridement, incision, or drainage) in addition to antimicrobial therapy",
+        "C) Surgical infections never involve bacterial pathogens",
+        "D) Surgical infections only occur in patients under 18 years of age"
+      ],
+      "correct": 1,
+      "hint": "Antimicrobial therapy alone is insufficient without mechanical removal or drainage of pus/necrotic tissue.",
+      "explanation": "Unlike medical infections which are treated primarily with pharmacological agents, surgical infections generally require physical source control—such as incision, drainage, or surgical debridement—combined with targeted antimicrobial therapy."
+    },
+    {
+      "q": "What local tissue factor severely impairs host immune defenses and dramatically lowers the inoculum size of bacteria required to cause a surgical site infection?",
+      "options": [
+        "A) High local tissue oxygenation",
+        "B) Presence of foreign material (e.g., surgical mesh, prostheses, or silk sutures) or necrotic tissue",
+        "C) Rapid arterial blood flow",
+        "D) Alkaline extracellular pH"
+      ],
+      "correct": 1,
+      "hint": "Foreign bodies allow bacteria to form biofilms, reducing the critical threshold for infection by orders of magnitude.",
+      "explanation": "The presence of foreign material (such as sutures or implants) or devitalized necrotic tissue drastically decreases the number of bacteria required to produce an infection (e.g., from 10^5 to as few as 10^2 organisms)."
+    },
+    {
+      "q": "Which host defense deficiency is considered the single most prevalent system risk factor for developing postoperative surgical infections?",
+      "options": [
+        "A) Isolated essential hypertension",
+        "B) Diabetes mellitus with poorly controlled hyperglycemia",
+        "C) Mild iron deficiency anemia",
+        "D) Seasonal allergic rhinitis"
+      ],
+      "correct": 1,
+      "hint": "Hyperglycemia impairs neutrophil chemotaxis, phagocytosis, and microvascular perfusion.",
+      "explanation": "Uncontrolled diabetes mellitus and acute perioperative hyperglycemia significantly impair polymorphonuclear leukocyte function (chemotaxis, phagocytosis, oxidative burst), dramatically elevating surgical infection risk."
+    },
+    {
+      "q": "How does devitalized, ischemic necrotic tissue promote severe surgical infections within a wound?",
+      "options": [
+        "A) It provides a nutrient-rich, avascular medium with low oxidation-reduction potential that fosters rapid proliferation of obligate anaerobes",
+        "B) It neutralizes bacterial endotoxins",
+        "C) It accelerates macrophage migration into the wound center",
+        "D) It increases systemic immunoglobulin production"
+      ],
+      "correct": 0,
+      "hint": "Lack of blood supply creates an anaerobic, protein-rich sanctuary shielded from antibiotics and immune cells.",
+      "explanation": "Necrotic tissue lacks arterial blood supply, preventing antibiotic delivery and phagocyte entry while creating an anaerobic, hypoxic environment with low redox potential ideal for anaerobic and facultative bacterial growth."
+    },
+    {
+      "q": "What microbial characteristic distinguishes a polymicrobial surgical infection from a monomicrobial infection?",
+      "options": [
+        "A) Synergy between aerobic and anaerobic bacterial species that enhances tissue destruction and gas production",
+        "B) Infection caused exclusively by a single strain of viral particles",
+        "C) Absolute absence of bacterial exotoxins",
+        "D) Complete resistance to all thermal sterilization methods"
+      ],
+      "correct": 0,
+      "hint": "Aerobes consume local oxygen, lowering redox potential to allow obligate anaerobes to proliferate and release destructive enzymes.",
+      "explanation": "Polymicrobial surgical infections (e.g., intra-abdominal abscesses, Fournier's gangrene) feature bacterial synergy: aerobes consume tissue oxygen, lowering redox potential and enabling obligate anaerobes to thrive and produce necrotizing toxins."
+    },
+    {
+      "q": "How does Erysipelas differ clinically from Cellulitis on physical examination?",
+      "options": [
+        "A) Erysipelas affects deep muscle fascia; cellulitis affects only the epidermis",
+        "B) Erysipelas is completely painless; cellulitis is excruciating",
+        "C) Erysipelas is caused exclusively by fungi; cellulitis is viral",
+        "D) Erysipelas involves the upper dermis and superficial lymphatics with sharply demarcated, raised, fiery-red borders, whereas cellulitis involves deeper dermis and subcutaneous tissue with ill-defined, flat margins"
+      ],
+      "correct": 3,
+      "hint": "Look at the depth of involvement and the sharpness of the red edge.",
+      "explanation": "Erysipelas is a superficial infection of the upper dermis and cutaneous lymphatics (classically caused by Streptococcus pyogenes) with distinct, raised, sharply demarcated edges. Cellulitis involves the deeper dermis/subcutaneous tissue with flat, indistinct margins."
+    },
+    {
+      "q": "What pathogen is the single most common cause of non-purulent acute cutaneous cellulitis in non-immunocompromised adults?",
+      "options": [
+        "A) Pseudomonas aeruginosa",
+        "B) Bacteroides fragilis",
+        "C) Group A Beta-hemolytic Streptococcus (Streptococcus pyogenes)",
+        "D) Clostridium perfringens"
+      ],
+      "correct": 2,
+      "hint": "Produces extracellular hyaluronidase and streptokinase facilitating rapid spreading diffuse inflammation.",
+      "explanation": "Group A Streptococcus (Streptococcus pyogenes) is the predominant cause of non-purulent spreading cellulitis. Staphylococcus aureus is more frequently associated with purulent cellulitis and abscesses."
+    },
+    {
+      "q": "What cutaneous lesion is defined as a deep, painful inflammatory mass formed by the coalescence of multiple intercommunicating furuncles around adjacent hair follicles?",
+      "options": [
+        "A) Carbuncle",
+        "B) Erysipelas",
+        "C) Paronychia",
+        "D) Felon"
+      ],
+      "correct": 0,
+      "hint": "Extends into thick subcutaneous fat, often on the posterior neck or upper back in diabetic patients.",
+      "explanation": "A carbuncle is an aggregate of multiple interconnected furuncles that extends into the subcutaneous tissue, opening onto the skin surface via multiple sinus tracts. Commonly caused by S. aureus on the nape of the neck or back."
+    },
+    {
+      "q": "What specific anatomical space is involved in a 'Felon' of the digit, and why does it require urgent surgical incision?",
+      "options": [
+        "A) Joint capsule of the PIP joint; causes osteoarthrosis",
+        "B) Infection of the pulp space of the distal phalanx; closed fibrous septa cause high compartment pressure leading to digital osteomyelitis or ischemic necrosis",
+        "C) Nail fold skin; causes cosmetic nail dystrophy",
+        "D) Flexor tendon sheath in the forearm; causes carpal tunnel syndrome"
+      ],
+      "correct": 1,
+      "hint": "Tightly compartmentalized fat pad on the volar fingertip pulp.",
+      "explanation": "A felon is a closed space infection of the distal fingertip pulp. Dense fibrous septa divide the pulp into tiny compartments; rising purulent pressure quickly threatens local capillary blood flow, risking phalanx osteomyelitis and necrosis if not drained."
+    },
+    {
+      "q": "What chronic suppurative dermatological condition affects apocrine sweat gland-bearing regions (axillae, groin, perineum) leading to recurrent painful abscesses, sinus tracts, and severe scarring?",
+      "options": [
+        "A) Erysipelas",
+        "B) Necrotizing fasciitis",
+        "C) Hidradenitis Suppurativa (Acne Inversa)",
+        "D) Erythema nodosum"
+      ],
+      "correct": 2,
+      "hint": "Follicular occlusion and apocrine gland inflammation in skin folds.",
+      "explanation": "Hidradenitis suppurativa is a chronic inflammatory disorder of apocrine gland-bearing skin characterized by recurrent painful subcutaneous nodules, sinus tracts, comedones, and dense scarring in the axillae and groin."
+    },
+    {
+      "q": "What pathognomonic physical examination sign indicates the presence of a liquefactive fluid collection within a subcutaneous abscess?",
+      "options": [
+        "A) Bruit",
+        "B) Crepitus",
+        "C) Thrill",
+        "D) Fluctuation"
+      ],
+      "correct": 3,
+      "hint": "Alternating pressure between two fingers yields a wave-like fluid movement.",
+      "explanation": "Fluctuation is the classic physical sign of a fluid-filled cavity/abscess: pressing centrally or at one edge transmits a fluid wave to a receiving finger on the opposite side."
+    },
+    {
+      "q": "What is the primary, indispensable treatment for a localized soft tissue abscess containing purulent liquefactive necrosis?",
+      "options": [
+        "A) High-dose oral systemic antibiotics alone",
+        "B) Application of topical corticosteroid cream",
+        "C) Surgical Incision and Drainage (I&D) with breakdown of internal loculations",
+        "D) Strict bed rest with ice packs"
+      ],
+      "correct": 2,
+      "hint": "Antibiotics cannot penetrate the avascular fibrous abscess capsule to sterilize thick pus.",
+      "explanation": "Surgical Incision and Drainage (I&D) is the primary definitive treatment for abscesses. Systemic antibiotics alone cannot penetrate the avascular acidic abscess wall effectively without mechanical evacuation of pus."
+    },
+    {
+      "q": "Following incision and drainage of a uncomplicated cutaneous abscess, under what specific clinical circumstance is routine post-operative systemic antibiotic therapy indicated?",
+      "options": [
+        "A) Antibiotics are mandatory for all simple abscesses in healthy patients",
+        "B) Presence of significant surrounding cellulitis, systemic symptoms (fever, tachycardia), immunocompromised state, or diabetes",
+        "C) Whenever the pus is odorless",
+        "D) Only if the abscess is less than 0.5 cm"
+      ],
+      "correct": 1,
+      "hint": "Simple drained abscesses in immunocompetent hosts do not need systemic antibiotics unless systemic features or spreading cellulitis exist.",
+      "explanation": "Routine antibiotics are unnecessary after successful I&D of simple cutaneous abscesses in healthy hosts. Systemic antibiotics are reserved for patients with extensive surrounding cellulitis, systemic toxicity, diabetes, immunosuppression, or indwelling prostheses."
+    },
+    {
+      "q": "Why is simple needle aspiration generally INADEQUATE for definitive management of most subcutaneous tissue abscesses?",
+      "options": [
+        "A) Needle aspiration causes immediate liver toxicity",
+        "B) Needle aspiration is completely pain-free",
+        "C) High failure rate due to inability to evacuate thick viscous pus and failure to break down internal fibrous loculations",
+        "D) Needles permanently damage major nerve trunks"
+      ],
+      "correct": 2,
+      "hint": "Thick purulent debris and internal loculating septa clog thin needles and re-accumulate.",
+      "explanation": "Needle aspiration fails in most soft tissue abscesses because purulent exudate is too thick/viscous and fibrous septa create multiple isolated locules that require wide incision and blunt disruption to drain completely."
+    },
+    {
+      "q": "What specific anatomical consideration must be kept in mind when placing incisions for draining perianal or anorectal abscesses?",
+      "options": [
+        "A) Incisions should be made as close as possible to the anal verge to avoid muscle entirely",
+        "B) Anorectal abscesses should never be incised",
+        "C) Incisions must extend through the main levator ani muscle",
+        "D) Incisions must be made parallel to or radiologically crucial to protect the sphincter mechanism and prevent fistula creation"
+      ],
+      "correct": 3,
+      "hint": "Avoid cutting across anal sphincter muscle fibers to prevent fecal incontinence.",
+      "explanation": "Anorectal abscess drainage requires careful incision positioning close to the anal verge without injuring the underlying internal and external anal sphincter muscles, minimizing the risk of post-operative fecal incontinence or complex fistula formation."
+    },
+    {
+      "q": "What clinical feature is considered the hallmark early diagnostic clue for a Necrotizing Soft Tissue Infection (NSTI) prior to skin necrosis?",
+      "options": [
+        "A) Severe pain out of proportion to physical examination findings",
+        "B) Mild painless swelling",
+        "C) High fever with zero skin color change",
+        "D) Purulent drainage with normal vital signs"
+      ],
+      "correct": 0,
+      "hint": "Ischemia of deep nerve endings in the fascial plane causes excruciating pain before skin signs appear.",
+      "explanation": "Severe pain disproportionate to visible cutaneous physical exam findings is the classic early hallmark of necrotizing fasciitis, reflecting rapid infection and microvascular thrombosis in deep fascial planes beneath intact superficial skin."
+    },
+    {
+      "q": "How does Type I Necrotizing Fasciitis differ microbiologically from Type II Necrotizing Fasciitis?",
+      "options": [
+        "A) Type I is monomicrobial (Group A Strep); Type II is fungal",
+        "B) Type I is polymicrobial (mixture of aerobes and anaerobes); Type II is monomicrobial (typically Group A Streptococcus pyogenes or Methicillin-Resistant S. aureus)",
+        "C) Type I affects only the scalp; Type II affects the foot",
+        "D) Type I is non-surgical; Type II is surgical"
+      ],
+      "correct": 1,
+      "hint": "Type I occurs in elderly/diabetics with mixed flora; Type II occurs in healthy hosts with invasive Strep pyogenes.",
+      "explanation": "Type I NSTI is polymicrobial (mixed enteric Gram-negative rods, Gram-positive cocci, and obligate anaerobes like Bacteroides), common in diabetics. Type II NSTI is monomicrobial, classically caused by invasive Group A Streptococcus (or S. aureus), often in young healthy hosts after minor trauma."
+    },
+    {
+      "q": "What specific variant of Necrotizing Soft Tissue Infection is defined as a rapid, life-threatening polymicrobial necrotizing fasciitis of the perineal, perianal, or genital region?",
+      "options": [
+        "A) Ludwig's Angina",
+        "B) Meleney's Gangrene",
+        "C) Gas Gangrene",
+        "D) Fournier's Gangrene"
+      ],
+      "correct": 3,
+      "hint": "Originates from colorectal, urogenital, or cutaneous sources and spreads along Colles and Dartos fascia.",
+      "explanation": "Fournier's gangrene is a polymicrobial necrotizing fasciitis of the perineal, scrotal, and genital regions. Infection rapidly tracks along anatomical fascial planes (Colles, Dartos, and Scarpa fascia), causing extensive soft tissue necrosis."
+    },
+    {
+      "q": "What characteristic operative finding during surgical exploration confirms the diagnosis of Necrotizing Fasciitis?",
+      "options": [
+        "A) Normal pink bleeding fascia adhering firmly to muscle",
+        "B) Lack of normal tissue resistance to blunt finger dissection ('finger test'), absence of bleeding from fascial planes, and murky 'dishwater' foul-smelling fluid",
+        "C) Thick calcified bone formation inside the fascia",
+        "D) Hyper-vascular granulation tissue"
+      ],
+      "correct": 1,
+      "hint": "The fascia loses its structural integrity and slips apart easily without normal bleeding.",
+      "explanation": "Operative criteria for necrotizing fasciitis include: non-viable gray necrotic fascia, complete lack of fascial resistance to blunt finger dissection ('positive finger test'), absence of normal bleeding from cut microvessels, and watery, foul-smelling 'dishwater' exudate."
+    },
+    {
+      "q": "What organism is the classic causative agent of Gas Gangrene (clostridial myonecrosis), producing severe ALPHA TOXIN (lecithinase) that destroys cell membranes?",
+      "options": [
+        "A) Streptococcus pyogenes",
+        "B) Clostridium perfringens",
+        "C) Pseudomonas aeruginosa",
+        "D) Escherichia coli"
+      ],
+      "correct": 1,
+      "hint": "An anaerobic spore-forming Gram-positive rod associated with deep traumatic wounds.",
+      "explanation": "Clostridium perfringens (and other histotoxic Clostridia) causes gas gangrene. Its potent alpha-toxin (lecithinase) destroys cell membranes, producing massive muscle necrosis (myonecrosis), gas accumulation, and systemic shock."
+    },
+    {
+      "q": "What physical exam finding caused by subcutaneous bacterial gas accumulation is characteristic of gas gangrene and advanced necrotizing fasciitis?",
+      "options": [
+        "A) Rigidity",
+        "B) Asterixis",
+        "C) Homan's sign",
+        "D) Crepitus"
+      ],
+      "correct": 3,
+      "hint": "A crackling sensation felt on palpating skin containing gas bubbles.",
+      "explanation": "Crepitus is a crackling or popping sensation felt under the fingers during skin palpation, caused by bacterial gas production (carbon dioxide and hydrogen) within subcutaneous tissue and muscle planes."
+    },
+    {
+      "q": "What is the single most critical intervention determining patient survival in Necrotizing Soft Tissue Infections (NSTIs)?",
+      "options": [
+        "A) Immediate, radical surgical debridement of ALL non-viable necrotic tissue down to healthy bleeding margins",
+        "B) Outpatient oral fluoroquinolone therapy",
+        "C) Hyperbaric oxygen therapy alone without surgery",
+        "D) Application of wet-to-dry dressings"
+      ],
+      "correct": 0,
+      "hint": "Surgical source control must be performed urgently without delay.",
+      "explanation": "Immediate, aggressive surgical debridement of all devitalized tissue is the cornerstone of NSTI management. Delays in initial surgery beyond 12 to 24 hours significantly increase mortality."
+    },
+    {
+      "q": "Why is IV Clindamycin specifically included in the initial empirical antibiotic regimen for suspected Type II Group A Streptococcal or Staphylococcal Necrotizing Fasciitis?",
+      "options": [
+        "A) Clindamycin directly dissolves subcutaneous gas bubbles",
+        "B) Clindamycin is the only antibiotic that sterilizes fungal spores",
+        "C) Clindamycin acts as a 50S ribosomal inhibitor that suppresses bacterial protein synthesis and toxin production (e.g., M-protein and superantigen toxins), overriding the Eagle effect",
+        "D) Clindamycin increases renal perfusion"
+      ],
+      "correct": 2,
+      "hint": "It inhibits protein synthesis to turn off bacterial exotoxin and superantigen production.",
+      "explanation": "Clindamycin suppresses bacterial protein synthesis by targeting the 50S ribosome. This turns off synthesis of streptococcal exotoxins and superantigens (antitoxin effect), working effectively even during stationary bacterial growth phases (Eagle effect) where beta-lactams fail."
+    },
+    {
+      "q": "What clinical scoring tool utilizes standard laboratory parameters (WBC, CRP, Glucose, Sodium, Creatinine, Hemoglobin) to estimate the probability of a necrotizing soft tissue infection versus simple cellulitis?",
+      "options": [
+        "A) APACHE II Score",
+        "B) Glasgow Coma Scale",
+        "C) Ranson Criteria",
+        "D) LRINEC Score (Laboratory Risk Indicator for Necrotizing Fasciitis)"
+      ],
+      "correct": 3,
+      "hint": "Score >= 6 raises suspicion for NSTI; score >= 8 indicates high risk (>75%).",
+      "explanation": "The LRINEC score uses 6 routine lab values (CRP, total WBC, hemoglobin, sodium, creatinine, glucose). A LRINEC score >= 6 suggests necrotizing fasciitis and demands urgent surgical evaluation, though low scores do not rule out NSTI."
+    },
+    {
+      "q": "What life-threatening bilateral submandibular and sublingual space infection originates most frequently from infected lower second or third molar teeth?",
+      "options": [
+        "A) Vincent's Angina",
+        "B) Ludwig's Angina",
+        "C) Parotiditis",
+        "D) Lemierre's Syndrome"
+      ],
+      "correct": 1,
+      "hint": "Rapidly causes tongue elevation and wood-like floor of mouth swelling, threatening the airway.",
+      "explanation": "Ludwig's angina is a rapidly spreading, non-suppurative gangrenous cellulitis of the bilateral submandibular, sublingual, and submental spaces. It elevates the floor of the mouth and tongue, leading to lethal upper airway obstruction."
+    },
+    {
+      "q": "According to CDC criteria, within what post-operative timeframe must an infection occur to be classified as a Surgical Site Infection (SSI) when NO foreign implant is left in place?",
+      "options": [
+        "A) Within 365 days of surgery",
+        "B) Exactly 24 hours post-operatively",
+        "C) Within 30 days of the surgical procedure",
+        "D) Within 10 years"
+      ],
+      "correct": 2,
+      "hint": "Standard surveillance window for non-implant procedures.",
+      "explanation": "CDC criteria define an SSI as an infection occurring within 30 days of surgery if no non-human implant is left in place (or within 90 days if a permanent prosthetic/implant is placed)."
+    },
+    {
+      "q": "How does a Superficial Incisional Surgical Site Infection differ from a Deep Incisional Surgical Site Infection under CDC definitions?",
+      "options": [
+        "A) Superficial involves organ spaces; deep involves epidermis only",
+        "B) Superficial involves skin and subcutaneous tissue only; deep involves deep soft tissue (fascia and muscle layers)",
+        "C) Superficial occurs at 1 year; deep occurs at 1 day",
+        "D) Superficial requires organ removal; deep requires no treatment"
+      ],
+      "correct": 1,
+      "hint": "Look at anatomical depth relative to the fascial layer.",
+      "explanation": "Superficial Incisional SSI involves only the skin or subcutaneous tissue above the fascia. Deep Incisional SSI involves deep soft tissues such as the fascial and muscle layers."
+    },
+    {
+      "q": "What CDC Surgical Wound Category applies to an uninfected operative wound in which no inflammation is encountered and the respiratory, alimentary, genital, or uninfected urinary tracts are NOT entered?",
+      "options": [
+        "A) Class II / Clean-Contaminated",
+        "B) Class III / Contaminated",
+        "C) Class I / Clean",
+        "D) Class IV / Dirty-Infected"
+      ],
+      "correct": 2,
+      "hint": "Elective, non-traumatic surgical case without entering hollow mucosal viscera (e.g., elective hernia repair or thyroidectomy).",
+      "explanation": "Class I (Clean) wounds are uninfected operative wounds with no signs of inflammation, closed primarily, and without entry into the GI, respiratory, genital, or urinary tracts (e.g., total hip arthroplasty, hernia repair). Expected SSI rate <2%."
+    },
+    {
+      "q": "What CDC Surgical Wound Category applies to an elective operation where the respiratory, alimentary, genital, or urinary tract is entered under controlled conditions without unusual contamination?",
+      "options": [
+        "A) Class I / Clean",
+        "B) Class III / Contaminated",
+        "C) Class IV / Dirty-Infected",
+        "D) Class II / Clean-Contaminated"
+      ],
+      "correct": 3,
+      "hint": "Elective cholecystectomy or elective colon resection with controlled entry.",
+      "explanation": "Class II (Clean-Contaminated) wounds are operative wounds in which the respiratory, GI, or GU tract is entered under controlled conditions without major spillage (e.g., elective cholecystectomy, elective colectomy). Expected SSI rate ~5-10%."
+    },
+    {
+      "q": "How is a Class III (Contaminated) surgical wound defined under CDC wound classification?",
+      "options": [
+        "A) Clean elective vascular graft insertion",
+        "B) Open, fresh, accidental traumatic wounds, or operations with major break in sterile technique, or gross spillage from the gastrointestinal tract",
+        "C) Long-standing infection with devitalized tissue and pus present before incision",
+        "D) Closed elective thyroid lobectomy"
+      ],
+      "correct": 1,
+      "hint": "Fresh trauma or acute un-purulent inflammation or major GI spill.",
+      "explanation": "Class III (Contaminated) includes fresh, open accidental wounds, operations with major breaks in sterile technique, or gross spillage from the GI tract, and acute non-purulent inflammation (e.g., acute non-gangrenous appendicitis). Expected SSI rate ~15-20%."
+    },
+    {
+      "q": "What CDC Surgical Wound Category applies to a surgical case involving devitalized necrotic tissue, existing clinical infection, or perforated viscera present BEFORE the operation?",
+      "options": [
+        "A) Class I / Clean",
+        "B) Class IV / Dirty-Infected",
+        "C) Class II / Clean-Contaminated",
+        "D) Class III / Contaminated"
+      ],
+      "correct": 1,
+      "hint": "Perforated diverticulitis with purulent peritonitis or drainage of a chronic abscess.",
+      "explanation": "Class IV (Dirty-Infected) wounds involve old traumatic wounds with devitalized tissue, existing clinical infection, or perforated viscera (e.g., perforated appendicitis with diffuse purulent peritonitis). Organisms were present before surgery. Expected SSI rate >25-40%."
+    },
+    {
+      "q": "What simple management step is the most effective initial treatment for a superficial incisional surgical site infection with localized erythema and purulent collection?",
+      "options": [
+        "A) Opening the surgical incision skin suture line and evacuating purulent material",
+        "B) Increasing IV fluids without touching the wound",
+        "C) Applying topical hydrocortisone ointment",
+        "D) Immediate hyperbaric oxygen therapy"
+      ],
+      "correct": 0,
+      "hint": "Evacuate the trapped fluid collection by removing skin sutures/staples.",
+      "explanation": "Opening the surgical incision to evacuate pus and relieve tension is the primary, essential step in managing superficial incisional SSIs. Antibiotics are added only if extensive surrounding cellulitis or systemic signs coexist."
+    },
+    {
+      "q": "What is the primary pathogen causing early, aggressive (within 24-48 hours post-op) surgical site infection accompanied by high fever, toxic appearance, and thin watery discharge?",
+      "options": [
+        "A) Staphylococcus epidermidis",
+        "B) Group A Streptococcus (Streptococcus pyogenes) or Clostridium species",
+        "C) Enterococcus faecalis",
+        "D) Candida albicans"
+      ],
+      "correct": 1,
+      "hint": "Infections appearing in the first 48 hours post-op are classically due to Strep pyogenes or Clostridia.",
+      "explanation": "SSIs presenting within the first 24 to 48 hours post-operatively with high fever and toxic presentation are classically caused by Group A Streptococcus or Clostridium species (unlike Staph or Gram-negative SSIs which typically manifest at 4-7 days)."
+    },
+    {
+      "q": "What core intervention bundle has been proven to significantly reduce Surgical Site Infections in elective colorectal surgery?",
+      "options": [
+        "A) Prolonging IV antibiotics for 14 days post-operatively",
+        "B) Shaving the abdomen with a manual razor 24 hours before surgery",
+        "C) Pre-op oral antibiotic bowel preparation combined with mechanical bowel prep, appropriate IV antimicrobial prophylaxis, maintenance of perioperative normothermia, glycemic control, and skin prep with chlorhexidine-alcohol",
+        "D) Hypothermia induction during surgery"
+      ],
+      "correct": 2,
+      "hint": "Evidence-based SSI bundle combining mechanical/oral prep, IV prophylaxis, normothermia, euglycemia, and CHG-alcohol.",
+      "explanation": "Proven SSI reduction bundles for colorectal surgery combine: dual oral/mechanical bowel prep, timely IV prophylaxis, CHG-alcohol skin antisepsis, perioperative normothermia, glycemic control (blood glucose <180 mg/dL), and supplemental oxygenation."
+    },
+    {
+      "q": "Why is hair removal with a manual razor on the morning of surgery strongly DISCOURAGED in modern surgical practice?",
+      "options": [
+        "A) Razors generate radioactive static charges",
+        "B) Hair prevents surgical drapes from sticking",
+        "C) Razors cause systemic hypocalcemia",
+        "D) Razor blades produce microscopic skin abrasions and epidermal nicks that allow bacterial colonization, significantly INCREASING surgical site infection rates"
+      ],
+      "correct": 3,
+      "hint": "Micro-cuts create bacterial breeding grounds; electric clippers should be used instead.",
+      "explanation": "Manual razor shaving creates microscopic cutaneous cuts and abrasions that rapidly become colonized with skin flora, multiplying SSI risk. If hair removal is necessary, electric clippers with single-use heads should be used immediately prior to surgery."
+    },
+    {
+      "q": "Within what precise time window prior to surgical incision should standard intravenous prophylactic antibiotics (e.g., Cefazolin) be fully administered?",
+      "options": [
+        "A) 12 to 24 hours prior to surgery",
+        "B) Within 60 minutes prior to surgical incision",
+        "C) Immediately after skin closure",
+        "D) On post-operative day 3"
+      ],
+      "correct": 1,
+      "hint": "Ensures peak bactericidal tissue concentrations at the exact moment of initial skin incision.",
+      "explanation": "Intravenous antimicrobial prophylaxis must be administered within 60 minutes prior to skin incision (or within 120 minutes for Vancomycin or Fluoroquinolones due to longer infusion times) to achieve therapeutic tissue levels before incision."
+    },
+    {
+      "q": "What is the recommended maximum duration for post-operative continuation of prophylactic IV antibiotics in routine uncomplicated surgical procedures?",
+      "options": [
+        "A) Continued for 7 to 10 days routinely",
+        "B) Continued until all surgical drains are removed at 3 weeks",
+        "C) Discontinued within 24 hours post-operatively (or at the end of surgery)",
+        "D) Continued for 6 months"
+      ],
+      "correct": 2,
+      "hint": "Extended prophylaxis beyond 24 hours does not reduce SSIs and promotes antimicrobial resistance.",
+      "explanation": "Guidelines (SCIP/CDC/WHO) mandate that prophylactic antibiotics be discontinued within 24 hours post-operatively. Prolonged administration increases the risk of C. difficile colitis and antibiotic-resistant organisms without reducing SSIs."
+    },
+    {
+      "q": "Under what intraoperative conditions must a prophylactic dose of IV antibiotic be RE-DOSED during a surgical procedure?",
+      "options": [
+        "A) If the duration of the operation exceeds two half-lives of the antibiotic, or if blood loss exceeds 1,500 mL",
+        "B) Re-dosing is never performed under any circumstance",
+        "C) Re-dosing is done every 15 minutes routinely",
+        "D) Only if the patient's temperature rises above 40°C"
+      ],
+      "correct": 0,
+      "hint": "Procedures exceeding 2 half-lives of the drug or massive blood loss dilute drug levels below MIC.",
+      "explanation": "Intraoperative re-dosing is required if: (1) Procedure duration exceeds 2 half-lives of the agent (e.g., re-dose Cefazolin at 3-4 hours), or (2) Excessive intraoperative blood loss (>1,500 mL or >30% blood volume)."
+    },
+    {
+      "q": "What is the single most common intravenous prophylactic antibiotic agent chosen for clean (Class I) and clean-contaminated (Class II) surgical procedures not involving the distal colon?",
+      "options": [
+        "A) Cefazolin (1st generation cephalosporin)",
+        "B) Vancomycin monotherapy",
+        "C) Gentamicin monotherapy",
+        "D) Linezolid"
+      ],
+      "correct": 0,
+      "hint": "Effective against S. aureus and Streptococci with excellent tissue penetration and safety.",
+      "explanation": "Cefazolin (1st generation cephalosporin) is the gold-standard prophylactic agent for most clean and clean-contaminated operations (cardiac, orthopedic, vascular, general surgery) targeting common skin flora."
+    },
+    {
+      "q": "Which prophylactic antibiotic regimen is recommended for patients undergoing elective colorectal surgery to provide coverage against both aerobic Gram-negative bacilli and anaerobes (Bacteroides fragilis)?",
+      "options": [
+        "A) Penicillin G monotherapy",
+        "B) Cefazolin PLUS Metronidazole (or Cefoxitin / Cefotetan alone)",
+        "C) Oral Vancomycin alone",
+        "D) Fluconazole monotherapy"
+      ],
+      "correct": 1,
+      "hint": "Must cover colonic enterics (E. coli) and obligate anaerobes (B. fragilis).",
+      "explanation": "Colorectal surgery requires broad coverage for colonic flora (Gram-negative enteric rods and anaerobes like B. fragilis). Standard regimens include Cefazolin + Metronidazole, or Cefoxitin, or Ampicillin-sulbactam."
+    },
+    {
+      "q": "A patient presents with a dirty, soil-contaminated laceration sustained 10 hours ago. The patient completed a primary 3-dose tetanus vaccination series in the past, but received their last booster 8 years ago. What tetanus prophylaxis is indicated?",
+      "options": [
+        "A) Give Tetanus Immune Globulin (TIG) only; no vaccine",
+        "B) Give Tetanus Toxoid-containing vaccine (Td or Tdap) only; Tetanus Immune Globulin (TIG) is NOT required",
+        "C) Give BOTH Tetanus Toxoid vaccine AND Tetanus Immune Globulin (TIG)",
+        "D) No tetanus toxoid or TIG is needed"
+      ],
+      "correct": 1,
+      "hint": "For dirty wounds, a booster is needed if >=5 years have elapsed since last dose, but TIG is only for unknown/incomplete (<3 dose) immunization history.",
+      "explanation": "For dirty/tetanus-prone wounds: if the patient has received >=3 prior doses, Td/Tdap vaccine is given if >5 years have elapsed since the last dose. TIG is only added if prior tetanus vaccination is unknown or <3 doses."
+    },
+    {
+      "q": "Under what clinical circumstances is Tetanus Immune Globulin (TIG) MANDATORY in addition to Tetanus Toxoid vaccine following a traumatic wound?",
+      "options": [
+        "A) Dirty or contaminated wound in a patient with an unknown or incomplete (<3 doses) tetanus immunization history",
+        "B) Clean minor wound in a fully vaccinated patient whose last booster was 2 years ago",
+        "C) All patients undergoing elective hernia surgery",
+        "D) Clean surgical incision in a patient allergic to penicillin"
+      ],
+      "correct": 0,
+      "hint": "Combines passive immediate immunity (TIG) with active immunization (toxoid) when baseline antibody protection is absent.",
+      "explanation": "Tetanus Immune Globulin (TIG) provides immediate passive immunity and is required for dirty, contaminated, or puncture wounds in patients with unknown or incomplete (<3 doses) tetanus vaccination history."
+    },
+    {
+      "q": "What neurotoxin produced by Clostridium tetani is responsible for the systemic muscular spasms and trismus (lockjaw) of clinical tetanus?",
+      "options": [
+        "A) Alpha-toxin",
+        "B) Tetanospasmin",
+        "C) Endotoxin Lipid A",
+        "D) Streptolysin O"
+      ],
+      "correct": 1,
+      "hint": "Retrograde axonal transport blocks inhibitory neurotransmitter release (GABA and glycine) in spinal cord motor neurons.",
+      "explanation": "Clostridium tetani produces Tetanospasmin, a potent neurotoxin that travels via retrograde axonal transport to spinal interneurons, blocking the release of inhibitory neurotransmitters (GABA and glycine) and causing uninhibited, painful muscle spasms."
+    },
+    {
+      "q": "What features define a 'Tetanus-Prone' (high-risk) traumatic wound?",
+      "options": [
+        "A) Clean surgical incision made with a sterile scalpel within 5 minutes",
+        "B) Superficial paper cut on a clean finger",
+        "C) Wounds >6 hours old, stellate/avulsion geometry, depth >1 cm, mechanism involving crushing/burns/missiles, presence of devitalized tissue, or soil/feces contamination",
+        "D) Clean minor abrasion on an arm washed immediately"
+      ],
+      "correct": 2,
+      "hint": "Ischemia, deep tissue disruption, foreign bodies, and soil contamination favor anaerobic spore germination.",
+      "explanation": "Tetanus-prone wounds are characterized by: age >6 hours, devitalized tissue, depth >1 cm, soil/manure/saliva contamination, crush injuries, burns, frostbite, or systemic ischemia favoring C. tetani spore germination."
+    },
+    {
+      "q": "What is the recommended interval for routine booster administration of Tetanus Toxoid vaccine (Td/Tdap) in healthy adults for clean minor wounds?",
+      "options": [
+        "A) Every 6 months",
+        "B) Once in a lifetime with no boosters needed",
+        "C) Every 50 years",
+        "D) Every 10 years (or 5 years for dirty wounds)"
+      ],
+      "correct": 3,
+      "hint": "10-year routine interval for clean wounds; 5-year interval for dirty wounds.",
+      "explanation": "In healthy adults, routine tetanus boosters are recommended every 10 years. For clean minor wounds, a booster is indicated if >10 years have passed; for dirty wounds, if >5 years have passed."
+    },
+    {
+      "q": "Following an accidental occupational sharps injury (needlestick) from a known Hepatitis B Virus (HBV) positive source patient, what Post-Exposure Prophylaxis (PEP) should be administered to an UNVACCINATED healthcare worker?",
+      "options": [
+        "A) Hepatitis B Immune Globulin (HBIG) PLUS the Hepatitis B vaccine series initiated within 24 hours",
+        "B) Oral acyclovir for 30 days",
+        "C) HIV antiretroviral therapy only",
+        "D) No treatment is required"
+      ],
+      "correct": 0,
+      "hint": "Immediate passive-active immunization combining HBIG antibodies and active HBV vaccination.",
+      "explanation": "For an unvaccinated worker exposed to an HBV-positive source: Hepatitis B Immune Globulin (HBIG) 1 dose plus the first dose of Hepatitis B vaccine series should be administered as soon as possible (ideally within 24 hours)."
+    },
+    {
+      "q": "Following an occupational needlestick exposure to an HIV-positive source patient, within what timeframe should HIV Post-Exposure Prophylaxis (PEP) antiretroviral therapy ideally be initiated?",
+      "options": [
+        "A) Wait 2 weeks for serology testing before starting PEP",
+        "B) Within 2 hours of exposure (and within 72 hours maximum), continued for 28 days",
+        "C) At 6 months post-exposure",
+        "D) PEP is only given if the worker develops a fever"
+      ],
+      "correct": 1,
+      "hint": "Maximum efficacy requires rapid initiation within hours of exposure.",
+      "explanation": "HIV PEP antiretroviral therapy (typically a 3-drug regimen for 28 days) should be initiated as soon as possible after exposure, ideally within 2 hours and no later than 72 hours."
+    },
+    {
+      "q": "What is the risk of viral transmission following a percutaneous needle-stick injury from an infected source patient for Hepatitis B (HBeAg positive), Hepatitis C, and HIV, respectively?",
+      "options": [
+        "A) HBV ~30%, HCV ~3%, HIV ~0.3%",
+        "B) HBV ~0.3%, HCV ~30%, HIV ~90%",
+        "C) HBV ~100%, HCV ~100%, HIV ~100%",
+        "D) HBV ~0.01%, HCV ~0.1%, HIV ~1%"
+      ],
+      "correct": 0,
+      "hint": "Remember the 'Rule of 3s': 30% for HBV (HBeAg+), 3% for HCV, 0.3% for HIV.",
+      "explanation": "The average risk of transmission after percutaneous exposure to infected blood is roughly: Hepatitis B (HBeAg positive) ~30%, Hepatitis C ~3% (1.8-3%), and HIV ~0.3% (1 in 300)."
+    },
+    {
+      "q": "Which antiseptic skin preparation agent provides superior residual bactericidal activity and significant reduction in surgical site infections compared to aqueous povidone-iodine for abdominal surgery?",
+      "options": [
+        "A) Hydrogen peroxide 3%",
+        "B) Plain sterile water",
+        "C) Chlorhexidine Gluconate (CHG) in alcohol",
+        "D) Green soap"
+      ],
+      "correct": 2,
+      "hint": "Combines rapid alcohol kill with persistent, long-acting chlorhexidine binding to skin stratum corneum.",
+      "explanation": "Chlorhexidine gluconate in isopropyl alcohol is superior to aqueous povidone-iodine for pre-operative skin preparation. Alcohol provides immediate rapid kill while chlorhexidine binds to epidermal keratin, providing persistent residual activity."
+    },
+    {
+      "q": "What is the primary mechanism by which surgical hand scrubbing (or alcohol-based hand rubbing) prevents intraoperative wound contamination?",
+      "options": [
+        "A) It sterilizes deep sweat glands permanently",
+        "B) It removes transient cutaneous microbial flora and significantly reduces resident skin flora count on the surgical team's hands beneath surgical gloves",
+        "C) It converts skin bacteria into non-pathogenic fungi",
+        "D) It eliminates the need for wearing surgical gloves"
+      ],
+      "correct": 1,
+      "hint": "Eliminates transient pathogens and suppresses resident flora during glove wear.",
+      "explanation": "Surgical hand antisepsis removes transient flora and reduces resident skin flora counts on surgeons' hands, minimizing bacterial multiplication and contamination of the operative field if gloves tear or leak."
+    }
+  ]
+}
