@@ -1,0 +1,605 @@
+{
+  "name": "Diabetic Foot",
+  "questions": [
+    {
+      "q": "What proportion of patients with diabetes mellitus will develop a diabetic foot ulcer during their lifetime?",
+      "options": [
+        "A) Approximately 5% to 10%",
+        "B) Approximately 15% to 25%",
+        "C) Over 75%",
+        "D) Exactly 50%"
+      ],
+      "correct": 1,
+      "hint": "It affects up to one in four diabetic individuals over their lifetime.",
+      "explanation": "Epidemiological studies indicate that approximately 15% to 25% of individuals with diabetes mellitus will develop a diabetic foot ulcer during their lifetime."
+    },
+    {
+      "q": "What classic triad of underlying pathophysiological factors drives the development of diabetic foot complications?",
+      "options": [
+        "A) Autoimmunity, Venous Stasis, and Hypercalcemia",
+        "B) Neuropathy, Ischemia (Peripheral Vascular Disease), and Infection",
+        "C) Lymphatic obstruction, Obesity, and Gout",
+        "D) Trauma, Malnutrition, and Vitamin D deficiency"
+      ],
+      "correct": 1,
+      "hint": "The interaction of nerve damage, reduced blood flow, and microbial invasion.",
+      "explanation": "The classic etiology of diabetic foot lesions is a triad of Neuropathy (sensory, motor, autonomic), Ischemia (macro- and micro-vascular disease), and Infection."
+    },
+    {
+      "q": "Which sensory nerve fiber loss is tested by the 10g (5.07) Semmes-Weinstein monofilament?",
+      "options": [
+        "A) Small unmyelinated C fibers (temperature)",
+        "B) Large myelinated A-beta fibers (loss of protective tactile sensation)",
+        "C) Motor alpha-motoneurons",
+        "D) Sympathetic postganglionic fibers"
+      ],
+      "correct": 1,
+      "hint": "Inability to feel this monofilament signals loss of protective sensation (LOPS).",
+      "explanation": "The 10g (5.07) Semmes-Weinstein monofilament tests large myelinated pressure and tactile sensory nerve fibers. Inability to perceive it indicates Loss of Protective Sensation (LOPS)."
+    },
+    {
+      "q": "What structural foot deformities result directly from diabetic MOTOR neuropathy?",
+      "options": [
+        "A) Atrophy of intrinsic foot muscles (lumbricals/interossei), leading to claw toes, hammer toes, and prominent metatarsal heads",
+        "B) Hypertrophy of the lumbrical muscles",
+        "C) Flat arches with complete loss of heel pad thickness",
+        "D) Fusion of tarsal bones into a single rigid mass"
+      ],
+      "correct": 0,
+      "hint": "Denervation of intrinsic foot muscles causes imbalance between flexor and extensor tendons.",
+      "explanation": "Motor neuropathy causes atrophy and weakness of intrinsic foot muscles (interossei and lumbricals). This muscle imbalance causes claw toes, hammer toes, subluxation of MTP joints, and prominence of metatarsal heads."
+    },
+    {
+      "q": "What cutaneous manifestation occurs as a direct result of diabetic AUTONOMIC neuropathy in the lower extremity?",
+      "options": [
+        "A) Anhidrosis (loss of sweating) leading to dry, cracked, fissured skin",
+        "B) Profuse hyperhidrosis and soaking wet feet",
+        "C) Hyperpigmentation of hair follicles",
+        "D) Thickening of the stratum corneum with reduced skin tearing"
+      ],
+      "correct": 0,
+      "hint": "Sympathetic denervation of sudomotor sweat glands impairs skin hydration.",
+      "explanation": "Autonomic neuropathy damages sympathetic postganglionic sudomotor fibers, resulting in anhidrosis (dry, non-sweating skin). The dry skin cracks and forms fissures, providing an entry portal for bacteria."
+    },
+    {
+      "q": "How does autonomic neuropathy alter peripheral vascular tone in the diabetic foot?",
+      "options": [
+        "A) It causes intense, painful vasoconstriction of large arteries",
+        "B) It increases capillary basement membrane permeability to red blood cells",
+        "C) It completely obliterates the femoral artery",
+        "D) It causes sympathetic denervation leading to arteriovenous (AV) shunting, producing a warm foot with bounding pulses despite poor capillary tissue perfusion"
+      ],
+      "correct": 3,
+      "hint": "Loss of sympathetic vascular tone opens AV shunts, bypassing true nutrient capillary beds.",
+      "explanation": "Sympathetic autosympathectomy abolishes vascular tone, causing arteriovenous (AV) shunting. Blood bypasses capillary beds directly into veins, giving the foot a paradoxically warm feeling with bounding pedal pulses despite nutrient capillary ischemia."
+    },
+    {
+      "q": "Which bedside screening tool evaluates vibration perception threshold (VPT) to detect early diabetic sensory neuropathy?",
+      "options": [
+        "A) Reflex hammer applied to the patellar tendon",
+        "B) 512 Hz tuning fork for Weber test",
+        "C) 128 Hz tuning fork (or Biothesiometer with threshold >25 Volts indicating high ulcer risk)",
+        "D) Pinprick wheel on the calf"
+      ],
+      "correct": 2,
+      "hint": "A low-frequency tuning fork applied to the bony prominence of the hallux interphalangeal joint.",
+      "explanation": "Vibration sense is tested using a 128 Hz tuning fork or a quantitative Biothesiometer. A vibration perception threshold (VPT) exceeding 25 Volts indicates severe sensory neuropathy and high ulcer risk."
+    },
+    {
+      "q": "Why do diabetic plantar neuropathic ulcers most frequently develop under the metatarsal heads and heel?",
+      "options": [
+        "A) These areas experience the highest repetitive peak shear stress and plantar pressure during ambulation, compounded by fat pad displacement",
+        "B) These areas have the thinnest stratum corneum",
+        "C) Lymphatic drainage is entirely absent at these sites",
+        "D) Arterial supply to these regions is completely absent in all humans"
+      ],
+      "correct": 0,
+      "hint": "Mechanical overload and loss of protective sensation lead to repetitive microtrauma.",
+      "explanation": "Motor neuropathy shifts the sub-metatarsal fat pad distally, exposing prominent metatarsal heads to un-felt repetitive peak vertical and shear forces during walking, causing subcutaneous breakdown and callus formation."
+    },
+    {
+      "q": "What role does a thick, hard skin callus play in the pathogenesis of a diabetic plantar foot ulcer?",
+      "options": [
+        "A) Callus acts as a protective shield that prevents all deeper tissue injury",
+        "B) Callus secretes antibiotic proteins that sterilize the wound",
+        "C) Callus acts as an internal foreign body that increases local pressure, causing autolysis and subcutaneous hematoma/pus formation beneath it",
+        "D) Callus stimulates rapid arterial angiogenesis"
+      ],
+      "correct": 2,
+      "hint": "An un-trimmed callus behaves like a stone inside the shoe.",
+      "explanation": "A hyperkeratotic callus acts like a rigid internal foreign body under pressure, causing tissue hemorrhage and necrosis underneath ('callus ulcer'). Debridement of callus is essential to relieve pressure."
+    },
+    {
+      "q": "What metabolic target for HbA1c is recommended by international guidelines to minimize microvascular and neuropathic diabetic complications?",
+      "options": [
+        "A) HbA1c < 12.0%",
+        "B) HbA1c < 7.0% (53 mmol/mol)",
+        "C) HbA1c between 9.0% and 10.0%",
+        "D) HbA1c < 4.0%"
+      ],
+      "correct": 1,
+      "hint": "Standard glycemic control threshold to reduce microvascular damage.",
+      "explanation": "Maintaining an HbA1c < 7.0% (53 mmol/mol) significantly reduces the progression of diabetic microvascular disease, nephropathy, and peripheral neuropathy."
+    },
+    {
+      "q": "How does peripheral arterial disease (PAD) in diabetic patients differ anatomically from PVD in non-diabetic patients?",
+      "options": [
+        "A) Diabetic PAD is predominantly proximal, involving only the abdominal aorta",
+        "B) Diabetic PAD affects only the upper extremity brachial artery",
+        "C) Diabetic PAD is predominantly multi-segmental, bilateral, and distal, selectively involving infra-popliteal tibial and peroneal arteries",
+        "D) Diabetic PAD spares the infrapopliteal vessels entirely"
+      ],
+      "correct": 2,
+      "hint": "Diabetic arterial occlusive disease favors vessels below the knee.",
+      "explanation": "Diabetic PVD is characteristically more aggressive, bilateral, multi-segmental, and infra-popliteal (affecting anterior tibial, posterior tibial, and peroneal arteries), with sparing of the pedal arch vessels."
+    },
+    {
+      "q": "What pathological vessel wall change defines Mönckeberg's arteriosclerosis (medial calcific sclerosis) in diabetic feet?",
+      "options": [
+        "A) Atheromatous plaque rupture in the intimal layer",
+        "B) Calcification of the tunica media of medium-sized muscular arteries, making them rigid and non-compressible",
+        "C) Aneurysmal ballooning of the adventitia",
+        "D) Thrombosis of superficial veins"
+      ],
+      "correct": 1,
+      "hint": "Medial layer calcification causes 'lead-pipe' arteries on blood pressure cuff inflation.",
+      "explanation": "Mönckeberg's sclerosis involves calcium deposition in the tunica media of muscular arteries. The vessels become rigid and non-compressible, leading to falsely elevated Ankle-Brachial Index (ABI) values."
+    },
+    {
+      "q": "Why can an Ankle-Brachial Index (ABI) result of 1.4 or higher be dangerously misleading in a diabetic patient with critical leg ischemia?",
+      "options": [
+        "A) Medial arterial calcification makes tibial arteries non-compressible, requiring artificially high cuff pressures to obliterate flow",
+        "B) ABI cannot measure blood pressure in human limbs",
+        "C) High ABI indicates hyper-perfusion and hyper-oxygenation",
+        "D) High ABI proves that no arterial occlusion exists"
+      ],
+      "correct": 0,
+      "hint": "Rigid calcified vessels resist external cuff compression.",
+      "explanation": "Mönckeberg's medial calcification prevents external occlusion of tibial arteries by the Doppler cuff, yielding spuriously high or non-compressible ABI readings (>1.3 or >1.4) despite underlying severe arterial occlusive disease."
+    },
+    {
+      "q": "What vascular diagnostic test is preferred over ABI to assess arterial perfusion in a diabetic patient with non-compressible, calcified pedal arteries?",
+      "options": [
+        "A) Toe-Brachial Index (TBI) using a digital cuff (normal >0.7; ischemic <0.7 or toe pressure <30 mmHg)",
+        "B) Manual radial pulse palpation alone",
+        "C) Capillary blood glucose test",
+        "D) Venous duplex scan of the inferior vena cava"
+      ],
+      "correct": 0,
+      "hint": "Digital arteries in the toes are rarely affected by medial calcific sclerosis.",
+      "explanation": "Digital arteries in the toes are generally spared from medial calcification. Toe pressure and Toe-Brachial Index (TBI) provide reliable estimates of distal perfusion; a TBI <0.7 or toe pressure <30 mmHg indicates significant ischemia."
+    },
+    {
+      "q": "What Transcutaneous Oxygen Tension (TcPO2) value measured on the dorsum of the foot indicates severe microvascular ischemia unlikely to heal a wound without revascularization?",
+      "options": [
+        "A) TcPO2 > 60 mmHg",
+        "B) TcPO2 between 45 and 55 mmHg",
+        "C) TcPO2 = 100 mmHg",
+        "D) TcPO2 < 30 mmHg (or <20 mmHg)"
+      ],
+      "correct": 3,
+      "hint": "Measures local tissue oxygen delivery across the skin.",
+      "explanation": "TcPO2 values >40 mmHg indicate adequate healing potential; values <30 mmHg (and especially <20 mmHg) indicate severe tissue hypoxia where spontaneous wound healing is unlikely without revascularization."
+    },
+    {
+      "q": "What is the hallmark symptom of neuroischemic claudication in a diabetic patient, and why may it be entirely ABSENT despite severe arterial occlusion?",
+      "options": [
+        "A) Patients always experience severe rest pain at night",
+        "B) Pain is felt only in the buttocks",
+        "C) Claudication pain occurs only during deep sleep",
+        "D) Co-existing peripheral sensory neuropathy masks ischemic pain (silent ischemia)"
+      ],
+      "correct": 3,
+      "hint": "Nerve damage prevents the transmission of pain signals triggered by muscle ischemia.",
+      "explanation": "Diabetic patients with critical limb ischemia frequently do not experience classic intermittent claudication or rest pain because underlying sensory neuropathy prevents ischemic pain sensation ('silent ischemia')."
+    },
+    {
+      "q": "Which physical examination finding strongly suggests significant peripheral arterial disease in a diabetic foot?",
+      "options": [
+        "A) Absent dorsalis pedis and posterior tibial pulses, pale cool skin, dependent rubor, and loss of hair on toes",
+        "B) Hyper-pigmented, warm skin with brisk capillary refill (<1 second)",
+        "C) Severe edema extending up to the groin with bounding pulses",
+        "D) Increased sweat production on the sole"
+      ],
+      "correct": 0,
+      "hint": "Look for trophic skin changes, temperature drop, and pulse deficit.",
+      "explanation": "PVD presents with absent/diminished pedal pulses (dorsalis pedis and posterior tibial), cool skin, pallor on elevation, dependent rubor, trophic skin changes (thin shiny skin, loss of hair, thickened nails), and delayed capillary refill."
+    },
+    {
+      "q": "What non-invasive imaging modality provides detailed anatomical mapping of arterial stenosis and outflow tract patency prior to surgical revascularization?",
+      "options": [
+        "A) Plain X-ray of the ankle",
+        "B) Arterial Duplex Ultrasonography, CT Angiography (CTA), or MR Angiography (MRA)",
+        "C) Positron Emission Tomography (PET) scan of the brain",
+        "D) Barium enema"
+      ],
+      "correct": 1,
+      "hint": "Vascular mapping of stenosis using ultrasound or contrast-enhanced imaging.",
+      "explanation": "Arterial duplex ultrasound, CTA, and MRA provide non-invasive anatomical visualization of stenoses, occlusions, and runoff vessels to plan endovascular or surgical bypass procedures."
+    },
+    {
+      "q": "What is the primary vascular goal when performing revascularization (angioplasty or bypass) for an ischemic diabetic foot ulcer?",
+      "options": [
+        "A) To increase systemic venous pressure",
+        "B) To completely occlude the femoral artery",
+        "C) To achieve direct inline arterial blood flow to the specific anatomical vascular territory (angiosome) of the ulcerated area",
+        "D) To convert arterial flow into venous flow"
+      ],
+      "correct": 2,
+      "hint": "Targeting blood supply directly to the anatomical zone (angiosome) containing the ulcer.",
+      "explanation": "The angiosome concept divides the foot into anatomical feeding zones. Revascularization aims to restore direct inline blood flow through the specific artery supplying the ulcerated angiosome to optimize healing."
+    },
+    {
+      "q": "Which pharmacological agent with antiplatelet and vasodilatory properties is approved to improve walking distance in patients with diabetic intermittent claudication?",
+      "options": [
+        "A) Cilostazol",
+        "B) Warfarin",
+        "C) Heparin",
+        "D) Enoxaparin"
+      ],
+      "correct": 0,
+      "hint": "A phosphodiesterase-3 inhibitor that inhibits platelet aggregation and dilates arteries.",
+      "explanation": "Cilostazol is a PDE-3 inhibitor that suppresses platelet aggregation and promotes arterial vasodilation, improving pain-free walking distance in symptomatic claudication."
+    },
+    {
+      "q": "Under Wagner's classification system for diabetic foot ulcers, how is a Grade 0 lesion defined?",
+      "options": [
+        "A) Superficial ulcer involving dermis only",
+        "B) Deep ulcer to tendon or joint capsule",
+        "C) Localized gangrene of the forefoot",
+        "D) Pre-ulcerative lesion, healed ulcer, or presence of bony deformity (e.g., callosity) with intact skin"
+      ],
+      "correct": 3,
+      "hint": "No active breach in skin integrity has occurred yet.",
+      "explanation": "Wagner Grade 0 represents skin intact, but high-risk foot with pre-ulcerative lesions, calluses, or structural bony deformities."
+    },
+    {
+      "q": "According to the Wagner classification, what distinguishes a Grade 1 ulcer from a Grade 2 ulcer?",
+      "options": [
+        "A) Grade 1 has gangrene; Grade 2 has no gangrene",
+        "B) Grade 1 is a superficial ulcer involving skin only; Grade 2 is a deep ulcer penetrating to tendon, joint capsule, or bone without osteomyelitis",
+        "C) Grade 1 involves bone; Grade 2 is superficial",
+        "D) Grade 1 is infected; Grade 2 is sterile"
+      ],
+      "correct": 1,
+      "hint": "Check the depth of penetration relative to deep fascial structures and bone.",
+      "explanation": "Wagner Grade 1 = superficial ulcer not extending to deep structures. Wagner Grade 2 = deep ulcer penetrating to tendon, bone, or joint capsule without deep abscess or osteomyelitis."
+    },
+    {
+      "q": "How is a Wagner Grade 3 diabetic foot ulcer defined?",
+      "options": [
+        "A) Whole foot gangrene",
+        "B) Superficial erythema without skin breach",
+        "C) Deep ulcer with abscess, osteomyelitis, or joint sepsis",
+        "D) Intact skin with hyperkeratosis"
+      ],
+      "correct": 2,
+      "hint": "Deep infection involving bone or localized purulent collection.",
+      "explanation": "Wagner Grade 3 is defined as a deep ulcer complicated by deep tissue infection, deep abscess, osteomyelitis, or septic arthritis."
+    },
+    {
+      "q": "Under Wagner's classification, what is the key difference between Grade 4 and Grade 5 foot lesions?",
+      "options": [
+        "A) Grade 4 affects children; Grade 5 affects adults",
+        "B) Grade 4 is superficial; Grade 5 is deep",
+        "C) Grade 4 has osteomyelitis; Grade 5 has no infection",
+        "D) Grade 4 involves localized gangrene (forefoot or heel); Grade 5 involves extensive gangrene of the entire foot"
+      ],
+      "correct": 3,
+      "hint": "Compare partial forefoot gangrene with total foot necrosis.",
+      "explanation": "Wagner Grade 4 = localized gangrene of the forefoot or heel. Wagner Grade 5 = extensive, total foot gangrene requiring major amputation."
+    },
+    {
+      "q": "What primary advantage does the University of Texas (UT) diabetic foot ulcer classification have over the traditional Wagner system?",
+      "options": [
+        "A) UT system ignores infection and ischemia entirely",
+        "B) UT system relies exclusively on blood glucose levels",
+        "C) UT system applies only to hand lesions",
+        "D) UT system matrices ulcer depth (Grades 0-3) against the presence of Infection (Stage B), Ischemia (Stage C), or Both (Stage D)"
+      ],
+      "correct": 3,
+      "hint": "It combines depth grading with dual staging for infection and ischemia.",
+      "explanation": "The UT classification grid evaluates depth (Grades 0-3) across 4 stages: A (clean/non-ischemic), B (infected), C (ischemic), and D (infected AND ischemic), making it a superior predictor of amputation risk and healing."
+    },
+    {
+      "q": "In the University of Texas (UT) classification, an ulcer described as 'Stage D, Grade 3' has what clinical characteristics?",
+      "options": [
+        "A) Superficial clean ulcer with normal pulses",
+        "B) Intact skin with mild callus",
+        "C) Deep ulcer penetrating to bone/joint that is BOTH infected AND ischemic",
+        "D) Ischemic ulcer without infection extending only to dermis"
+      ],
+      "correct": 2,
+      "hint": "Grade 3 = bone/joint depth; Stage D = infected + ischemic.",
+      "explanation": "UT Grade 3 = wound penetrates to bone or joint. Stage D = presence of BOTH infection and ischemia. Thus, Stage D Grade 3 carries the highest risk of amputation."
+    },
+    {
+      "q": "What acronym defines the IWGDF / PEDIS classification system for research and clinical assessment of diabetic foot ulcers?",
+      "options": [
+        "A) Pain, Edema, Dermatitis, Inflammation, and Stasis",
+        "B) Pressure, Erythema, Drainage, Ischemia, and Surgery",
+        "C) Perfusion, Extent/size, Depth/tissue loss, Infection, and Sensation",
+        "D) Protein, Electrolytes, Diet, Insulin, and Sugar"
+      ],
+      "correct": 2,
+      "hint": "Covers five clinical domain categories.",
+      "explanation": "PEDIS stands for: Perfusion, Extent (size), Depth (tissue loss), Infection, and Sensation."
+    },
+    {
+      "q": "What bedside physical examination test has a positive predictive value of >85% for diagnosing underlying osteomyelitis in a diabetic foot ulcer?",
+      "options": [
+        "A) Light touch with a feather",
+        "B) Probe-to-Bone (PTB) test (detecting hard, metallic bone contact with a sterile blunt metallic probe)",
+        "C) Skin temperature measurement with a hand",
+        "D) Calf squeeze (Thompson test)"
+      ],
+      "correct": 1,
+      "hint": "Feeling hard bone at the base of an open ulcer using a sterile metallic probe.",
+      "explanation": "The Probe-to-Bone (PTB) test involves inserting a sterile metallic probe into the ulcer base. Palpating hard, gritty bone has a high positive predictive value (>85%) for osteomyelitis."
+    },
+    {
+      "q": "Why can initial plain radiographs (X-rays) be normal in a diabetic foot with early acute osteomyelitis?",
+      "options": [
+        "A) X-rays cannot image foot bones",
+        "B) Radiographic evidence of osteomyelitis (cortical destruction/periosteal reaction) requires 30-50% bone mineral loss, lagging 10 to 14 days behind clinical infection",
+        "C) Osteomyelitis never alters bone density",
+        "D) Diabetic bone absorbs X-rays completely"
+      ],
+      "correct": 1,
+      "hint": "Bony demineralization must reach 30-50% before becoming visible on plain film.",
+      "explanation": "Plain radiographs take 10 to 14 days (and 30-50% bone demineralization) to show classic osteomyelitis changes (cortical erosion, periosteal reaction, focal osteopenia). MRI is far more sensitive early."
+    },
+    {
+      "q": "What imaging modality is considered the non-invasive gold standard for diagnosing early acute osteomyelitis and deep soft tissue abscesses in the diabetic foot?",
+      "options": [
+        "A) Plain mammography",
+        "B) Ultrasound of the liver",
+        "C) Chest CT scan",
+        "D) Magnetic Resonance Imaging (MRI)"
+      ],
+      "correct": 3,
+      "hint": "Provides unmatched soft tissue and bone marrow edema contrast.",
+      "explanation": "MRI is the non-invasive gold standard (sensitivity/specificity >90%) for diagnosing early osteomyelitis (showing bone marrow edema) and mapping deep fascial space abscesses."
+    },
+    {
+      "q": "What is the typical microbial composition of an acute, mild, superficial diabetic foot infection in an antibiotic-naive patient?",
+      "options": [
+        "A) Exclusively anaerobic Bacteroides species",
+        "B) Polymicrobial fungal infection",
+        "C) Multidrug-resistant Pseudomonas aeruginosa only",
+        "D) Monomicrobial infection dominated by Gram-positive cocci (Staphylococcus aureus and Streptococcus pyogenes)"
+      ],
+      "correct": 3,
+      "hint": "Superficial early infections are caused by common cutaneous Gram-positive cocci.",
+      "explanation": "Mild, acute, superficial ulcers in antibiotic-naive patients are usually monomicrobial, caused primarily by aerobic Gram-positive cocci (Staphylococcus aureus and Group A/B Streptococci)."
+    },
+    {
+      "q": "What microbial profile characterizes a chronic, deep, severe, or fetid (malodorous) diabetic foot infection?",
+      "options": [
+        "A) Monomicrobial Mycoplasma infection",
+        "B) Pure viral infection",
+        "C) Polymicrobial infection containing aerobic Gram-positive cocci, Gram-negative enteric bacilli (E. coli, Proteus, Klebsiella), and obligate anaerobes (Bacteroides, Peptostreptococcus)",
+        "D) Sterile inflammatory breakdown without bacteria"
+      ],
+      "correct": 2,
+      "hint": "Deep necrotic tissue promotes a mixture of aerobes, enteric rods, and foul-smelling anaerobes.",
+      "explanation": "Chronic, deep, necrotic, or gangrenous diabetic foot infections are characteristically polymicrobial mixtures of Gram-positive cocci, Gram-negative bacilli, and obligate anaerobes (causing malodor)."
+    },
+    {
+      "q": "Why are superficial wound swabs of an uncleaned diabetic ulcer surface strongly discouraged for directing targeted antibiotic therapy?",
+      "options": [
+        "A) Swabs destroy underlying tissue",
+        "B) Swabs cause immediate severe bleeding",
+        "C) Superficial swabs collect non-pathogenic superficial colonizing flora rather than true deep tissue pathogens",
+        "D) Swabs are impossible to transport to microbiology labs"
+      ],
+      "correct": 2,
+      "hint": "Distinguish superficial colonizers from true invasive deep pathogens.",
+      "explanation": "Superficial uncleaned swabs capture superficial skin colonizers (e.g., coagulase-negative Staph) rather than true deep pathogens. Antibiotic therapy should be guided by deep tissue curettage, purulent aspirates, or bone biopsy post-debridement."
+    },
+    {
+      "q": "What anatomical plantar space infection must be urgently recognized and surgically drained when a patient presents with central midfoot swelling and loss of normal plantar concavity?",
+      "options": [
+        "A) Ischiorectal abscess",
+        "B) Subacromial bursa abscess",
+        "C) Popliteal fossa cyst",
+        "D) Deep central plantar space abscess (or medial/lateral compartment abscess)"
+      ],
+      "correct": 3,
+      "hint": "The foot is divided into three deep plantar fascial compartments (medial, central, lateral).",
+      "explanation": "Infection tracking along flexor tendons into the deep central plantar compartment causes obliteration of the arch concavity and plantar swelling, requiring urgent surgical incision and decompression."
+    },
+    {
+      "q": "What empirical antibiotic regimen is appropriate for a patient admitted with a SEVERE, life-threatening diabetic foot infection with sepsis?",
+      "options": [
+        "A) Oral Amoxicillin monotherapy",
+        "B) Broad-spectrum IV coverage against MRSA, Gram-negative rods, and anaerobes (e.g., Vancomycin PLUS Piperacillin-Tazobactam)",
+        "C) Topical Antifungal ointment",
+        "D) Oral Ciprofloxacin monotherapy"
+      ],
+      "correct": 1,
+      "hint": "Requires broad-spectrum IV coverage targeting MRSA, Pseudomonas, enteric rods, and anaerobes.",
+      "explanation": "Severe diabetic foot infections demand broad-spectrum IV therapy covering MRSA, resistant Gram-negative bacilli (including Pseudomonas), and anaerobes (e.g., Vancomycin + Piperacillin-Tazobactam or Meropenem)."
+    },
+    {
+      "q": "What is the primary objective of sharp surgical debridement in the management of a diabetic foot ulcer?",
+      "options": [
+        "A) To enlarge the wound to mandate amputation",
+        "B) To numb the foot permanently",
+        "C) To dry out the tissue completely without dressing",
+        "D) To remove all necrotic tissue, slough, hyperkeratotic callus, and bacterial biofilm, converting a chronic wound into an acute healing wound"
+      ],
+      "correct": 3,
+      "hint": "Operative removal of non-viable tissue down to healthy bleeding margins.",
+      "explanation": "Sharp surgical debridement removes senescent cells, necrotic eschar, callus, and bacterial biofilm, exposing viable bleeding tissue margins and stimulating acute healing growth factors."
+    },
+    {
+      "q": "Under what specific clinical circumstance is sharp debridement of a dry, black eschar on a diabetic foot strictly CONTRAINDICATED?",
+      "options": [
+        "A) Wagner Grade 3 infected ulcer",
+        "B) Neuropathic ulcer with surrounding fluctuating abscess",
+        "C) Superficial venous ulcer",
+        "D) Dry, uninfected arterial gangrenous eschar on a heel or toe in a severely ischemic foot prior to revascularization"
+      ],
+      "correct": 3,
+      "hint": "Debriding a dry, stable ischemic eschar without blood supply converts it into an open infected wound.",
+      "explanation": "Dry, stable, uninfected ischemic eschars (especially on the heel or toes) act as sterile biological covers. Debriding them without prior revascularization creates an open non-healing wound vulnerable to fulminant infection."
+    },
+    {
+      "q": "What negative pressure wound therapy (NPWT / VAC) mechanism promotes wound healing after surgical debridement of a diabetic foot wound?",
+      "options": [
+        "A) NPWT applies subatmospheric pressure to remove exudate, reduce microvascular edema, promote granulation tissue, and contract wound margins",
+        "B) NPWT increases local edema and prevents blood flow",
+        "C) NPWT injects high-pressure air into deep fascia",
+        "D) NPWT replaces the need for surgical debridement"
+      ],
+      "correct": 0,
+      "hint": "Applies controlled suction across a sealed foam dressing.",
+      "explanation": "NPWT (VAC therapy) applies continuous or intermittent negative pressure (-125 mmHg), evacuating wound fluid/edema, drawing wound edges together, and accelerating microvascular granulation tissue formation."
+    },
+    {
+      "q": "What is the recommended duration of antibiotic therapy for diabetic foot osteomyelitis treated without complete surgical resection of the infected bone?",
+      "options": [
+        "A) 2 days",
+        "B) 6 months continuously",
+        "C) 6 weeks (4 to 6 weeks of targeted antimicrobial therapy)",
+        "D) 24 hours only"
+      ],
+      "correct": 2,
+      "hint": "Prolonged therapy is required for bacterial penetration into avascular bone matrix.",
+      "explanation": "When osteomyelitis is managed medically without surgical resection of all infected bone, guidelines recommend 6 weeks of culture-directed antimicrobial therapy."
+    },
+    {
+      "q": "If acute gas gangrene or necrotizing fasciitis develops in a diabetic foot, what is the immediate life-saving management?",
+      "options": [
+        "A) Outpatient oral clindamycin",
+        "B) Strict bed rest with warm compresses",
+        "C) Emergency radical surgical debridement / open amputation of all necrotic tissue, broad-spectrum IV antibiotics, and fluid resuscitation",
+        "D) Elevation of the limb without surgery"
+      ],
+      "correct": 2,
+      "hint": "Immediate operative source control to halt spreading fascial necrosis.",
+      "explanation": "Necrotizing soft tissue infections in diabetic feet are surgical emergencies. Immediate aggressive operative debridement or emergency open amputation, coupled with broad-spectrum IV antibiotics, is required to prevent death."
+    },
+    {
+      "q": "What is Charcot Neuroarthropathy (Charcot foot) fundamentally defined as?",
+      "options": [
+        "A) A non-infectious, destructive inflammatory neuro-articular process leading to bone fragmentation, joint dislocation, and foot architecture collapse in neuropathic feet",
+        "B) A non-inflammatory congenital anomaly present at birth",
+        "C) A primary malignant bone tumor of the tarsal bones",
+        "D) An acute bacterial infection of the ankle joint"
+      ],
+      "correct": 0,
+      "hint": "Destructive joint degeneration triggered by neuropathy and hyperemic bone resorption.",
+      "explanation": "Charcot foot is a progressive, non-infectious destructive disease of bones and joints occurring in patients with severe peripheral neuropathy, leading to joint subluxation, fracture, and structural collapse."
+    },
+    {
+      "q": "What classic clinical presentation distinguishes ACUTE (Eichenholtz Stage 1) Charcot neuroarthropathy on physical exam?",
+      "options": [
+        "A) A cold, pale, shrunken foot with absent pulses",
+        "B) Multiple open bleeding ulcers on the calf",
+        "C) A hot, red, markedly swollen, edematous foot with preserved pedal pulses and temperature elevation >2°C compared to the opposite foot, often mistaken for cellulitis",
+        "D) Severe acute systemic high fever and rigors"
+      ],
+      "correct": 2,
+      "hint": "Warm, red, swollen foot in a neuropathic patient, often after minor unremembered trauma.",
+      "explanation": "Acute Charcot foot presents as a warm (temperature >2°C higher than contralateral foot), red, swollen foot in a neuropathic patient. Because pulses are preserved and skin is red, it is frequently misdiagnosed as cellulitis, DVT, or gout."
+    },
+    {
+      "q": "What pathognomonic structural deformity develops in late chronic Charcot neuroarthropathy due to tarsometatarsal (Lisfranc) joint collapse?",
+      "options": [
+        "A) 'Rocker-bottom' foot deformity (convex plantar midfoot prominence)",
+        "B) High-arched pes cavus deformity",
+        "C) Swan-neck finger deformity",
+        "D) Clubfoot (pes equinovarus) in a neonate"
+      ],
+      "correct": 0,
+      "hint": "Midfoot breakdown causes the sole to bulge outward like the bottom of a rocking chair.",
+      "explanation": "Collapse of the midfoot arches (tarsometatarsal / Lisfranc joints) causes the plantar midfoot to project downward, creating the classic 'rocker-bottom' foot deformity, which is highly prone to recurrent pressure ulceration."
+    },
+    {
+      "q": "Under Eichenholtz's classification of Charcot foot, what features define Stage 1 (Development / Fragmentation)?",
+      "options": [
+        "A) Hyperemia, joint laxity, subluxation, osteopenia, and periarticular bone fragmentation on radiograph",
+        "B) Bony consolidation and remodeling",
+        "C) Complete disappearance of deformity",
+        "D) Re-establishment of normal joint space"
+      ],
+      "correct": 0,
+      "hint": "The acute destructive phase with radiograph fracture and joint disruption.",
+      "explanation": "Eichenholtz Stage 1 (Development/Fragmentation) is characterized clinically by acute inflammation and radiographically by osteopenia, joint subluxation/dislocation, and bone fragmentation."
+    },
+    {
+      "q": "What is the single most critical initial treatment for ACUTE Charcot neuroarthropathy to prevent progressive structural bone collapse?",
+      "options": [
+        "A) Vigorous weight-bearing exercise",
+        "B) Immediate strict non-weight-bearing immobilization using a Total Contact Cast (TCC) or rigid custom boot (CROW walker)",
+        "C) High-dose oral antibiotic therapy for 6 months",
+        "D) Immediate open joint fusion surgery within 2 hours"
+      ],
+      "correct": 1,
+      "hint": "Complete offloading and casting to protect the fragile fragmenting bones from body weight.",
+      "explanation": "Immobilization and complete offloading with a Total Contact Cast (TCC) or removable cast walker (CROW boot) is mandatory during acute Charcot Stage 1 to prevent severe bony collapse while inflammation subsides."
+    },
+    {
+      "q": "What non-surgical offloading modality is universally regarded as the GOLD STANDARD for healing non-infected, non-ischemic plantar neuropathic foot ulcers?",
+      "options": [
+        "A) Standard soft athletic running shoes",
+        "B) Total Contact Casting (TCC)",
+        "C) Elastic compression stockings",
+        "D) Wearing leather dress shoes"
+      ],
+      "correct": 1,
+      "hint": "A specialized rigid cast molded closely to the lower leg and sole to distribute weight evenly.",
+      "explanation": "Total Contact Casting (TCC) is the gold standard for offloading plantar neuropathic ulcers. It increases the weight-bearing surface area over the entire sole and calf, reducing peak plantar pressure at the ulcer site by up to 80%."
+    },
+    {
+      "q": "What surgical foot amputation level is defined as disarticulation at the tarsometatarsal joint complex?",
+      "options": [
+        "A) Chopart amputation",
+        "B) Lisfranc amputation",
+        "C) Syme amputation",
+        "D) Transmetatarsal amputation (TMA)"
+      ],
+      "correct": 1,
+      "hint": "Named after the French surgeon who described tarsometatarsal disarticulation.",
+      "explanation": "Lisfranc amputation is disarticulation at the tarsometatarsal joint complex. Chopart is midtarsal (talonavicular/calcaneocuboid) disarticulation. Syme is ankle disarticulation."
+    },
+    {
+      "q": "What anatomical landmark defines a Syme amputation?",
+      "options": [
+        "A) Disarticulation at the ankle joint with removal of malleoli and preservation of the durable heel pad",
+        "B) Amputation at the mid-femur level",
+        "C) Resection of the 1st ray metatarsal bone only",
+        "D) Amputation below the knee at mid-tibia"
+      ],
+      "correct": 0,
+      "hint": "Ankle disarticulation retaining the dense calcaneal heel fat pad for end-weight-bearing.",
+      "explanation": "Syme amputation is an ankle disarticulation that trims the tibial/fibular malleoli and anchors the thick, durable heel fat pad to the distal tibia, allowing end-weight-bearing."
+    },
+    {
+      "q": "What muscle tendon Achilles intervention is frequently combined with offloading or forefoot reconstruction to reduce high forefoot plantar pressures and heal recurrent plantar ulcers?",
+      "options": [
+        "A) Percutaneous Achilles Tendon Lengthening (ATL) or Gastrocnemius Recession",
+        "B) Achilles tendon transection and excision",
+        "C) Plantar fascia release only",
+        "D) Quadriceps tendon repair"
+      ],
+      "correct": 0,
+      "hint": "Elongating a tight heel cord reduces equinus deformity and relieves forefoot pressure.",
+      "explanation": "Equinus deformity (tight Achilles tendon) shifts peak plantar pressure to the forefoot. Achilles tendon lengthening (ATL) restores dorsiflexion, dramatically reducing forefoot pressure and ulcer recurrence."
+    },
+    {
+      "q": "What simple daily self-care practice should every diabetic patient with peripheral neuropathy be instructed to perform to prevent foot ulcers?",
+      "options": [
+        "A) Walk barefoot outdoors on grass daily",
+        "B) Cut toenails deep into the lateral nail folds with sharp scissors",
+        "C) Soak feet in boiling hot water for 30 minutes every night",
+        "D) Inspect the sole of both feet and between toes daily (using a mirror if needed), inspect inside shoes before wearing, and never walk barefoot"
+      ],
+      "correct": 3,
+      "hint": "Daily visual inspection of soles and shoe interiors detects unnoticed trauma early.",
+      "explanation": "Core patient prevention education mandates: daily visual inspection of feet and toe webs (using a mirror), checking shoe interiors for foreign objects, avoiding barefoot walking, applying moisturizer to dry skin (avoiding toe webs), and proper toenail trimming."
+    }
+  ]
+}
