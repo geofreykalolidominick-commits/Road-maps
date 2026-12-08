@@ -1,71 +1,71 @@
 [
   {
-    "name": "Pediatric Shock",
+    "name": "Acute Seizures",
     "questions": [
       {
         "pts": 10,
-        "q": "What is the earliest and most consistent clinical sign of compensatory shock in children?",
+        "q": "What is the classic age range for Simple Febrile Seizures in children?",
         "options": [
-          "A) Hypotension",
-          "B) Tachycardia",
-          "C) Bradycardia",
-          "D) Anuria"
+          "A) Birth to 2 months",
+          "B) 6 months to 5 years",
+          "C) 2 years to 10 years",
+          "D) 5 years to 12 years"
         ],
         "correct": 1,
-        "hint": "Look at how the heart first compensates to keep cardiac output up before blood pressure falls.",
-        "explanation": "Tachycardia is the earliest and most consistent compensatory mechanism activated to maintain cardiac output in pediatric shock. Hypotension is a late, ominous sign indicating imminent decompensation and cardiovascular collapse."
+        "hint": "They begin after early infancy and typically resolve by early school age.",
+        "explanation": "Simple febrile seizures occur between 6 months and 5 years of age in the presence of fever (>= 38°C) without intracranial infection or prior afebrile seizures."
       },
       {
         "pts": 20,
-        "q": "What is the formula for calculating SIPA (Shock Index Pediatric Age-Adjusted)?",
+        "q": "What is the maximum number of benzodiazepine doses (including pre-hospital doses) that should be administered to a seizing child before initiating second-line anticonvulsants?",
         "options": [
-          "A) Systolic Blood Pressure / Heart Rate",
-          "B) Heart Rate / Systolic Blood Pressure",
-          "C) Mean Arterial Pressure / Heart Rate",
-          "D) Heart Rate / Diastolic Blood Pressure"
+          "A) 1 dose",
+          "B) 2 doses",
+          "C) 4 doses",
+          "D) 5 doses"
         ],
         "correct": 1,
-        "hint": "Standard shock index puts heart rate in the numerator over systolic pressure.",
-        "explanation": "SIPA is calculated as Heart Rate (bpm) divided by Systolic Blood Pressure (mmHg). It is age-adjusted because traditional adult Shock Index thresholds trigger false positives due to children's higher baseline heart rates and lower blood pressures."
+        "hint": "Count the total benzodiazepine doses before moving to second-line IV therapy.",
+        "explanation": "Acute seizure protocols dictate that a maximum of 2 appropriate doses of benzodiazepine (e.g., diazepam or midazolam) should be given before escalating to second-line intravenous agents."
       },
       {
         "pts": 30,
-        "q": "In pediatric cardiogenic shock, why is initial fluid resuscitation modified to cautious 5 mL/kg boluses rather than the standard 10–20 mL/kg boluses used in other types of shock?",
+        "q": "Which second-line intravenous anticonvulsant is explicitly contraindicated in children with Dravet syndrome?",
         "options": [
-          "A) To prevent rapid renal clearance of intravenous fluids",
-          "B) Because myocardial contractility is impaired, risking pulmonary overload and cardiac failure",
-          "C) Because fluid boluses lower systemic vascular resistance",
-          "D) To prevent systemic hypertension"
+          "A) Levetiracetam",
+          "B) Phenytoin",
+          "C) Phenobarbitone",
+          "D) Sodium Valproate"
         ],
         "correct": 1,
-        "hint": "Think about what happens to a weak pump when extra volume is pushed into it quickly.",
-        "explanation": "In cardiogenic shock, primary pump failure leads to systolic or diastolic dysfunction. Large fluid boluses can worsen pulmonary overload (causing tachypnea, hepatomegaly, and pulmonary edema), so fluid boluses are restricted to 5 mL/kg alongside early inotropic support."
+        "hint": "Dravet syndrome is associated with SCN1A sodium channel dysfunction.",
+        "explanation": "Phenytoin is a sodium channel blocker that can exacerbate seizure frequency and is explicitly contraindicated in Dravet syndrome (Severe Myoclonic Epilepsy of Infancy)."
       },
       {
         "pts": 40,
-        "q": "A 5-year-old child presents with high fever, lethargy, warm peripheries, bounding peripheral pulses, and rapid capillary refill ('blushing'). What underlying hemodynamic state and shock classification does this represent?",
+        "q": "A 2-year-old girl experiences a seizure during a viral illness with a temperature of 39.1°C. The seizure involved rhythmic twitching restricted to her left arm, lasted 18 minutes, and recurred 3 hours later. How is this seizure classified?",
         "options": [
-          "A) Cold hypovolemic shock with high systemic vascular resistance (SVR)",
-          "B) Warm distributive shock with systemic vasodilation and reduced SVR",
-          "C) Obstructive shock secondary to tension pneumothorax",
-          "D) Cardiogenic shock with low cardiac output"
+          "A) Simple febrile seizure",
+          "B) Complex febrile seizure",
+          "C) Absence seizure",
+          "D) Symptomatic afebrile epilepsy"
         ],
         "correct": 1,
-        "hint": "Warm skin and bounding pulses point toward vasodilation rather than vasoconstriction.",
-        "explanation": "Distributive shock (e.g., early septic or anaphylactic shock) is caused by systemic vasodilation due to cytokine release. This maldistribution of blood volume manifests clinically as 'warm shock' with warm extremities, bounding pulses, and rapid capillary refill."
+        "hint": "Focal onset, duration over 15 minutes, and recurrence within 24 hours are key features.",
+        "explanation": "A febrile seizure is classified as complex if it exhibits focal features, lasts longer than 15 minutes, or recurs more than once within a 24-hour period."
       },
       {
         "pts": 50,
-        "q": "A 10-year-old boy (weight 30 kg) involved in a motor vehicle collision arrives with severe abdominal pain. Vital signs: HR 140 bpm, BP 100/60 mmHg (SIPA = 1.4), CRT 4 seconds, and cool extremities. After receiving two 20 mL/kg crystalloid boluses (1200 mL total), his BP drops to 82/45 mmHg and CRT remains 4 seconds. What is the most appropriate immediate management step?",
+        "q": "An 18-month-old boy is brought to the ED with an ongoing generalized tonic-clonic seizure lasting 12 minutes. His parents administered 1 dose of rectal diazepam at home 10 minutes ago. In the ED, his airway is opened, oxygen is applied, and capillary blood glucose is 4.8 mmol/L. The child continues to seize. What is the most appropriate immediate pharmacological step?",
         "options": [
-          "A) Administer high-dose oral fluids and observe for 2 hours",
-          "B) Initiate rapid blood product transfusion, prepare vasoactive support, and escalate to PICU",
-          "C) Administer a third 20 mL/kg crystalloid bolus and recheck in 1 hour",
-          "D) Discharge home with outpatient surgical follow-up"
+          "A) Administer a second dose of benzodiazepine (e.g., IV Lorazepam 0.1 mg/kg or buccal/IN Midazolam) and prepare IV Levetiracetam or Phenytoin if seizure continues past 5 minutes",
+          "B) Immediately induce general anesthesia with continuous Thiopental infusion",
+          "C) Administer oral paracetamol syrup",
+          "D) Wait 30 minutes without further medication"
         ],
-        "correct": 1,
-        "hint": "Trauma with falling BP despite 40 mL/kg of crystalloids points to ongoing hemorrhage.",
-        "explanation": "The child has hemorrhagic shock with an elevated SIPA (>1.00 threshold for ages 7–12) that has progressed to uncompensated shock (hypotension). Refractory hemorrhagic shock despite 40 mL/kg crystalloid resuscitation requires immediate blood product administration, inotropic/vasopressor support, and PICU transfer."
+        "correct": 0,
+        "hint": "One benzodiazepine dose was given at home; glucose is normal.",
+        "explanation": "The child has received 1 pre-hospital benzodiazepine dose. The protocol requires administering a 2nd benzodiazepine dose; if the seizure persists 5 minutes after this dose, a 2nd-line agent (Levetiracetam 40–60 mg/kg or Phenytoin 18 mg/kg) must be infused."
       }
     ]
   },
@@ -140,146 +140,6 @@
     ]
   },
   {
-    "name": "Acute Seizures",
-    "questions": [
-      {
-        "pts": 10,
-        "q": "What is the classic age range for Simple Febrile Seizures in children?",
-        "options": [
-          "A) Birth to 2 months",
-          "B) 6 months to 5 years",
-          "C) 2 years to 10 years",
-          "D) 5 years to 12 years"
-        ],
-        "correct": 1,
-        "hint": "They begin after early infancy and typically resolve by early school age.",
-        "explanation": "Simple febrile seizures occur between 6 months and 5 years of age in the presence of fever (>= 38°C) without intracranial infection or prior afebrile seizures."
-      },
-      {
-        "pts": 20,
-        "q": "What is the maximum number of benzodiazepine doses (including pre-hospital doses) that should be administered to a seizing child before initiating second-line anticonvulsants?",
-        "options": [
-          "A) 1 dose",
-          "B) 2 doses",
-          "C) 4 doses",
-          "D) 5 doses"
-        ],
-        "correct": 1,
-        "hint": "Count the total benzodiazepine doses before moving to second-line IV therapy.",
-        "explanation": "Acute seizure protocols dictate that a maximum of 2 appropriate doses of benzodiazepine (e.g., diazepam or midazolam) should be given before escalating to second-line intravenous agents."
-      },
-      {
-        "pts": 30,
-        "q": "Which second-line intravenous anticonvulsant is explicitly contraindicated in children with Dravet syndrome?",
-        "options": [
-          "A) Levetiracetam",
-          "B) Phenytoin",
-          "C) Phenobarbitone",
-          "D) Sodium Valproate"
-        ],
-        "correct": 1,
-        "hint": "Dravet syndrome is associated with SCN1A sodium channel dysfunction.",
-        "explanation": "Phenytoin is a sodium channel blocker that can exacerbate seizure frequency and is explicitly contraindicated in Dravet syndrome (Severe Myoclonic Epilepsy of Infancy)."
-      },
-      {
-        "pts": 40,
-        "q": "A 2-year-old girl experiences a seizure during a viral illness with a temperature of 39.1°C. The seizure involved rhythmic twitching restricted to her left arm, lasted 18 minutes, and recurred 3 hours later. How is this seizure classified?",
-        "options": [
-          "A) Simple febrile seizure",
-          "B) Complex febrile seizure",
-          "C) Absence seizure",
-          "D) Symptomatic afebrile epilepsy"
-        ],
-        "correct": 1,
-        "hint": "Focal onset, duration over 15 minutes, and recurrence within 24 hours are key features.",
-        "explanation": "A febrile seizure is classified as complex if it exhibits focal features, lasts longer than 15 minutes, or recurs more than once within a 24-hour period."
-      },
-      {
-        "pts": 50,
-        "q": "An 18-month-old boy is brought to the ED with an ongoing generalized tonic-clonic seizure lasting 12 minutes. His parents administered 1 dose of rectal diazepam at home 10 minutes ago. In the ED, his airway is opened, oxygen is applied, and capillary blood glucose is 4.8 mmol/L. The child continues to seize. What is the most appropriate immediate pharmacological step?",
-        "options": [
-          "A) Administer a second dose of benzodiazepine (e.g., IV Lorazepam 0.1 mg/kg or buccal/IN Midazolam) and prepare IV Levetiracetam or Phenytoin if seizure continues past 5 minutes",
-          "B) Immediately induce general anesthesia with continuous Thiopental infusion",
-          "C) Administer oral paracetamol syrup",
-          "D) Wait 30 minutes without further medication"
-        ],
-        "correct": 0,
-        "hint": "One benzodiazepine dose was given at home; glucose is normal.",
-        "explanation": "The child has received 1 pre-hospital benzodiazepine dose. The protocol requires administering a 2nd benzodiazepine dose; if the seizure persists 5 minutes after this dose, a 2nd-line agent (Levetiracetam 40–60 mg/kg or Phenytoin 18 mg/kg) must be infused."
-      }
-    ]
-  },
-  {
-    "name": "Congestive Cardiac Failure (CCF)",
-    "questions": [
-      {
-        "pts": 10,
-        "q": "What is the most common physiological cause of Congestive Heart Failure (CHF) in pediatric patients?",
-        "options": [
-          "A) Primary diastolic stiffness",
-          "B) Volume overload",
-          "C) Cor pulmonale",
-          "D) Systemic hypertension"
-        ],
-        "correct": 1,
-        "hint": "Left-to-right shunts increase blood flow through the pulmonary circuit and left heart.",
-        "explanation": "Volume overload (commonly secondary to congenital left-to-right structural shunts like VSD or PDA) is the single most common cause of CHF in children."
-      },
-      {
-        "pts": 20,
-        "q": "What is the primary cellular mechanism of action of Digitalis (Digoxin) in managing heart failure?",
-        "options": [
-          "A) Inhibits Angiotensin-Converting Enzyme (ACE)",
-          "B) Inhibits membrane Na+,K+-ATPase, increasing intracellular Ca2+ to improve myocardial contractility",
-          "C) Blocks beta-1 adrenergic receptors to reduce heart rate",
-          "D) Promotes potassium loss in the loop of Henle"
-        ],
-        "correct": 1,
-        "hint": "More intracellular calcium during systole strengthens cardiac muscle contraction.",
-        "explanation": "Digitalis inhibits the Na+,K+-ATPase pump, resulting in increased intracellular calcium concentration, which enhances myocardial contractility (positive inotropic effect)."
-      },
-      {
-        "pts": 30,
-        "q": "Which clinical sign is specifically indicative of RIGHT-sided venous congestion in a child with heart failure?",
-        "options": [
-          "A) Pulmonary edema and crackles",
-          "B) Hepatomegaly",
-          "C) Grunting and intercostal retractions",
-          "D) Tachypnea"
-        ],
-        "correct": 1,
-        "hint": "Systemic venous backup affects organs draining into the right atrium.",
-        "explanation": "Right-sided heart failure leads to systemic venous congestion, manifesting as hepatomegaly, ascites, jugular venous distension, and peripheral edema. Left-sided failure causes pulmonary venous congestion (tachypnea, grunting, retractions, pulmonary edema)."
-      },
-      {
-        "pts": 40,
-        "q": "A 2-month-old infant with a large Ventricular Septal Defect (VSD) exhibits feeding intolerance, forehead sweating, tachypnea, and cardiomegaly. Which pharmacological combination directly addresses reducing PRELOAD and AFTERLOAD respectively?",
-        "options": [
-          "A) Digoxin and Dopamine",
-          "B) Furosemide (loop diuretic) and Captopril (ACE inhibitor)",
-          "C) Spironolactone and Dobutamine",
-          "D) Propranolol and Epinephrine"
-        ],
-        "correct": 1,
-        "hint": "One drug reduces intravascular volume; the other reduces systemic vascular resistance.",
-        "explanation": "Furosemide promotes renal salt/water excretion to reduce intravascular volume (preload reduction). Captopril inhibits angiotensin II production, causing arterial vasodilation and reducing systemic vascular resistance (afterload reduction)."
-      },
-      {
-        "pts": 50,
-        "q": "A full-term 2-week-old neonate presents with sudden circulatory collapse, severe tachypnea, weak femoral pulses, and hepatomegaly. Upper extremity blood pressure is 88/56 mmHg, while lower extremity blood pressure is 52/30 mmHg. Echocardiography reveals left-sided pressure overload. What structural lesion is responsible for this acute presentation?",
-        "options": [
-          "A) Large Atrial Septal Defect (ASD)",
-          "B) Coarctation of the Aorta",
-          "C) Tetralogy of Fallot",
-          "D) Acute Rheumatic Carditis"
-        ],
-        "correct": 1,
-        "hint": "Compare the upper limb BP and pulses with the lower limb BP and femoral pulses.",
-        "explanation": "Coarctation of the Aorta is a severe left-sided obstructive lesion that causes acute pressure overload and heart failure in full-term neonates upon ductal closure. It produces a characteristic blood pressure gradient and pulse discrepancy between upper and lower extremities."
-      }
-    ]
-  },
-  {
     "name": "Cardiopulmonary Resuscitation (CPR)",
     "questions": [
       {
@@ -350,77 +210,427 @@
     ]
   },
   {
-    "name": "Intrauterine (TORCH) Infections",
+    "name": "Childhood Lymphomas",
     "questions": [
       {
         "pts": 10,
-        "q": "Which congenital TORCH infection is classically associated with the triad of Cataracts, Sensorineural Hearing Loss, and Cardiac defects (e.g., PDA)?",
+        "q": "What pathognomonic cell type is the microscopic histological hallmark required for the definitive diagnosis of Hodgkin Lymphoma?",
         "options": [
-          "A) Congenital Cytomegalovirus",
-          "B) Congenital Rubella Syndrome",
-          "C) Congenital Toxoplasmosis",
-          "D) Congenital Syphilis"
+          "A) Auer rod-containing myeloblast",
+          "B) Reed-Sternberg cell (multinucleated giant B-cell with 'owl-eye' nucleoli)",
+          "C) Smudge cell",
+          "D) Gaucher cell"
         ],
         "correct": 1,
-        "hint": "Gregg triad classic presentation.",
-        "explanation": "Congenital Rubella Syndrome presents with the classic triad of Eye defects (cataracts, glaucoma), Ear defects (sensorineural hearing loss in 80%), and Heart defects (PDA, pulmonary artery stenosis)."
+        "hint": "A large multinucleated cell with prominent inclusion-like nucleoli resembling owl eyes.",
+        "explanation": "The histological hallmark of Hodgkin Lymphoma is the Reed-Sternberg cell, a giant binucleated or multinucleated B-cell with prominent inclusion-like nucleoli giving a characteristic 'owl-eye' appearance."
       },
       {
         "pts": 20,
-        "q": "What is the gold standard diagnostic test to confirm Congenital Cytomegalovirus (cCMV) in a newborn?",
+        "q": "Which infectious pathogen is strongly associated with almost 100% of endemic cases of Burkitt Lymphoma presenting as jaw or facial bone tumors in equatorial regions?",
         "options": [
-          "A) Maternal serum IgG ELISA at 6 months",
-          "B) Viral PCR or spin-enhanced culture of neonatal urine or saliva within the first 3 weeks of life",
-          "C) Skull X-ray at 1 year of age",
-          "D) Tzanck smear of umbilical cord blood"
+          "A) Cytomegalovirus (CMV)",
+          "B) Epstein-Barr Virus (EBV)",
+          "C) Human Immunodeficiency Virus (HIV) alone",
+          "D) Hepatitis B Virus (HBV)"
         ],
         "correct": 1,
-        "hint": "Timing within the first 21 days distinguishes congenital from postnatal infection.",
-        "explanation": "Gold standard diagnosis of cCMV requires viral detection via PCR or spin-enhanced culture of urine or saliva obtained within the first 21 days (3 weeks) of life."
+        "hint": "A oncogenic herpesvirus responsible for infectious mononucleosis.",
+        "explanation": "Epstein-Barr Virus (EBV) is strongly linked to endemic Burkitt Lymphoma, found in nearly 100% of endemic cases which characteristically present as rapidly expanding jaw or maxillary tumors in children in equatorial regions."
       },
       {
         "pts": 30,
-        "q": "Which clinical constellation forms the 'Hutchinson Triad' seen in Late Congenital Syphilis?",
+        "q": "What characteristic cytogenetic translocation and classical histological pattern define Burkitt Lymphoma?",
         "options": [
-          "A) Blueberry muffin spots, microcephaly, and cataracts",
-          "B) Hutchinson incisors, Interstitial keratitis, and Eighth nerve deafness",
-          "C) Snuffles, palmar vesiculobullous rash, and pseudoparalysis",
-          "D) Chorioretinitis, hydrocephalus, and intracranial calcifications"
+          "A) t(9;22) BCR-ABL translocation; 'starry sky' appearance",
+          "B) t(8;14) MYC-IGH translocation; 'starry sky' pattern of tingible body macrophages ingesting apoptotic debris",
+          "C) t(15;17) PML-RARA translocation; 'popcorn cell' pattern",
+          "D) t(11;22) EWSR1 translocation; 'pseudorosette' pattern"
         ],
         "correct": 1,
-        "hint": "Look for dental, corneal, and auditory findings.",
-        "explanation": "Late congenital syphilis (manifesting after 2 years of life) is characterized by the Hutchinson Triad: Hutchinson incisors, interstitial keratitis, and 8th cranial nerve sensorineural deafness."
+        "hint": "Involves the MYC proto-oncogene on chromosome 8 and immunoglobulin heavy chain gene on chromosome 14.",
+        "explanation": "Burkitt Lymphoma is characterized by the t(8;14)(q24;q32) translocation driving MYC overexpression, and a 'starry sky' histological pattern created by pale tingible body macrophages scattered among densely packed apoptotic tumor cells."
       },
       {
         "pts": 40,
-        "q": "A newborn exhibits intrauterine growth restriction, hepatoesplenomegaly, jaundice, and purpuric 'blueberry muffin' skin lesions. Ophthalmic exam shows 'cottage cheese with ketchup' peripheral chorioretinitis. Head CT reveals periventricular calcifications. What is the diagnosis and WHO-recommended 6-month treatment regimen?",
+        "q": "Under the Ann Arbor Staging System for Lymphomas, how is Stage III disease defined?",
         "options": [
-          "A) Congenital Toxoplasmosis; treat with oral Pyrimethamine, Sulfadiazine, and Folinic acid",
-          "B) Congenital Cytomegalovirus (cCMV); treat with oral Valganciclovir (16 mg/kg BID for 6 months)",
-          "C) Congenital Syphilis; treat with single-dose Benzathine Penicillin",
-          "D) Congenital Varicella; treat with topical Acyclovir"
+          "A) Involvement of a single lymph node region or single extranodal organ",
+          "B) Involvement of two or more lymph node regions on the same side of the diaphragm",
+          "C) Involvement of lymph node regions on BOTH sides of the diaphragm, which may also include the spleen",
+          "D) Multifocal, disseminated involvement of one or more extralymphatic organs"
         ],
-        "correct": 1,
-        "hint": "Periventricular calcifications point to CMV rather than diffuse calcifications.",
-        "explanation": "Periventricular calcifications, 'cottage cheese with ketchup' chorioretinitis, and blueberry muffin spots are characteristic of cCMV. WHO guidelines recommend a 6-month course of oral Valganciclovir (16 mg/kg BID)."
+        "correct": 2,
+        "hint": "Check the position of affected lymph node regions relative to the diaphragm.",
+        "explanation": "In the Ann Arbor staging system, Stage I is a single node region; Stage II is ≥2 node regions on the same side of the diaphragm; Stage III is nodal involvement on both sides of the diaphragm (above and below); and Stage IV is diffuse extranodal visceral/marrow involvement."
       },
       {
         "pts": 50,
-        "q": "A 2-week-old infant born via normal vaginal delivery presents with clusters of cutaneous vesicles on an erythematous base, lethargy, poor feeding, and focal motor seizures. CSF analysis reveals hemorrhagic fluid with mononuclear pleocytosis. What is the diagnosis, primary route of transmission, and emergency antiviral regimen?",
+        "q": "A 7-year-old boy presents with acute abdominal pain, distension, and an ileocecal mass acting as a lead point for intussusception. Biopsy confirms high-grade Non-Hodgkin Lymphoma (Burkitt type) with a serum LDH >1000 U/L. What metabolic emergency must be actively prevented before and during multi-agent systemic chemotherapy?",
         "options": [
-          "A) Congenital Syphilis via transplacental route; Benzylpenicillin IV for 10 days",
-          "B) Neonatal Herpes Simplex Virus (HSV) CNS/disseminated disease acquired intrapartum; IV Acyclovir (20 mg/kg Q8H for 21 days) followed by oral acyclovir for 6 months",
-          "C) Congenital Rubella acquired postpartum; oral Valganciclovir",
-          "D) Congenital Toxoplasmosis acquired via cat litter; Pyrimethamine"
+          "A) Isolated Hypocalcemia alone",
+          "B) Acute Tumor Lysis Syndrome (TLS) secondary to massive rapid tumor cell breakdown",
+          "C) Hyperglycemic Hyperosmolar State",
+          "D) Thyroid storm"
         ],
         "correct": 1,
-        "hint": "Grouped vesicles, seizures, and hemorrhagic CSF in a 2-week-old suggest HSV.",
-        "explanation": "Most neonatal HSV infections (85%) are acquired intrapartum during transit through an infected birth canal. Vesicular clusters, seizures, and hemorrhagic CSF signify CNS/disseminated HSV disease requiring high-dose IV Acyclovir (20 mg/kg Q8H for 21 days), followed by 6 months of suppressive oral acyclovir."
+        "hint": "Burkitt lymphoma has an extremely fast doubling time, carrying high risk of hyperuricemia, hyperkalemia, and renal failure during induction.",
+        "explanation": "Burkitt Lymphoma has an extremely high cell proliferation rate (doubling time ~24 hours). Rapid spontaneous or treatment-induced cell lysis releases massive potassium, phosphate, and nucleic acids (uric acid), putting the patient at critical risk for Tumor Lysis Syndrome (TLS) requiring hyperhydration and uric acid-lowering therapy."
       }
     ]
   },
   {
-    "name": "Pediatric Immunization",
+    "name": "Childhood Malignancies",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What global target survival rate was established by the WHO Global Initiative for Childhood Cancer to be achieved worldwide for children with cancer by the year 2030?",
+        "options": [
+          "A) At least 30%",
+          "B) At least 60%",
+          "C) 85%",
+          "D) 100%"
+        ],
+        "correct": 1,
+        "hint": "The initiative aims to substantially reduce the survival gap between HICs and LMICs.",
+        "explanation": "Launched in 2018 by WHO and St. Jude Children's Research Hospital, the Global Initiative for Childhood Cancer aims to reach at least a 60% global survival rate for children with cancer by 2030."
+      },
+      {
+        "pts": 20,
+        "q": "What is the primary fundamental difference in the underlying etiology of childhood cancers compared to adult cancers?",
+        "options": [
+          "A) Childhood cancers are mostly caused by long-term tobacco and dietary exposures",
+          "B) Childhood cancers stem primarily from early genomic alterations/mutations occurring early in life or in utero, whereas adult cancers are strongly linked to lifestyle and environmental risk factors accumulated over decades",
+          "C) Childhood cancers are universally preventable by routine childhood immunizations",
+          "D) Adult cancers are non-malignant, whereas childhood cancers are always metastatic"
+        ],
+        "correct": 1,
+        "hint": "Pediatric tumors develop from embryonal or early developmental gene changes rather than modifiable environmental habits.",
+        "explanation": "Childhood cancers generally result from early genomic changes (DNA alterations in embryonic or progenitor cells), making lifestyle-based primary prevention ineffective, unlike adult cancers which correlate heavily with modifiable environmental and lifestyle exposures."
+      },
+      {
+        "pts": 30,
+        "q": "Which clinical Red Flag combination should prompt immediate evaluation for underlying pediatric leukemia or bone marrow infiltration?",
+        "options": [
+          "A) Jaundice, pruritus, and ascending paralysis",
+          "B) Pallor, fever unresponsive to antibiotics (>2 weeks), unexplained bleeding/petechiae, and persistent bone pain",
+          "C) Cough, wheezing, and hyperaeration on chest X-ray",
+          "D) Polyuria, polydipsia, and weight gain"
+        ],
+        "correct": 1,
+        "hint": "Reflects bone marrow suppression across red cells, white cells, and platelets, combined with leukemic expansion.",
+        "explanation": "The clinical cluster of pallor (anemia), persistent/unresponsive fever (neutropenia/leukemia), mucosal/cutaneous bleeding or petechiae (thrombocytopenia), and bone pain (marrow expansion) is a classic red flag for pediatric leukemia."
+      },
+      {
+        "pts": 40,
+        "q": "According to clinical practice guidelines, when should Paediatric Palliative Care be introduced for a child diagnosed with cancer?",
+        "options": [
+          "A) Only when all active curative therapies have failed and death is imminent within 24 hours",
+          "B) At the time of diagnosis and integrated continuously throughout active treatment and care, regardless of whether treatment is given with curative intent",
+          "C) Only if the parents refuse surgical resection",
+          "D) Palliative care is strictly prohibited in pediatric patients"
+        ],
+        "correct": 1,
+        "hint": "Palliative care focuses on symptom control and quality of life alongside active curative intent.",
+        "explanation": "Pediatric palliative care is an essential component of comprehensive oncology care that begins at diagnosis and continues alongside disease-directed therapies to relieve physical, emotional, and social suffering."
+      },
+      {
+        "pts": 50,
+        "q": "A 5-year-old child in a rural district clinic presents with a 4-week history of a 3 cm hard, non-tender, fixed right cervical lymph node that has failed to decrease in size after a 10-day course of amoxicillin. The child has lost 2 kg and reports drenching night sweats. What is the appropriate clinical management pathway?",
+        "options": [
+          "A) Reassure parents that pediatric lymph node enlargement is always benign and observe for 6 months",
+          "B) Recognize Red Flag features (node >2 cm, hard, fixed, persistent >4 weeks, B-symptoms); order Chest X-ray, Ultrasound/CT, and refer for tissue Biopsy / Histopathology to rule out Lymphoma",
+          "C) Prescribe another 4-week course of oral antibiotics without testing",
+          "D) Perform an immediate incision and drainage under local anesthesia at the primary clinic"
+        ],
+        "correct": 1,
+        "hint": "A large, hard, non-tender node persisting >2-4 weeks with B-symptoms requires mandatory oncology workup.",
+        "explanation": "A lymph node >2 cm, hard/fixed, non-tender, persistent >2–4 weeks despite antibiotics, accompanied by B-symptoms (weight loss, night sweats), meets absolute Red Flag criteria for malignancy, requiring urgent imaging and excisional biopsy for histopathological confirmation."
+      }
+    ]
+  },
+  {
+    "name": "Congestive Cardiac Failure",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common physiological cause of Congestive Heart Failure (CHF) in pediatric patients?",
+        "options": [
+          "A) Primary diastolic stiffness",
+          "B) Volume overload",
+          "C) Cor pulmonale",
+          "D) Systemic hypertension"
+        ],
+        "correct": 1,
+        "hint": "Left-to-right shunts increase blood flow through the pulmonary circuit and left heart.",
+        "explanation": "Volume overload (commonly secondary to congenital left-to-right structural shunts like VSD or PDA) is the single most common cause of CHF in children."
+      },
+      {
+        "pts": 20,
+        "q": "What is the primary cellular mechanism of action of Digitalis (Digoxin) in managing heart failure?",
+        "options": [
+          "A) Inhibits Angiotensin-Converting Enzyme (ACE)",
+          "B) Inhibits membrane Na+,K+-ATPase, increasing intracellular Ca2+ to improve myocardial contractility",
+          "C) Blocks beta-1 adrenergic receptors to reduce heart rate",
+          "D) Promotes potassium loss in the loop of Henle"
+        ],
+        "correct": 1,
+        "hint": "More intracellular calcium during systole strengthens cardiac muscle contraction.",
+        "explanation": "Digitalis inhibits the Na+,K+-ATPase pump, resulting in increased intracellular calcium concentration, which enhances myocardial contractility (positive inotropic effect)."
+      },
+      {
+        "pts": 30,
+        "q": "Which clinical sign is specifically indicative of RIGHT-sided venous congestion in a child with heart failure?",
+        "options": [
+          "A) Pulmonary edema and crackles",
+          "B) Hepatomegaly",
+          "C) Grunting and intercostal retractions",
+          "D) Tachypnea"
+        ],
+        "correct": 1,
+        "hint": "Systemic venous backup affects organs draining into the right atrium.",
+        "explanation": "Right-sided heart failure leads to systemic venous congestion, manifesting as hepatomegaly, ascites, jugular venous distension, and peripheral edema. Left-sided failure causes pulmonary venous congestion (tachypnea, grunting, retractions, pulmonary edema)."
+      },
+      {
+        "pts": 40,
+        "q": "A 2-month-old infant with a large Ventricular Septal Defect (VSD) exhibits feeding intolerance, forehead sweating, tachypnea, and cardiomegaly. Which pharmacological combination directly addresses reducing PRELOAD and AFTERLOAD respectively?",
+        "options": [
+          "A) Digoxin and Dopamine",
+          "B) Furosemide (loop diuretic) and Captopril (ACE inhibitor)",
+          "C) Spironolactone and Dobutamine",
+          "D) Propranolol and Epinephrine"
+        ],
+        "correct": 1,
+        "hint": "One drug reduces intravascular volume; the other reduces systemic vascular resistance.",
+        "explanation": "Furosemide promotes renal salt/water excretion to reduce intravascular volume (preload reduction). Captopril inhibits angiotensin II production, causing arterial vasodilation and reducing systemic vascular resistance (afterload reduction)."
+      },
+      {
+        "pts": 50,
+        "q": "A full-term 2-week-old neonate presents with sudden circulatory collapse, severe tachypnea, weak femoral pulses, and hepatomegaly. Upper extremity blood pressure is 88/56 mmHg, while lower extremity blood pressure is 52/30 mmHg. Echocardiography reveals left-sided pressure overload. What structural lesion is responsible for this acute presentation?",
+        "options": [
+          "A) Large Atrial Septal Defect (ASD)",
+          "B) Coarctation of the Aorta",
+          "C) Tetralogy of Fallot",
+          "D) Acute Rheumatic Carditis"
+        ],
+        "correct": 1,
+        "hint": "Compare the upper limb BP and pulses with the lower limb BP and femoral pulses.",
+        "explanation": "Coarctation of the Aorta is a severe left-sided obstructive lesion that causes acute pressure overload and heart failure in full-term neonates upon ductal closure. It produces a characteristic blood pressure gradient and pulse discrepancy between upper and lower extremities."
+      }
+    ]
+  },
+  {
+    "name": "Down Syndrome",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common genetic mechanism causing Down syndrome, accounting for approximately 95% of cases?",
+        "options": [
+          "A) Robertsonian translocation",
+          "B) Meiotic nondisjunction of chromosome 21",
+          "C) Mitotic nondisjunction causing mosaicism",
+          "D) Microdeletion on chromosome 21"
+        ],
+        "correct": 1,
+        "hint": "It leads to an extra copy of chromosome 21 in all gametes during meiosis.",
+        "explanation": "In Down syndrome, 95% of cases are caused by meiotic nondisjunction of the 21st chromosome during gametogenesis, leading to complete trisomy 21. Translocations account for ~4% and mosaicism for ~1%."
+      },
+      {
+        "pts": 20,
+        "q": "Which set of dysmorphic findings is part of Hall's criteria for suspecting Down syndrome in a newborn?",
+        "options": [
+          "A) Clenched hands with overlapping fingers, rocker-bottom feet, and micrognathia",
+          "B) Hypotonia, flat facial profile, upward slanting palpebral fissures, and single palmar crease",
+          "C) Webbed neck, low posterior hairline, and broad chest with widely spaced nipples",
+          "D) Tall stature, eunuchoid proportions, and small firm testes"
+        ],
+        "correct": 1,
+        "hint": "Hall's criteria includes 10 classic physical signs; having 6 or more creates high clinical suspicion.",
+        "explanation": "Hall's criteria for Down syndrome includes poor Moro reflex, hypotonia, flat facial profile, upward slanting palpebral fissures, simple small ears, redundant neck skin, single palmar crease, hyperextensible joints, abnormal pelvis radiograph, and hypoplasia of the 5th finger."
+      },
+      {
+        "pts": 30,
+        "q": "What gastrointestinal anatomical anomaly occurs in approximately 12% of children with Down syndrome, presenting in the neonatal period with bilious vomiting and a 'double bubble' sign on erect abdominal X-ray?",
+        "options": [
+          "A) Annular pancreas",
+          "B) Duodenal atresia",
+          "C) Hirschsprung disease",
+          "D) Tracheoesophageal fistula"
+        ],
+        "correct": 1,
+        "hint": "It causes congenital upper intestinal obstruction in newborns.",
+        "explanation": "Duodenal atresia occurs in approximately 12% of neonates with Down syndrome and presents with neonatal bilious vomiting and a characteristic 'double bubble' sign on erect abdominal radiography."
+      },
+      {
+        "pts": 40,
+        "q": "A 4-month-old infant with confirmed Down syndrome presents with poor weight gain, diaphoresis during feeds, tachypnea, and an active precordium. Echocardiography confirms an endocardial cushion defect (atrioventricular septal defect). What proportion of Down syndrome infants with congenital heart anomalies succumb during infancy if unmanaged?",
+        "options": [
+          "A) 10%",
+          "B) 25%",
+          "C) 50%",
+          "D) 80%"
+        ],
+        "correct": 2,
+        "hint": "Cardiac anomalies represent the primary cause of mortality in Down syndrome infants.",
+        "explanation": "Congenital cardiac anomalies (such as AVSD/endocardial cushion defects, VSD, ASD) are major complications in Down syndrome, and approximately 50% of infants with cardiac anomalies die during infancy if unmanaged."
+      },
+      {
+        "pts": 50,
+        "q": "A couple who previously had a child with Down syndrome undergo genetic counseling. Karyotyping of the child reveals a Robertsonian translocation t(14;21), and the mother is found to be a balanced carrier. What is the risk of Down syndrome in their next pregnancy when the mother is a carrier?",
+        "options": [
+          "A) 1% to 2%",
+          "B) 5% to 15%",
+          "C) 50%",
+          "D) 100%"
+        ],
+        "correct": 1,
+        "hint": "When transmitted specifically by carrier mothers in t(14;21), the risk is moderately elevated above baseline non-disjunction.",
+        "explanation": "For Robertsonian translocations such as t(14;21), the recurrence risk is 5–15% when transmitted by a carrier mother (whereas if a parent carries a 21;21 translocation, the risk is 100%)."
+      }
+    ]
+  },
+  {
+    "name": "Edwards Syndrome",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the chromosomal abnormality responsible for Edwards syndrome?",
+        "options": [
+          "A) Trisomy 13",
+          "B) Trisomy 18",
+          "C) Trisomy 21",
+          "D) 45,X"
+        ],
+        "correct": 1,
+        "hint": "It is the second most common autosomal trisomy after Down syndrome.",
+        "explanation": "Edwards syndrome is a genetic condition caused by trisomy 18 (having three copies of chromosome 18)."
+      },
+      {
+        "pts": 20,
+        "q": "Which combination of external dysmorphic physical features is characteristic for Edwards syndrome on physical examination of a newborn?",
+        "options": [
+          "A) Prominent occiput, low-set malformed ears, clenched hands with overlapping fingers, and rocker-bottom feet",
+          "B) Mongoloid slanting palpebral fissures, single transverse palmar crease, and sandal gap",
+          "C) Lymphedema of hands and feet, webbed neck, and broad chest with widely spaced nipples",
+          "D) Macroglossia, omphalocele, and ear lobe creases"
+        ],
+        "correct": 0,
+        "hint": "Look for characteristic hand positioning and foot shape along with cranial features.",
+        "explanation": "Edwards syndrome typically presents with a prominent occiput, micrognathia, low-set dysplastic ears, clenched hands with overlapping fingers (2nd over 3rd, 5th over 4th), short sternum, and rocker-bottom feet."
+      },
+      {
+        "pts": 30,
+        "q": "What is the reported female-to-male sex ratio among live-born infants with Edwards syndrome?",
+        "options": [
+          "A) 1:1",
+          "B) 2:1",
+          "C) 4:1",
+          "D) 10:1"
+        ],
+        "correct": 2,
+        "hint": "Females have a higher survival rate to live birth.",
+        "explanation": "Among live-born infants with Edwards syndrome, there is a 4:1 female-to-male preponderance (girls to boys)."
+      },
+      {
+        "pts": 40,
+        "q": "What gold standard diagnostic investigation confirms the diagnosis of full trisomy 18 (47,XX,+18 or 47,XY,+18)?",
+        "options": [
+          "A) Polymerase chain reaction (PCR)",
+          "B) Karyotyping",
+          "C) Serum alpha-fetoprotein assay",
+          "D) Echocardiography"
+        ],
+        "correct": 1,
+        "hint": "Cytogenetic analysis of peripheral blood or prenatal cells provides definitive confirmation.",
+        "explanation": "Karyotyping is the gold standard diagnostic investigation that confirms trisomy 18 by demonstrating 47 chromosomes with an extra chromosome 18."
+      },
+      {
+        "pts": 50,
+        "q": "A newborn born at 38 weeks gestation weighs 1.6 kg (severe IUGR). Physical exam reveals microcephaly, prominent occiput, micrognathia, clenched fists with overlapping digits, and a loud pansystolic murmur. Echocardiogram reveals a VSD and PDA. What is the overall survival prognosis for live-born infants with Edwards syndrome beyond their 1st birthday?",
+        "options": [
+          "A) Less than 10%",
+          "B) 25% to 30%",
+          "C) 50%",
+          "D) Over 80%"
+        ],
+        "correct": 0,
+        "hint": "The vast majority of live-born infants die within the first weeks or months of life.",
+        "explanation": "Edwards syndrome carries a grave prognosis; >95% of pregnancies miscarry, and of those born alive, <10% (about 13 in 100 in some cohorts) survive past their 1st birthday."
+      }
+    ]
+  },
+  {
+    "name": "Glomerular Diseases",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the classic laboratory hallmark defining nephrotic-range proteinuria in children?",
+        "options": [
+          "A) Urinary protein loss ≥ 1 g/day",
+          "B) Urinary protein loss ≥ 3 g/day (or 3+ to 4+ on dipstick / 24-hour urine protein > 2 g/day)",
+          "C) Urinary protein loss < 0.5 g/day",
+          "D) Isolated microalbuminuria"
+        ],
+        "correct": 1,
+        "hint": "Massive urinary protein loss causes hypoalbuminemia and generalized edema.",
+        "explanation": "The hallmark of nephrotic syndrome is nephrotic-range proteinuria (≥ 3 g/day or 3+ to 4+ on dipstick / >2 g/day in 24-hour urine collection), accompanied by hypoalbuminemia, hyperlipidemia, and edema."
+      },
+      {
+        "pts": 20,
+        "q": "What is the most common cause of primary Nephrotic Syndrome in children, accounting for >80% of cases?",
+        "options": [
+          "A) Focal Segmental Glomerulosclerosis (FSGS)",
+          "B) Minimal Change Disease (MCNS)",
+          "C) Membranous Nephropathy",
+          "D) IgA Nephropathy"
+        ],
+        "correct": 1,
+        "hint": "It responds dramatically to corticosteroid therapy in the majority of pediatric patients.",
+        "explanation": "Minimal Change Nephrotic Syndrome (MCNS) is the primary cause of nephrotic syndrome in children, accounting for >80% of pediatric idiopathic cases."
+      },
+      {
+        "pts": 30,
+        "q": "A 7-year-old boy presents with sudden onset of smoky, cola-colored urine, facial puffiness, and headache 10 days after recovering from streptococcal pharyngitis. What serum complement abnormality is characteristically present in >90% of patients during the first 2 weeks of Acute Post-Streptococcal Glomerulonephritis (PSGN)?",
+        "options": [
+          "A) Persistently elevated Serum C3 for >6 months",
+          "B) Low Serum C3 complement level (depressed CH50)",
+          "C) Markedly elevated Serum C4 with normal C3",
+          "D) Complete absence of Factor H"
+        ],
+        "correct": 1,
+        "hint": "Alternative pathway complement activation leads to transient hypocomplementemia that normalizes in 6 to 8 weeks.",
+        "explanation": "In PSGN, Serum C3 (and CH50) is depressed in >90% of patients during the acute phase (first 2 weeks) due to complement consumption, typically returning to normal levels within 6–8 weeks."
+      },
+      {
+        "pts": 40,
+        "q": "What renal biopsy finding on electron microscopy is characteristic of Acute Post-Streptococcal Glomerulonephritis?",
+        "options": [
+          "A) Podocyte foot process effacement without immune deposits",
+          "B) Subepithelial electron-dense 'humps' on the glomerular basement membrane",
+          "C) Linear IgG deposition along the capillary basement membrane",
+          "D) Mesangial IgA deposits alone"
+        ],
+        "correct": 1,
+        "hint": "Immune complexes deposit on the epithelial side of the basement membrane.",
+        "explanation": "Electron microscopy in PSGN demonstrates characteristic subepithelial electron-dense deposits ('humps') on the epithelial side of the glomerular basement membrane, along with endothelial and mesangial cell proliferation."
+      },
+      {
+        "pts": 50,
+        "q": "A 6-year-old child with PSGN develops a blood pressure of 150/100 mmHg (>30% above 95th percentile), severe headache, somnolence, and vomiting. What is the priority immediate management principle for this hypertensive emergency?",
+        "options": [
+          "A) Immediate high-dose corticosteroid bolus",
+          "B) Sodium, potassium, and fluid restriction along with antihypertensives and loop diuretics to control blood pressure and ECF volume",
+          "C) Rapid IV fluid loading with 0.9% Normal Saline 20 mL/kg",
+          "D) Immediate renal transplantation"
+        ],
+        "correct": 1,
+        "hint": "Hypertensive encephalopathy and hypervolemia require fluid restriction, diuretics, and antihypertensives.",
+        "explanation": "Management of acute PSGN with severe hypertension or hypertensive emergency centers on strict fluid, sodium, and potassium restriction, along with loop diuretics (e.g., furosemide) and antihypertensives to reduce extracellular fluid volume and blood pressure."
+      }
+    ]
+  },
+  {
+    "name": "Immunization",
     "questions": [
       {
         "pts": 10,
@@ -560,6 +770,216 @@
     ]
   },
   {
+    "name": "Intrauterine (TORCH) Infections",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "Which congenital TORCH infection is classically associated with the triad of Cataracts, Sensorineural Hearing Loss, and Cardiac defects (e.g., PDA)?",
+        "options": [
+          "A) Congenital Cytomegalovirus",
+          "B) Congenital Rubella Syndrome",
+          "C) Congenital Toxoplasmosis",
+          "D) Congenital Syphilis"
+        ],
+        "correct": 1,
+        "hint": "Gregg triad classic presentation.",
+        "explanation": "Congenital Rubella Syndrome presents with the classic triad of Eye defects (cataracts, glaucoma), Ear defects (sensorineural hearing loss in 80%), and Heart defects (PDA, pulmonary artery stenosis)."
+      },
+      {
+        "pts": 20,
+        "q": "What is the gold standard diagnostic test to confirm Congenital Cytomegalovirus (cCMV) in a newborn?",
+        "options": [
+          "A) Maternal serum IgG ELISA at 6 months",
+          "B) Viral PCR or spin-enhanced culture of neonatal urine or saliva within the first 3 weeks of life",
+          "C) Skull X-ray at 1 year of age",
+          "D) Tzanck smear of umbilical cord blood"
+        ],
+        "correct": 1,
+        "hint": "Timing within the first 21 days distinguishes congenital from postnatal infection.",
+        "explanation": "Gold standard diagnosis of cCMV requires viral detection via PCR or spin-enhanced culture of urine or saliva obtained within the first 21 days (3 weeks) of life."
+      },
+      {
+        "pts": 30,
+        "q": "Which clinical constellation forms the 'Hutchinson Triad' seen in Late Congenital Syphilis?",
+        "options": [
+          "A) Blueberry muffin spots, microcephaly, and cataracts",
+          "B) Hutchinson incisors, Interstitial keratitis, and Eighth nerve deafness",
+          "C) Snuffles, palmar vesiculobullous rash, and pseudoparalysis",
+          "D) Chorioretinitis, hydrocephalus, and intracranial calcifications"
+        ],
+        "correct": 1,
+        "hint": "Look for dental, corneal, and auditory findings.",
+        "explanation": "Late congenital syphilis (manifesting after 2 years of life) is characterized by the Hutchinson Triad: Hutchinson incisors, interstitial keratitis, and 8th cranial nerve sensorineural deafness."
+      },
+      {
+        "pts": 40,
+        "q": "A newborn exhibits intrauterine growth restriction, hepatoesplenomegaly, jaundice, and purpuric 'blueberry muffin' skin lesions. Ophthalmic exam shows 'cottage cheese with ketchup' peripheral chorioretinitis. Head CT reveals periventricular calcifications. What is the diagnosis and WHO-recommended 6-month treatment regimen?",
+        "options": [
+          "A) Congenital Toxoplasmosis; treat with oral Pyrimethamine, Sulfadiazine, and Folinic acid",
+          "B) Congenital Cytomegalovirus (cCMV); treat with oral Valganciclovir (16 mg/kg BID for 6 months)",
+          "C) Congenital Syphilis; treat with single-dose Benzathine Penicillin",
+          "D) Congenital Varicella; treat with topical Acyclovir"
+        ],
+        "correct": 1,
+        "hint": "Periventricular calcifications point to CMV rather than diffuse calcifications.",
+        "explanation": "Periventricular calcifications, 'cottage cheese with ketchup' chorioretinitis, and blueberry muffin spots are characteristic of cCMV. WHO guidelines recommend a 6-month course of oral Valganciclovir (16 mg/kg BID)."
+      },
+      {
+        "pts": 50,
+        "q": "A 2-week-old infant born via normal vaginal delivery presents with clusters of cutaneous vesicles on an erythematous base, lethargy, poor feeding, and focal motor seizures. CSF analysis reveals hemorrhagic fluid with mononuclear pleocytosis. What is the diagnosis, primary route of transmission, and emergency antiviral regimen?",
+        "options": [
+          "A) Congenital Syphilis via transplacental route; Benzylpenicillin IV for 10 days",
+          "B) Neonatal Herpes Simplex Virus (HSV) CNS/disseminated disease acquired intrapartum; IV Acyclovir (20 mg/kg Q8H for 21 days) followed by oral acyclovir for 6 months",
+          "C) Congenital Rubella acquired postpartum; oral Valganciclovir",
+          "D) Congenital Toxoplasmosis acquired via cat litter; Pyrimethamine"
+        ],
+        "correct": 1,
+        "hint": "Grouped vesicles, seizures, and hemorrhagic CSF in a 2-week-old suggest HSV.",
+        "explanation": "Most neonatal HSV infections (85%) are acquired intrapartum during transit through an infected birth canal. Vesicular clusters, seizures, and hemorrhagic CSF signify CNS/disseminated HSV disease requiring high-dose IV Acyclovir (20 mg/kg Q8H for 21 days), followed by 6 months of suppressive oral acyclovir."
+      }
+    ]
+  },
+  {
+    "name": "Klinefelter Syndrome",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common karyotype associated with Klinefelter syndrome in phenotypic males?",
+        "options": [
+          "A) 45,X",
+          "B) 46,XY",
+          "C) 47,XXY",
+          "D) 47,XYY"
+        ],
+        "correct": 2,
+        "hint": "It is a sex-chromosome aneuploidy characterized by an extra X chromosome.",
+        "explanation": "Klinefelter syndrome is a sex-chromosome aneuploidy in a phenotypic male, most commonly with a 47,XXY karyotype."
+      },
+      {
+        "pts": 20,
+        "q": "What endocrine pattern defines the primary testicular dysfunction in adolescent and adult males with Klinefelter syndrome?",
+        "options": [
+          "A) Low LH, Low FSH, High Testosterone (Hypogonadotropic hypogonadism)",
+          "B) High LH, High FSH, Low or low-normal Testosterone (Hypergonadotropic hypogonadism)",
+          "C) Normal LH, High Testosterone, High Inhibin B",
+          "D) Low TSH, High Free T4"
+        ],
+        "correct": 1,
+        "hint": "Loss of Leydig and Sertoli cell function impairs negative feedback to the pituitary gland.",
+        "explanation": "Testicular failure in Klinefelter syndrome causes low or low-normal testosterone and low Inhibin B, leading to loss of negative feedback and elevated LH and FSH levels (hypergonadotropic hypogonadism)."
+      },
+      {
+        "pts": 30,
+        "q": "Which physical examination instrument is specifically used by clinicians to measure testicular volume when evaluating adolescent males for small, firm testes in Klinefelter syndrome?",
+        "options": [
+          "A) Goniometer",
+          "B) Orchidometer",
+          "C) Tanner caliper",
+          "D) Sphygmomanometer"
+        ],
+        "correct": 1,
+        "hint": "A string of wooden or plastic beads of progressing sizes used in endocrinology.",
+        "explanation": "An orchidometer (Prader orchidometer) is used in clinical examination to accurately measure testicular volume in milliliters."
+      },
+      {
+        "pts": 40,
+        "q": "A 15-year-old boy presents with tall stature, eunuchoid body proportions (long legs), sparse facial hair, small firm testes (<4 mL), and bilateral gynecomastia. What is the mandatory diagnostic test required to establish a definitive diagnosis of Klinefelter syndrome?",
+        "options": [
+          "A) Morning total serum testosterone level alone",
+          "B) Peripheral blood chromosome analysis (Karyotyping)",
+          "C) Testicular biopsy",
+          "D) Semen analysis"
+        ],
+        "correct": 1,
+        "hint": "Hormone levels alone are insufficient; cytogenetic proof of the extra X chromosome is mandatory.",
+        "explanation": "A peripheral blood karyotype is the definitive diagnostic test required to confirm Klinefelter syndrome (47,XXY or mosaicism); diagnosis should never be made based on physical appearance or hormone levels alone."
+      },
+      {
+        "pts": 50,
+        "q": "An 18-year-old male with confirmed 47,XXY Klinefelter syndrome is started on exogenous testosterone replacement therapy to treat androgen deficiency and support bone health. He asks if this treatment will restore his fertility and allow him to produce sperm naturally. What is the correct clinical counsel?",
+        "options": [
+          "A) Yes, testosterone therapy directly stimulates spermatogenesis in seminiferous tubules.",
+          "B) No, exogenous testosterone does not restore spermatogenesis and may actually suppress endogenous sperm production; reproductive counseling and specialized fertility evaluation are needed.",
+          "C) Yes, combining testosterone with high-dose estrogen restores full fertility.",
+          "D) No, but taking oral thyroid hormone will cure azoospermia."
+        ],
+        "correct": 1,
+        "hint": "Exogenous androgens provide negative feedback on gonadotropins without restoring Sertoli cell function.",
+        "explanation": "Exogenous testosterone treats androgen deficiency, supports virilization, and preserves bone density, but it does NOT restore spermatogenesis and can suppress pituitary gonadotropins; most adults have azoospermia requiring specialized reproductive counseling (e.g., TESE/ICSI)."
+      }
+    ]
+  },
+  {
+    "name": "Leukemia",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the most common childhood malignancy, accounting for approximately 30% of all pediatric cancers?",
+        "options": [
+          "A) Neuroblastoma",
+          "B) Leukemia",
+          "C) Nephroblastoma",
+          "D) Retinoblastoma"
+        ],
+        "correct": 1,
+        "hint": "It is a cancer of immature blood cells arising in the bone marrow.",
+        "explanation": "Pediatric leukemia is the most frequent childhood cancer, representing ~30% of all pediatric malignancies. Acute Lymphoblastic Leukemia (ALL) comprises ~75–80% of these cases."
+      },
+      {
+        "pts": 20,
+        "q": "What minimum threshold percentage of leukemic blast cells in the bone marrow (or peripheral blood) is required to establish a diagnosis of acute leukemia according to WHO criteria?",
+        "options": [
+          "A) ≥ 5%",
+          "B) ≥ 10%",
+          "C) ≥ 20%",
+          "D) ≥ 50%"
+        ],
+        "correct": 2,
+        "hint": "Marrow replacement by immature hematopoietic blasts above this level confirms acute disease.",
+        "explanation": "According to WHO diagnostic criteria, a diagnosis of acute leukemia requires the demonstration of ≥20% blasts in the bone marrow (or peripheral blood)."
+      },
+      {
+        "pts": 30,
+        "q": "What specific cytogenetic alteration in B-ALL involves a t(12;21) chromosomal translocation and confers a favorable prognosis in children?",
+        "options": [
+          "A) BCR::ABL1 fusion",
+          "B) ETV6::RUNX1 fusion",
+          "C) KMT2A rearrangement",
+          "D) Hypodiploidy (<44 chromosomes)"
+        ],
+        "correct": 1,
+        "hint": "It is present in 20–25% of childhood B-ALL cases and carries excellent treatment response.",
+        "explanation": "The ETV6::RUNX1 fusion transcript [t(12;21)] occurs in ~20–25% of B-ALL cases and is associated with a favorable prognosis, whereas BCR::ABL1 and KMT2A rearrangements carry higher risk."
+      },
+      {
+        "pts": 40,
+        "q": "A 4-year-old child presents with pallor, fever unresponsive to antibiotics, scattered petechiae, and severe leg pain causing a limp. Initial FBC shows Hb 6.2 g/dL, Platelets 22,000/µL, and WBC 45,000/µL with circulating blasts. Laboratory workup reveals uric acid 11.2 mg/dL, high potassium, and high phosphorus. What acute oncological metabolic emergency is this patient at high risk for before/during chemotherapy induction?",
+        "options": [
+          "A) Disseminated intravascular coagulation (DIC)",
+          "B) Tumor Lysis Syndrome (TLS)",
+          "C) Hyperviscosity syndrome",
+          "D) Aplastic crisis"
+        ],
+        "correct": 1,
+        "hint": "Rapid lysis of malignant cells releases intracellular potassium, phosphate, and nucleic acids (uric acid) risking renal failure.",
+        "explanation": "High blast burden in acute leukemia pre- or post-treatment risks Tumor Lysis Syndrome (TLS), characterized by hyperuricemia, hyperkalemia, hyperphosphatemia, and hypocalcemia, requiring aggressive hydration and allopurinol/rasburicase."
+      },
+      {
+        "pts": 50,
+        "q": "A 14-year-old boy presents with a high WBC count (120,000/µL), a large anterior mediastinal (thymic) mass causing stridor and superior vena cava (SVC) symptoms, and pleural effusion. Flow cytometry shows blasts expressing cytoplasmic CD3 and CD7. What leukemia subtype is diagnosed, and what immediate precaution must be taken before sedation/invasive procedures?",
+        "options": [
+          "A) Pre-B ALL; perform immediate splenectomy",
+          "B) T-cell Acute Lymphoblastic Leukemia (T-ALL); manage airway compression and SVC syndrome urgently as sedation/anesthesia risks fatal airway collapse",
+          "C) Acute Promyelocytic Leukemia (APL); start oral iron immediately",
+          "D) Acute Monocytic Leukemia (AML-M5); withhold all IV fluids"
+        ],
+        "correct": 1,
+        "hint": "T-ALL frequently presents in adolescent males with high WBC and a mediastinal mass threatening the trachea.",
+        "explanation": "T-ALL classically presents in older adolescent males with high WBC, T-lineage immunophenotype (cytoplasmic CD3, CD7), and a mediastinal mass. Anterior mediastinal masses can compress the trachea and superior vena cava; sedation or supine positioning risks complete airway obstruction, requiring urgent stabilization."
+      }
+    ]
+  },
+  {
     "name": "Low Birth Weight (LBW) Infants",
     "questions": [
       {
@@ -630,7 +1050,147 @@
     ]
   },
   {
-    "name": "Pediatric Sepsis and Septic Shock",
+    "name": "Neonatal Jaundice",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How is Neonatal Jaundice clinically defined?",
+        "options": [
+          "A) Appearance of visible yellow staining of the skin and mucous membranes due to elevated total serum bilirubin",
+          "B) Persistent palmar erythema and spider angiomas in the first week",
+          "C) Conjugated hyperbilirubinemia >50% of total bilirubin at birth",
+          "D) Deposition of iron in hepatic parenchyma"
+        ],
+        "correct": 0,
+        "hint": "Bilirubin deposits in skin and sclera when serum levels rise above threshold.",
+        "explanation": "Neonatal jaundice is defined as the visible yellow discoloration of the skin, sclera, and mucous membranes resulting from an accumulation of total serum bilirubin in the blood."
+      },
+      {
+        "pts": 20,
+        "q": "Under Kramer's dermal zones of jaundice, what is the sequence of clinical jaundice progression across the newborn's body as bilirubin levels rise?",
+        "options": [
+          "A) Appears first on feet/hands (distal) and progresses upward to head (proximal)",
+          "B) Appears first on head/neck (Zone 1, proximal) and progresses cephalocaudally down to palms/soles (Zone 5, distal)",
+          "C) Appears simultaneously across all skin zones within 5 minutes",
+          "D) Confined strictly to the abdominal wall in Zone 3"
+        ],
+        "correct": 1,
+        "hint": "Unbound/albumin-bound bilirubin precipitates first in proximal areas before spreading distally.",
+        "explanation": "Jaundice progresses in a cephalocaudal direction: Zone 1 (head/neck, 4.5–8 mg%), Zone 2 (upper trunk, 5.5–12 mg%), Zone 3 (lower trunk/thighs, 8–16.5 mg%), Zone 4 (arms/lower legs, 11–18 mg%), and Zone 5 (palms/soles, >15 mg%)."
+      },
+      {
+        "pts": 30,
+        "q": "Which feature strictly categorizes neonatal jaundice as 'DANGEROUS' or Pathological, requiring immediate phototherapy and diagnostic evaluation?",
+        "options": [
+          "A) Appearance of jaundice after 48 hours of life in a full-term infant",
+          "B) Appearance of clinical jaundice within the first 24 hours of life",
+          "C) Resolution of jaundice by Day 7 of life",
+          "D) Total serum bilirubin level of 100 µmol/L on Day 4"
+        ],
+        "correct": 1,
+        "hint": "Any jaundice visible on Day 1 is abnormal and indicates rapid hemolysis or severe pathology.",
+        "explanation": "Jaundice appearing within the first 24 hours of life is ALWAYS pathological/dangerous, warranting immediate phototherapy and urgent investigation for hemolytic disease or infection."
+      },
+      {
+        "pts": 40,
+        "q": "What is the primary biochemical mechanism by which Phototherapy converts toxic indirect (unconjugated) bilirubin into a water-soluble form that can be excreted in bile and urine without hepatic conjugation?",
+        "options": [
+          "A) Direct oxidation to iron and ferritin",
+          "B) Structural isomerization / cyclization to lumirubin (irreversible photoisomerization)",
+          "C) Chemical reduction by UDP-glucuronosyltransferase",
+          "D) Cleavage of the heme ring into carbon monoxide"
+        ],
+        "correct": 1,
+        "hint": "Light energy at 460–490 nm alters the molecular structure of bilirubin into lumirubin.",
+        "explanation": "Phototherapy works primarily through structural isomerization, converting unconjugated bilirubin into lumirubin, a stable, water-soluble structural isomer that is rapidly excreted in bile and urine without requiring hepatic conjugation."
+      },
+      {
+        "pts": 50,
+        "q": "A full-term infant born to an O-positive mother and A-positive father develops visible jaundice at 8 hours of life. Direct Coombs test is positive, and Total Serum Bilirubin at 12 hours is 230 µmol/L (rising at >7 µmol/L/hour). Blood film shows microspherocytes and reticulocytosis. If total serum bilirubin exceeds 342 µmol/L despite intensive phototherapy, what definitive interventional procedure is indicated to prevent Kernicterus?",
+        "options": [
+          "A) Continuous IV albumin infusion alone",
+          "B) Exchange Blood Transfusion (EBT)",
+          "C) Oral phenobarbital high-dose therapy",
+          "D) Immediate splenectomy"
+        ],
+        "correct": 1,
+        "hint": "An invasive procedure that removes antibody-coated RBCs and unbound bilirubin from circulation.",
+        "explanation": "For severe hemolytic hyperbilirubinemia in term infants where TSB exceeds 342 µmol/L (or umbilical cord bilirubin >68 µmol/L / rate of rise >6.8 µmol/L/h), Exchange Blood Transfusion (EBT) is the absolute indication to rapidly lower serum bilirubin and prevent kernicterus."
+      }
+    ]
+  },
+  {
+    "name": "Nephroblastoma & Neuroblastoma",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "From what primitive embryonal tissue does Nephroblastoma (Wilms tumor) originate?",
+        "options": [
+          "A) Sympathetic ganglion cells",
+          "B) Persistent metanephric tissue / blastema within the kidney",
+          "C) Adrenal medullary chromaffin cells",
+          "D) Neural crest cells"
+        ],
+        "correct": 1,
+        "hint": "It is an intra-renal embryonal neoplasm of the genitourinary tract.",
+        "explanation": "Nephroblastoma (Wilms tumor) develops from persistent embryonal renal tissue known as metanephric blastema or nephrogenic rests within the kidney."
+      },
+      {
+        "pts": 20,
+        "q": "Which clinical presentation and abdominal exam finding characteristically distinguishes Neuroblastoma from Wilms tumor?",
+        "options": [
+          "A) Wilms tumor is hard, irregular, crosses the midline; Neuroblastoma is smooth and strictly unilateral",
+          "B) Neuroblastoma arises from neural crest/adrenal medulla, presents as a hard irregular mass that CROSSES the midline, with elevated urine VMA/HVA in 90%",
+          "C) Wilms tumor causes raccoon eyes and opsoclonus-myoclonus; Neuroblastoma does not",
+          "D) Neuroblastoma occurs only in adults over 50 years"
+        ],
+        "correct": 1,
+        "hint": "Neural crest tumor that encases vessels, crosses the vertebral column, and secretes catecholamine metabolites.",
+        "explanation": "Neuroblastoma originates from neural crest cells (adrenal medulla/sympathetic chain), presents as a hard irregular mass crossing the midline, frequently calcifies, causes 'raccoon eyes' (orbital metastasis) and opsoclonus-myoclonus, and produces elevated urinary VMA/HVA in 90% of cases. In contrast, Wilms tumor is smooth, firm, intra-renal, and does NOT cross the midline."
+      },
+      {
+        "pts": 30,
+        "q": "Which rare congenital syndrome is characterized by the combination of Wilms tumor, Aniridia, Genitourinary anomalies, and Intellectual disability (WAGR syndrome)?",
+        "options": [
+          "A) Beckwith-Wiedemann syndrome",
+          "B) WAGR syndrome (11p13 deletion involving WT1)",
+          "C) Denys-Drash syndrome",
+          "D) Li-Fraumeni syndrome"
+        ],
+        "correct": 1,
+        "hint": "The acronym stands for Wilms, Aniridia, Genitourinary, Retardation.",
+        "explanation": "WAGR syndrome is a high-risk (>20%) predisposition syndrome for Wilms tumor caused by a germline deletion at chromosome 11p13 involving the WT1 and PAX6 genes."
+      },
+      {
+        "pts": 40,
+        "q": "Under the SIOP treatment protocol used in Tanzania for Nephroblastoma, what is the established sequence of primary treatment modalities?",
+        "options": [
+          "A) Immediate radical nephrectomy FIRST, followed by observation",
+          "B) Pre-operative Chemotherapy FIRST (e.g., Vincristine + Actinomycin D for 4–6 weeks) to shrink the tumor and reduce intraoperative rupture risk, followed by Nephrectomy and post-op chemo/radiotherapy",
+          "C) Radiotherapy alone without surgery or chemotherapy",
+          "D) High-dose oral corticosteroids for 6 months before surgery"
+        ],
+        "correct": 1,
+        "hint": "SIOP emphasizes shrinking the intra-renal mass prior to surgical excision.",
+        "explanation": "The SIOP (International Society of Pediatric Oncology) protocol initiates pre-operative chemotherapy (Vincristine + Actinomycin D) first for 4–6 weeks to shrink the tumor and reduce rupture risk, followed by nephrectomy and stage-adapted post-operative therapy."
+      },
+      {
+        "pts": 50,
+        "q": "A 2-year-old child presents with irritability, fever, periorbital ecchymosis ('raccoon eyes'), and a hard, nodular retroperitoneal mass that extends across the lumbar midline on CT with stippled calcifications. 24-hour urine collection shows markedly elevated Vanillylmandelic acid (VMA) and Homovanillic acid (HVA). What is the diagnosis and cell line of origin?",
+        "options": [
+          "A) Nephroblastoma; metanephric blastema",
+          "B) Neuroblastoma; neural crest cells of sympathetic nervous system / adrenal medulla",
+          "C) Burkitt Lymphoma; B-lymphocytes",
+          "D) Rhabdomyosarcoma; skeletal muscle progenitor cells"
+        ],
+        "correct": 1,
+        "hint": "Secretes catecholamine breakdown products and metastasizes to retrobulbar orbital bones.",
+        "explanation": "A hard retroperitoneal mass crossing the midline with calcifications, periorbital ecchymosis (orbital metastasis), and elevated urine VMA/HVA is pathognomonic for Neuroblastoma, arising from primordial neural crest cells."
+      }
+    ]
+  },
+  {
+    "name": "Sepsis and Septic Shock",
     "questions": [
       {
         "pts": 10,
@@ -696,6 +1256,286 @@
         "correct": 1,
         "hint": "Fluid-refractory hypotension + high lactate + suspected bacterial pneumonia.",
         "explanation": "Sepsis with cardiovascular organ dysfunction (severe hypotension, lactate > 5 mmol/L, cardiovascular points >= 1) meets the criteria for Septic Shock. In fluid-refractory septic shock, vasoactive infusions (epinephrine/norepinephrine/dobutamine) and broad-spectrum IV antibiotics must be instituted immediately within the first hour of resuscitation."
+      }
+    ]
+  },
+  {
+    "name": "Severe Acute Malnutrition Management",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "How many sequential clinical steps comprise the WHO inpatient management protocol for Severe Acute Malnutrition (SAM)?",
+        "options": [
+          "A) 5 steps",
+          "B) 7 steps",
+          "C) 10 steps",
+          "D) 12 steps"
+        ],
+        "correct": 2,
+        "hint": "Divided into a Stabilization Phase and a Rehabilitation Phase.",
+        "explanation": "Inpatient SAM management is organized into 10 sequential WHO steps across two main phases: Stabilization (Steps 1–7) and Rehabilitation (Steps 8–10)."
+      },
+      {
+        "pts": 20,
+        "q": "In the mnemonic 'GHENT-MIF' used to recall the 10 WHO steps of SAM management, what do the letters 'G' and 'H' represent in the initial Stabilization Phase?",
+        "options": [
+          "A) Growth hormone and Hemoglobin restoration",
+          "B) Glucose (Treat/prevent Hypoglycemia <3.0 mmol/L) and Heat (Treat/prevent Hypothermia <35.0°C)",
+          "C) Gastric lavage and Heparin administration",
+          "D) Gentamicin and Hydrocortisone"
+        ],
+        "correct": 1,
+        "hint": "Immediate life-saving interventions for low blood sugar and low body temperature.",
+        "explanation": "In GHENT-MIF, G = Glucose (treat/prevent hypoglycemia with small frequent feeds / 10% sugar solution) and H = Heat (treat/prevent hypothermia with Kangaroo care, warm environment, head wrapping)."
+      },
+      {
+        "pts": 30,
+        "q": "What starter therapeutic feeding formula is administered during Step 7 (Start Cautious Feeding) of the Stabilization Phase, and what is its caloric density?",
+        "options": [
+          "A) F-100 (100 kcal/100 mL)",
+          "B) F-75 (75 kcal/100 mL)",
+          "C) Ready-to-Use Therapeutic Food (RUTF, 500 kcal/sachet)",
+          "D) Full-strength cow's milk (66 kcal/100 mL)"
+        ],
+        "correct": 1,
+        "hint": "Low protein/calorie formula designed to prevent refeeding syndrome and cardiac overload.",
+        "explanation": "F-75 provides 75 kcal/100 mL and is given in small frequent feeds (every 2–3 hours) during initial stabilization to rebuild cellular machinery without overloading cardiac or metabolic capacity."
+      },
+      {
+        "pts": 40,
+        "q": "Why is Iron supplementation strictly WITHHELD during the initial Stabilization Phase (Steps 1–7) of Severe Acute Malnutrition management?",
+        "options": [
+          "A) Iron causes severe acute hypoglycemia",
+          "B) Unbound free iron promotes rapid bacterial proliferation, exacerbates sepsis, and causes free radical oxidative tissue damage",
+          "C) Iron neutralizes broad-spectrum antibiotics",
+          "D) Iron triggers immediate hyperkalemia"
+        ],
+        "correct": 1,
+        "hint": "The 'No Iron Early' safety rule during Step 6 (Micronutrients).",
+        "explanation": "Severely malnourished children have low circulating transferrin; early iron administration leaves free iron that fuels bacterial growth, worsens infection, and causes oxidative tissue injury. Iron is added only in the Rehabilitation Phase (Step 8) when active weight gain begins."
+      },
+      {
+        "pts": 50,
+        "q": "A 18-month-old child with severe kwashiorkor (grade +3 bilateral pitting edema) and diarrhea is admitted. Blood glucose is 2.4 mmol/L and axillary temp is 34.6°C. A junior nurse suggests giving an immediate 20 mL/kg IV Normal Saline bolus and IV Furosemide to 'clear the edema.' What is the correct management according to WHO guidelines?",
+        "options": [
+          "A) Agree with the nurse and give IV fluids and furosemide immediately",
+          "B) Refuse routine IV fluids and diuretics; treat hypoglycemia with 50 mL 10% glucose, treat hypothermia with Kangaroo care/warmth, start F-75 feeds, give oral ReSoMal for diarrhea, restrict sodium, add potassium/magnesium, and start empiric IV broad-spectrum antibiotics",
+          "C) Administer IV Albumin 20% bolus over 10 minutes",
+          "D) Keep NPO for 48 hours without any fluids"
+        ],
+        "correct": 1,
+        "hint": "Routine IV fluids cause fatal heart failure, and diuretics cause hypovolemic shock in Kwashiorkor.",
+        "explanation": "In SAM, routine IV fluids trigger fatal fluid overload/heart failure (unless frank septic/hypovolemic shock is present), and diuretics exacerbate circulatory collapse. Management requires 10% glucose for hypoglycemia, thermal care, starter F-75, oral ReSoMal for rehydration, potassium/magnesium supplementation, and empiric broad-spectrum antibiotics (GHENT-MIF protocol)."
+      }
+    ]
+  },
+  {
+    "name": "Shock",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the earliest and most consistent clinical sign of compensatory shock in children?",
+        "options": [
+          "A) Hypotension",
+          "B) Tachycardia",
+          "C) Bradycardia",
+          "D) Anuria"
+        ],
+        "correct": 1,
+        "hint": "Look at how the heart first compensates to keep cardiac output up before blood pressure falls.",
+        "explanation": "Tachycardia is the earliest and most consistent compensatory mechanism activated to maintain cardiac output in pediatric shock. Hypotension is a late, ominous sign indicating imminent decompensation and cardiovascular collapse."
+      },
+      {
+        "pts": 20,
+        "q": "What is the formula for calculating SIPA (Shock Index Pediatric Age-Adjusted)?",
+        "options": [
+          "A) Systolic Blood Pressure / Heart Rate",
+          "B) Heart Rate / Systolic Blood Pressure",
+          "C) Mean Arterial Pressure / Heart Rate",
+          "D) Heart Rate / Diastolic Blood Pressure"
+        ],
+        "correct": 1,
+        "hint": "Standard shock index puts heart rate in the numerator over systolic pressure.",
+        "explanation": "SIPA is calculated as Heart Rate (bpm) divided by Systolic Blood Pressure (mmHg). It is age-adjusted because traditional adult Shock Index thresholds trigger false positives due to children's higher baseline heart rates and lower blood pressures."
+      },
+      {
+        "pts": 30,
+        "q": "In pediatric cardiogenic shock, why is initial fluid resuscitation modified to cautious 5 mL/kg boluses rather than the standard 10–20 mL/kg boluses used in other types of shock?",
+        "options": [
+          "A) To prevent rapid renal clearance of intravenous fluids",
+          "B) Because myocardial contractility is impaired, risking pulmonary overload and cardiac failure",
+          "C) Because fluid boluses lower systemic vascular resistance",
+          "D) To prevent systemic hypertension"
+        ],
+        "correct": 1,
+        "hint": "Think about what happens to a weak pump when extra volume is pushed into it quickly.",
+        "explanation": "In cardiogenic shock, primary pump failure leads to systolic or diastolic dysfunction. Large fluid boluses can worsen pulmonary overload (causing tachypnea, hepatomegaly, and pulmonary edema), so fluid boluses are restricted to 5 mL/kg alongside early inotropic support."
+      },
+      {
+        "pts": 40,
+        "q": "A 5-year-old child presents with high fever, lethargy, warm peripheries, bounding peripheral pulses, and rapid capillary refill ('blushing'). What underlying hemodynamic state and shock classification does this represent?",
+        "options": [
+          "A) Cold hypovolemic shock with high systemic vascular resistance (SVR)",
+          "B) Warm distributive shock with systemic vasodilation and reduced SVR",
+          "C) Obstructive shock secondary to tension pneumothorax",
+          "D) Cardiogenic shock with low cardiac output"
+        ],
+        "correct": 1,
+        "hint": "Warm skin and bounding pulses point toward vasodilation rather than vasoconstriction.",
+        "explanation": "Distributive shock (e.g., early septic or anaphylactic shock) is caused by systemic vasodilation due to cytokine release. This maldistribution of blood volume manifests clinically as 'warm shock' with warm extremities, bounding pulses, and rapid capillary refill."
+      },
+      {
+        "pts": 50,
+        "q": "A 10-year-old boy (weight 30 kg) involved in a motor vehicle collision arrives with severe abdominal pain. Vital signs: HR 140 bpm, BP 100/60 mmHg (SIPA = 1.4), CRT 4 seconds, and cool extremities. After receiving two 20 mL/kg crystalloid boluses (1200 mL total), his BP drops to 82/45 mmHg and CRT remains 4 seconds. What is the most appropriate immediate management step?",
+        "options": [
+          "A) Administer high-dose oral fluids and observe for 2 hours",
+          "B) Initiate rapid blood product transfusion, prepare vasoactive support, and escalate to PICU",
+          "C) Administer a third 20 mL/kg crystalloid bolus and recheck in 1 hour",
+          "D) Discharge home with outpatient surgical follow-up"
+        ],
+        "correct": 1,
+        "hint": "Trauma with falling BP despite 40 mL/kg of crystalloids points to ongoing hemorrhage.",
+        "explanation": "The child has hemorrhagic shock with an elevated SIPA (>1.00 threshold for ages 7–12) that has progressed to uncompensated shock (hypotension). Refractory hemorrhagic shock despite 40 mL/kg crystalloid resuscitation requires immediate blood product administration, inotropic/vasopressor support, and PICU transfer."
+      }
+    ]
+  },
+  {
+    "name": "Turner Syndrome",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "What is the classic chromosomal karyotype present in females with Turner syndrome?",
+        "options": [
+          "A) 47,XXY",
+          "B) 45,X (or 45,XO)",
+          "C) 47,XXX",
+          "D) 46,XX,t(14;21)"
+        ],
+        "correct": 1,
+        "hint": "It results from complete or partial absence of one X chromosome in biological females.",
+        "explanation": "Turner syndrome is caused by complete or partial loss of an X chromosome in females, with 45,X being the classic karyotype (~50%), alongside mosaic (e.g., 45,X/46,XX) and structural X abnormalities."
+      },
+      {
+        "pts": 20,
+        "q": "What homeobox gene haploinsufficiency is specifically responsible for the characteristic short stature and skeletal features in Turner syndrome?",
+        "options": [
+          "A) WT1 gene",
+          "B) SHOX gene (Short Stature Homeobox gene)",
+          "C) PAX6 gene",
+          "D) SRY gene"
+        ],
+        "correct": 1,
+        "hint": "Located on the pseudoautosomal region of the X chromosome.",
+        "explanation": "Reduced dosage (haploinsufficiency) of the SHOX gene (Short Stature Homeobox gene) on the pseudoautosomal region of the X chromosome impairs skeletal growth, causing short stature, short 4th metacarpals, and cubitus valgus."
+      },
+      {
+        "pts": 30,
+        "q": "What endocrine pattern is demonstrated on laboratory evaluation in adolescents with Turner syndrome presenting with primary amenorrhea and failure of breast development?",
+        "options": [
+          "A) Elevated FSH, Elevated LH, Low Estradiol (Hypergonadotropic hypogonadism)",
+          "B) Low FSH, Low LH, Low Estradiol (Hypogonadotropic hypogonadism)",
+          "C) Normal FSH, High Estradiol, High Progesterone",
+          "D) High TSH, Low Free T4"
+        ],
+        "correct": 0,
+        "hint": "Accelerated loss of oocytes leads to streak ovaries and loss of estrogen negative feedback.",
+        "explanation": "Accelerated follicular attrition in utero leaves fibrous 'streak ovaries' with deficient estradiol production, removing negative feedback and resulting in markedly elevated serum FSH and LH levels (hypergonadotropic hypogonadism)."
+      },
+      {
+        "pts": 40,
+        "q": "What major congenital cardiovascular defect is classically associated with Turner syndrome, requiring baseline echocardiography and blood pressure measurement in upper and lower extremities?",
+        "options": [
+          "A) Tetralogy of Fallot",
+          "B) Coarctation of the Aorta (and Bicuspid Aortic Valve)",
+          "C) Transposition of the Great Arteries",
+          "D) Ebstein anomaly"
+        ],
+        "correct": 1,
+        "hint": "Left-sided obstructive lesion causing upper extremity hypertension and brachial-femoral pulse delay.",
+        "explanation": "Bicuspid aortic valve (~30%) and Coarctation of the aorta (~12%) are the classic congenital cardiovascular anomalies associated with Turner syndrome; progressive aortic dilatation and dissection also represent major risks."
+      },
+      {
+        "pts": 50,
+        "q": "A 14-year-old girl is referred for short stature (height <3rd percentile) and primary amenorrhea. Physical exam reveals a webbed neck (pterygium colli), low posterior hairline, broad chest with widely spaced nipples, and absent secondary sexual characteristics. What is the recommended sequence of hormone replacement therapy to optimize her adult height and pubertal development?",
+        "options": [
+          "A) High-dose progesterone immediately on Day 1",
+          "B) Initiate Recombinant Growth Hormone early to improve height; if spontaneous puberty is absent, introduce low-dose 17β-estradiol around age 11–12, gradually increasing dose, and add progesterone after ~18–24 months (or breakthrough bleeding)",
+          "C) Oral testosterone replacement for 5 years",
+          "D) Estrogen and progesterone combined high-dose therapy starting at age 5"
+        ],
+        "correct": 1,
+        "hint": "Growth hormone is given first to maximize stature before estrogen induces epiphyseal closure.",
+        "explanation": "Recombinant growth hormone therapy is started early to maximize adult stature. Estrogen (17β-estradiol) is introduced at age-appropriate puberty in low doses and titrated slowly over 2–3 years to allow breast development and uterine growth, followed by progesterone addition to protect the endometrium."
+      }
+    ]
+  },
+  {
+    "name": "Type 2 Diabetes & Dietary Modification",
+    "questions": [
+      {
+        "pts": 10,
+        "q": "In the visual 'Balanced Plate Method' recommended for meal planning in pediatric Type 2 Diabetes, what proportion of the plate should consist of non-starchy vegetables?",
+        "options": [
+          "A) 1/4 of the plate",
+          "B) 1/2 of the plate",
+          "C) 3/4 of the plate",
+          "D) The entire plate"
+        ],
+        "correct": 1,
+        "hint": "Non-starchy vegetables (e.g., mchicha, cabbage, spinach) provide volume and fiber with minimal glycemic impact.",
+        "explanation": "The balanced plate method allocates 1/2 of the plate to non-starchy vegetables, 1/4 to lean protein (fish, beans, eggs, chicken), and 1/4 to quality starch/carbohydrate foods (ugali, rice, potatoes)."
+      },
+      {
+        "pts": 20,
+        "q": "What is the primary clinical priority when designing dietary modification plans for children and adolescents with Type 2 Diabetes?",
+        "options": [
+          "A) Achieving rapid weight loss by strict carbohydrate elimination (<20 g/day)",
+          "B) Improving glycemic control and insulin sensitivity WITHOUT compromising normal physical growth, puberty, or psychosocial wellbeing",
+          "C) Fasting for 18 hours daily",
+          "D) Replacing all solid food with commercial protein shakes"
+        ],
+        "correct": 1,
+        "hint": "Pediatric priority requires supporting developmental milestones alongside metabolic health.",
+        "explanation": "Pediatric nutrition care in T2DM must improve glycemic control and insulin sensitivity while ensuring adequate energy and nutrients for normal physical growth, pubertal maturation, learning, and psychosocial wellbeing."
+      },
+      {
+        "pts": 30,
+        "q": "How should starchy carbohydrate foods (such as ugali, rice, potatoes, cassava, and whole grains) be managed in pediatric T2DM meal planning?",
+        "options": [
+          "A) Carbohydrates should be completely banned and eliminated from the diet",
+          "B) Carbohydrates should be included in age-appropriate portion sizes (1/4 of the plate) prioritizing high-fiber, minimally processed whole grains and legumes",
+          "C) Unlimited quantities of refined white flour foods can be eaten freely",
+          "D) Carbohydrates should only be consumed as fruit juices"
+        ],
+        "correct": 1,
+        "hint": "Quality and portion control matter—do not eliminate carbohydrates in growing children.",
+        "explanation": "Carbohydrates should NOT be eliminated in children. The principle is 'quality, quantity, and distribution': choose high-fiber, minimally processed carbohydrates (legumes, whole grains) and control portions (1/4 plate) to avoid glycemic spikes while meeting energy needs."
+      },
+      {
+        "pts": 40,
+        "q": "What healthy beverage should be recommended as the primary everyday drink for children with Type 2 Diabetes to replace sugar-sweetened beverages?",
+        "options": [
+          "A) Commercial fruit juices",
+          "B) Water",
+          "C) Energy drinks",
+          "D) Sweetened tea"
+        ],
+        "correct": 1,
+        "hint": "Replacing sodas and sweetened juices with this drink significantly reduces added sugar and glycemic volatility.",
+        "explanation": "Water is the best everyday drink. Sugar-sweetened sodas, commercial fruit juices, energy drinks, and sweetened teas should be limited or avoided to reduce rapid postprandial glucose surges."
+      },
+      {
+        "pts": 50,
+        "q": "A 13-year-old overweight girl diagnosed with Type 2 Diabetes is starting lifestyle modification and metformin. Her parents propose putting the entire family on a restrictive 800-kcal daily diet and banning all carbohydrates. What clinical guidance should the healthcare team provide?",
+        "options": [
+          "A) Endorse the 800-kcal diet for the entire family",
+          "B) Advise against overly restrictive diets or carbohydrate banning in growing adolescents; recommend a family-centered sustainable healthy eating pattern using the plate method, regular physical activity, replacing sugary drinks with water, and monitoring growth/BMI percentiles over time",
+          "C) Stop all diabetes medications and rely solely on starvation",
+          "D) Encourage unlimited fast food consumption on weekends"
+        ],
+        "correct": 1,
+        "hint": "Involve the family in a sustainable, balanced eating pattern that avoids eating distress or growth restriction.",
+        "explanation": "Restrictive diets or banning food groups in pediatric T2DM can impair growth, trigger eating-related distress, and are unsustainable. Best practice involves a family-centered approach using the balanced plate method (1/2 non-starchy veggies, 1/4 lean protein, 1/4 starch), promoting physical activity, replacing sugary drinks with water, and tracking BMI-for-age percentiles and HbA1c over time."
       }
     ]
   }
