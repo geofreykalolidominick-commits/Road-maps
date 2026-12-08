@@ -1,0 +1,607 @@
+[
+{
+"topic": "Glomerular Diseases",
+"questions": [
+{
+"q": "What is the classic laboratory hallmark defining nephrotic-range proteinuria in pediatric glomerular diseases?",
+"options": [
+"A) Urinary protein excretion ≥ 3 g/day (or 3+ to 4+ on urine dipstick / >2 g/day on 24-hour urine collection)",
+"B) Urinary protein excretion < 0.5 g/day",
+"C) Isolated microalbuminuria of 30 to 300 mg/day",
+"D) Presence of trace protein on a single morning urinalysis"
+],
+"correct": 0,
+"hint": "Massive proteinuria leading to hypoalbuminemia and generalized edema.",
+"explanation": "According to the source presentation, the hallmark of glomerular disorders is heavy proteinuria, which is characteristically in the nephrotic range (≥ 3 g/day or 3+ to 4+ on dipstick / >2 g/day in 24-hour urine collection)."
+},
+{
+"q": "What component of the renal ultrafiltration barrier contains fenestration pores that filter everything except blood cells?",
+"options": [
+"A) Parietal epithelial cell layer of Bowman's capsule",
+"B) Glomerular capillary endothelium",
+"C) Podocyte foot process slit diaphragm",
+"D) Mesangial matrix layer"
+],
+"correct": 1,
+"hint": "The innermost layer of the glomerular capillary wall in direct contact with circulating blood.",
+"explanation": "The glomerular ultrafiltration barrier consists of three layers: 1) Capillary Endothelium with fenestration pores (filters everything except blood cells), 2) Basement membrane (prevents filtration of large proteins), and 3) Podocytes with pedicels (allow only small molecules to pass)."
+},
+{
+"q": "Which primary glomerular disorder is the most common cause of Nephrotic Syndrome in children, accounting for >80% (up to 90%) of pediatric cases?",
+"options": [
+"A) Focal Segmental Glomerulosclerosis (FSGS)",
+"B) Membranous Nephropathy",
+"C) Minimal Change Nephrotic Syndrome (MCNS)",
+"D) IgA Nephropathy (Berger disease)"
+],
+"correct": 2,
+"hint": "It typically shows normal glomeruli on light microscopy and responds dramatically to corticosteroids.",
+"explanation": "Minimal Change Nephrotic Syndrome (MCNS) is the most common cause of nephrotic syndrome in children, accounting for >80% (up to 90%) of all pediatric cases."
+},
+{
+"q": "What is the peak age of prevalence for Nephrotic Syndrome in children?",
+"options": [
+"A) Neonatal period (< 1 month of age)",
+"B) Adolescence (12 to 18 years of age)",
+"C) Late childhood (8 to 12 years of age)",
+"D) Early childhood between 1.5 and 6 years of age (mean age 2.5 years)"
+],
+"correct": 3,
+"hint": "Occurs predominantly in toddlers and preschool-aged children with a 2:1 male-to-female ratio.",
+"explanation": "Nephrotic syndrome occurs at all ages but is most prevalent in children between 1.5 and 6 years of age, with a mean age of 2.5 years, and affects boys more than girls in a 2:1 ratio."
+},
+{
+"q": "Which clinical tetrad defines the classic presentation of Acute Post-Streptococcal Glomerulonephritis (PSGN)?",
+"options": [
+"A) Polyuria, polydipsia, weight loss, and fever",
+"B) Sudden onset of oliguria, hematuria (cola-colored), hypertension, and edema",
+"C) Massive ascites, hypercholesterolemia, normal blood pressure, and hypokalemia",
+"D) Purpura, arthritis, abdominal pain, and intussusception"
+],
+"correct": 1,
+"hint": "Acute inflammation of the glomerular parenchyma presenting with acute nephritic syndrome features.",
+"explanation": "PSGN is defined as acute inflammation of renal glomerular parenchyma characterized by a sudden onset of oliguria, hematuria, hypertension, and edema."
+},
+{
+"q": "What is the most common cause of gross hematuria in children?",
+"options": [
+"A) Acute Post-Streptococcal Glomerulonephritis (PSGN)",
+"B) Nephroblastoma (Wilms tumor)",
+"C) Renal trauma",
+"D) Nephrolithiasis"
+],
+"correct": 0,
+"hint": "A post-infectious inflammatory glomerular disorder following streptococcal pharyngitis or impetigo.",
+"explanation": "According to the source presentation, Acute Post-Streptococcal Glomerulonephritis (PSGN) is the most common cause of gross hematuria in children."
+},
+{
+"q": "What typical latent period elapses between a Group A β-hemolytic streptococcal THROAT infection (pharyngitis) and the onset of PSGN?",
+"options": [
+"A) Less than 24 hours",
+"B) 2 to 6 weeks",
+"C) 7 to 14 days (1 to 2 weeks)",
+"D) 6 months"
+],
+"correct": 2,
+"hint": "Post-pharyngitic PSGN develops within 1–2 weeks, whereas post-dermal PSGN takes longer.",
+"explanation": "PSGN typically occurs 7 to 14 days after a streptococcal throat infection (pharyngitis), and 2 to 6 weeks after a streptococcal skin infection (impetigo)."
+},
+{
+"q": "Which triad of laboratory and clinical findings defines Nephrotic Syndrome when combined with nephrotic-range proteinuria?",
+"options": [
+"A) Hyperkalemia, metabolic acidosis, and anemia",
+"B) Hyperglycemia, glucosuria, and ketonuria",
+"C) Hematuria, hypertension, and azotemia",
+"D) Hypoalbuminemia (<2.5 g/dL or <1 g/dL), generalized edema, and hyperlipidemia (>200 mg/dL)"
+],
+"correct": 3,
+"hint": "Large urinary losses of protein lead to low blood albumin, fluid shift, and elevated liver lipoprotein synthesis.",
+"explanation": "Nephrotic syndrome is characterized by nephrotic-range proteinuria and a classic triad of clinical findings: hypoalbuminemia, generalized edema, and hyperlipidemia."
+},
+{
+"q": "What is the characteristic appearance of urine during the acute phase of Post-Streptococcal Glomerulonephritis?",
+"options": [
+"A) Smoky brown or cola-colored",
+"B) Frothy and golden yellow",
+"C) Clear and colorless",
+"D) Milky white chylous"
+],
+"correct": 0,
+"hint": "Presence of dysmorphic red blood cells and hemolyzed hemoglobin imparts a dark, tea-like hue.",
+"explanation": "In PSGN, glomerular hematuria imparts a characteristic smoky brown or cola-colored appearance to the urine."
+},
+{
+"q": "Which pathogen is the primary infectious agent responsible for PSGN?",
+"options": [
+"A) Staphylococcus aureus",
+"B) Nephritogenic strains of Group A β-hemolytic streptococci",
+"C) Escherichia coli O157:H7",
+"D) Streptococcus pneumoniae"
+],
+"correct": 1,
+"hint": "Follows pharyngitis or pyoderma/impetigo caused by specific nephritogenic serotypes.",
+"explanation": "PSGN follows infection of the throat or skin by certain 'nephritogenic' strains of Group A β-hemolytic streptococci."
+},
+{
+"q": "Which of the following is categorized as a SECONDARY cause of pediatric Glomerular Disease / Nephrotic Syndrome?",
+"options": [
+"A) Minimal Change Disease",
+"B) Idiopathic Membranous Nephropathy",
+"C) Systemic Lupus Erythematosus (Lupus Nephritis)",
+"D) Primary Focal Segmental Glomerulosclerosis"
+],
+"correct": 2,
+"hint": "A systemic autoimmune disorder causing multi-organ immune complex deposition.",
+"explanation": "Glomerular diseases are classified as primary (e.g., Minimal Change Disease, Primary FSGS, Membranous Nephropathy, IgA Nephropathy) or secondary to systemic diseases (e.g., Systemic Lupus Erythematosus, Diabetic Nephropathy, Hepatitis B/C, Henoch-Schönlein Purpura)."
+},
+{
+"q": "What light microscopic finding is characteristically observed on renal biopsy in Minimal Change Nephrotic Syndrome (MCNS)?",
+"options": [
+"A) Normal glomeruli with little or no significant abnormalities",
+"B) Crescent formation in >50% of glomeruli",
+"C) Diffuse mesangial proliferation with neutrophilic infiltration",
+"D) Nodular glomerulosclerosis (Kimmelstiel-Wilson lesions)"
+],
+"correct": 0,
+"hint": "The condition derives its name from the lack of prominent histological changes on light microscopy.",
+"explanation": "Minimal Change Nephrotic Syndrome (MCNS) derives its name from the fact that renal biopsy shows normal or near-normal glomeruli with little or no significant abnormalities under standard light microscopy."
+},
+{
+"q": "What ultrastructural abnormality on Electron Microscopy is pathognomonic for Minimal Change Nephrotic Syndrome?",
+"options": [
+"A) Subepithelial electron-dense 'humps'",
+"B) Linear IgG staining along the basement membrane",
+"C) Splitting and 'tram-track' doubling of the basement membrane",
+"D) Diffuse effacement (flattening/fusion) of podocyte foot processes"
+],
+"correct": 3,
+"hint": "Damage to the visceral epithelial cell layer causing loss of slit diaphragms.",
+"explanation": "On electron microscopy, MCNS characteristically demonstrates diffuse effacement (flattening and fusion) of the visceral epithelial cell (podocyte) foot processes."
+},
+{
+"q": "According to the pathophysiological cascade of Nephrotic Syndrome, what primary event directly triggers hepatic lipoprotein synthesis and resulting hyperlipidemia?",
+"options": [
+"A) Direct bacterial endotoxin release",
+"B) Hypoalbuminemia secondary to massive urinary loss of albumin",
+"C) Activation of the renin-angiotensin system",
+"D) Elevated blood urea nitrogen"
+],
+"correct": 1,
+"hint": "Loss of oncotic pressure signals the liver to synthesize plasma proteins and lipids.",
+"explanation": "Glomerular damage causes loss of plasma protein (albuminuria) leading to hypoalbuminemia. Hypoalbuminemia stimulates compensatory hepatic synthesis of proteins, including lipoproteins, resulting in hyperlipidemia."
+},
+{
+"q": "Which pathogenic mechanisms contribute to glomerular injury in Acute Post-Streptococcal Glomerulonephritis?",
+"options": [
+"A) Trapping of circulating immune complexes, molecular mimicry between streptococcal and renal antigens, in situ immune complex formation, and direct complement activation",
+"B) Direct viral lysis of podocytes without immune involvement",
+"C) Autosomal dominant mutations in the COL4A5 gene",
+"D) Deposition of monoclonal light chains in renal tubules"
+],
+"correct": 0,
+"hint": "Type III immune-complex-mediated hypersensitivity reaction following streptococcal infection.",
+"explanation": "PSGN pathogenesis involves trapping of circulating antigen-antibody complexes in glomeruli, molecular mimicry, in situ immune complex formation against streptococcal antigens, and direct complement activation."
+},
+{
+"q": "What light microscopy features are characteristic of kidney biopsy in Acute Post-Streptococcal Glomerulonephritis?",
+"options": [
+"A) Completely normal glomeruli with lipid accumulation in tubules",
+"B) Focal segmental sclerosis of juxtamedullary glomeruli",
+"C) Hypercellular enlarged glomeruli with diffuse proliferation of endothelial/mesangial cells and polymorphonuclear leukocyte infiltration",
+"D) Thickened basement membranes with 'spike and dome' subepithelial deposits"
+],
+"correct": 2,
+"hint": "Glomeruli appear hypercellular and ischemic with narrowed, 'bloodless' capillary loops.",
+"explanation": "Light microscopy in PSGN shows hypercellular enlarged glomeruli with diffuse proliferation of endothelial and mesangial cells, PMN leukocyte infiltration, and narrowed, bloodless capillary loops."
+},
+{
+"q": "What characteristic finding on Electron Microscopy is diagnostic for PSGN?",
+"options": [
+"A) Mesangial IgA deposits",
+"B) Podocyte foot process effacement without deposits",
+"C) Thinning and tearing of the basement membrane",
+"D) Subepithelial electron-dense deposits or 'humps' on the epithelial side of the glomerular basement membrane"
+],
+"correct": 3,
+"hint": "Large dome-like subepithelial deposits located under the podocytes.",
+"explanation": "Electron microscopy in PSGN demonstrates pathognomonic electron-dense subepithelial deposits, commonly referred to as 'humps,' on the epithelial side of the glomerular basement membrane."
+},
+{
+"q": "What complement profile is characteristically present during the first 2 weeks of acute PSGN?",
+"options": [
+"A) Elevated serum C3 with low C4",
+"B) Low Serum C3 (depressed in >90% of cases) and depressed CH50, with normal or mildly depressed C4",
+"C) Normal C3, normal C4, and normal CH50",
+"D) Completely absent serum C4 with normal C3"
+],
+"correct": 1,
+"hint": "Alternative pathway complement activation leads to transient C3 consumption.",
+"explanation": "In PSGN, serum C3 is low (depressed in >90% of cases in the first 2 weeks) and CH50 is depressed due to alternative complement pathway activation, usually returning to normal within 6 to 8 weeks; C4 is typically normal."
+},
+{
+"q": "Which of the following is listed as a GENETIC cause of Congenital or Hereditary Nephrotic Syndrome?",
+"options": [
+"A) Finnish type Congenital Nephrotic Syndrome (NPHS1 mutation)",
+"B) Post-streptococcal pyoderma",
+"C) Hepatitis B related glomerulonephritis",
+"D) NSAID-induced minimal change disease"
+],
+"correct": 0,
+"hint": "An autosomal recessive condition manifesting at birth or within the first 3 months of life.",
+"explanation": "Genetic causes of nephrotic syndrome listed in the source include Finnish type Congenital Nephrotic Syndrome, FSGS, Diffuse Mesangial Sclerosis, Denys-Drash syndrome, Nail-Patella syndrome, and Alport syndrome."
+},
+{
+"q": "How is Glomerulonephritis classified based on disease duration and clinical course in children?",
+"options": [
+"A) Congenital, Acquired, and Traumatic",
+"B) Mild, Moderate, and Severe",
+"C) Acute Glomerulonephritis, Chronic Glomerulonephritis, and Rapidly Progressive Glomerulonephritis (RPGN)",
+"D) Stage 1, Stage 2, and Stage 3"
+],
+"correct": 2,
+"hint": "Includes acute self-limiting forms, slow progressive forms, and rapidly deteriorating crescentic forms.",
+"explanation": "The source presentation classifies Glomerulonephritis into three major clinical-pathological categories: 1. Acute Glomerulonephritis, 2. Chronic Glomerulonephritis, and 3. Rapidly Progressive Glomerulonephritis (RPGN)."
+},
+{
+"q": "What specific microscopic urinary findings indicate a GLOMERULAR origin of hematuria in a child evaluated for dark urine?",
+"options": [
+"A) Isomorphic round RBCs and fresh blood clots",
+"B) Normal biconcave RBCs with WBC casts",
+"C) Eosinophils and squamous epithelial cells",
+"D) Dysmorphic or crenated RBCs and Red Blood Cell (RBC) casts"
+],
+"correct": 3,
+"hint": "Mechanical shear stress through the damaged glomerular basement membrane alters red cell morphology.",
+"explanation": "Glomerular hematuria is characterized by dysmorphic or crenated RBCs and RBC casts on urine microscopy, distinguishing it from lower urinary tract bleeding."
+},
+{
+"q": "What is the typical physical progression of edema in a child presenting with Minimal Change Nephrotic Syndrome?",
+"options": [
+"A) Starts as lower limb lymphedema, sparing the eyelids",
+"B) Insidious onset starting first as peri-orbital edema (puffiness around eyes in the morning), progressing to legs, ankles, genitalia, and generalized anasarca (ascites, hydrothorax)",
+"C) Sudden onset of localized sacral edema without facial involvement",
+"D) Restricted strictly to the left upper arm"
+],
+"correct": 1,
+"hint": "Pitting dependent edema that is most prominent in facial tissues upon waking.",
+"explanation": "Typical presentation of MCNS is insidious onset of swelling starting first from peri-orbital edema (often noticed upon waking), then progressing to dependent areas (legs, ankles, feet, genitalia) and generalized anasarca with ascites and hydrothorax."
+},
+{
+"q": "What is the typical blood pressure finding in uncomplicated Minimal Change Nephrotic Syndrome versus PSGN?",
+"options": [
+"A) Blood pressure is usually NORMAL in MCNS (elevation suggests significant structural lesions), whereas Hypertension occurs in ~80% of PSGN cases",
+"B) Blood pressure is severely elevated in MCNS and normal in PSGN",
+"C) Hypotension occurs in 100% of both conditions",
+"D) Blood pressure measurements are non-contributory in renal disease"
+],
+"correct": 0,
+"hint": "PSGN involves fluid retention and nephritic hypertension; MCNS typically maintains normal BP.",
+"explanation": "In MCNS, blood pressure is usually normal (sustained elevation suggests non-MCNS structural lesions). In contrast, hypertension is present in 80% of children with PSGN due to fluid retention and reduced GFR."
+},
+{
+"q": "Which serological marker confirms a recent streptococcal infection in 80% of children with PSGN within 1 to 5 weeks of onset?",
+"options": [
+"A) Antinuclear Antibody (ANA)",
+"B) Anti-neutrophil cytoplasmic antibody (ANCA)",
+"C) Anti-Streptolysin O (ASO) titer",
+"D) Hepatitis B surface antigen (HBsAg)"
+],
+"correct": 2,
+"hint": "Antibodies formed against streptococcal extracellular hemolysin enzyme O.",
+"explanation": "Elevated ASO (Anti-Streptolysin O) titers are present in ~80% of children with post-pharyngeal PSGN within 1 to 5 weeks after infection, returning to normal after several months."
+},
+{
+"q": "Under what circumstance is a RENAL BIOPSY recommended in a child presenting with Nephrotic Syndrome?",
+"options": [
+"A) In all children aged 2 to 6 years prior to starting steroid therapy",
+"B) In every child with simple 3+ proteinuria on dipstick",
+"C) Only after 10 years of complete remission",
+"D) In children with atypical features at onset (age <1 yr or >18 yrs, gross hematuria, persistent hypertension/renal insufficiency, low C3, or steroid resistance)"
+],
+"correct": 3,
+"hint": "Standard pediatric MCNS is treated empirically; biopsy is reserved for atypical or non-responding cases.",
+"explanation": "Renal biopsy is NOT required prior to starting treatment in typical pediatric MCNS. Biopsy is indicated for atypical features: age <1 or >18 years, gross/persistent hematuria, hypertension, renal insufficiency, low C3, or steroid resistance."
+},
+{
+"q": "Which indications mandate a RENAL BIOPSY in a patient with suspected PSGN?",
+"options": [
+"A) Persistent hypocomplementemia (>3 months), nephrotic-range proteinuria, progressively increasing serum creatinine, or ongoing macrohematuria",
+"B) Complete resolution of edema within 7 days",
+"C) Normalization of blood pressure after 1 week",
+"D) Mild transient microhematuria lasting 3 days"
+],
+"correct": 0,
+"hint": "Failure of expected resolution (e.g., C3 remaining depressed past 8–12 weeks) suggests alternative glomerulopathy.",
+"explanation": "In PSGN, renal biopsy is indicated if there is nephrotic-range proteinuria in acute stage, normal serum C3 at onset, progressively increasing creatinine, prolonged hypocomplementemia (>3 months), ongoing macrohematuria, or persistent azotemia."
+},
+{
+"q": "What criteria define 'REMISSION' in a child undergoing steroid therapy for Nephrotic Syndrome?",
+"options": [
+"A) Complete disappearance of all red blood cells from urine for 1 day",
+"B) Urine albumin nil or trace for 3 consecutive days within 7 days",
+"C) Reduction of blood pressure to <50th percentile for 12 hours",
+"D) Serum cholesterol level dropping below 100 mg/dL"
+],
+"correct": 1,
+"hint": "Negative or trace dipstick protein on three consecutive morning urine samples.",
+"explanation": "Remission in Nephrotic Syndrome is defined as urine albumin test returning to nil or trace for 3 consecutive days within 1 week."
+},
+{
+"q": "How is 'STEROID RESISTANCE' defined in pediatric Nephrotic Syndrome?",
+"options": [
+"A) Development of facial cushingoid features after 2 days of Prednisolone",
+"B) Occurrence of a single relapse 6 months after completing therapy",
+"C) Absence of remission despite therapy with daily Prednisolone at 60 mg/m²/day for 4 weeks followed by alternate-day Prednisolone for 4 weeks",
+"D) Need to take Prednisolone with food"
+],
+"correct": 2,
+"hint": "Failure to achieve protein-free urine after an intensive 8-week course of full-dose corticosteroids.",
+"explanation": "Steroid resistance is defined as the absence of remission despite daily Prednisolone therapy at 60 mg/m²/day for 4 weeks, followed by alternate-day therapy for the next 4 weeks."
+},
+{
+"q": "What defines 'FREQUENT RELAPSING' Nephrotic Syndrome?",
+"options": [
+"A) Having 1 relapse per year",
+"B) Relapsing immediately during steroid taper",
+"C) 2 or more relapses in the initial 6 months of response, or 4 or more relapses in any 12-month period",
+"D) Continuous proteinuria for 5 consecutive years"
+],
+"correct": 3,
+"hint": "Multiple recurrent episodes of protein leakage within a 6- or 12-month window.",
+"explanation": "Frequent relapsing nephrotic syndrome is defined as 2 or more relapses within the initial 6 months after diagnosis, or 4 or more relapses in any 12-month period."
+},
+{
+"q": "What urine microscopic cast type is specifically associated with glomerular inflammation and acute glomerulonephritis?",
+"options": [
+"A) Red Blood Cell (RBC) casts",
+"B) Waxy casts",
+"C) Broad renal tubular casts",
+"D) Hyaline casts alone"
+],
+"correct": 0,
+"hint": "Formed when dysmorphic erythrocytes are trapped within Tamm-Horsfall mucoprotein in renal tubules.",
+"explanation": "RBC casts are pathognomonic for glomerular inflammation (glomerulonephritis), indicating passage of erythrocytes through damaged glomerular capillaries."
+},
+{
+"q": "What is the recommended initial corticosteroid treatment regimen for a child with an INITIAL episode of Steroid-Sensitive Nephrotic Syndrome?",
+"options": [
+"A) Oral Prednisolone 10 mg/kg/day for 2 days then stop",
+"B) Prednisolone 60 mg/m²/day (or 2 mg/kg/day, max 60 mg/day) for 6 weeks, followed by 40 mg/m² (or 1.5 mg/kg) on alternate days for 6 weeks, then tapered",
+"C) Intravenous Methylprednisolone pulse daily for 6 months",
+"D) Oral Dexamethasone 0.1 mg/kg every other week"
+],
+"correct": 1,
+"hint": "Standard 12-week total regimen split into daily and alternate-day dosing phases.",
+"explanation": "Management of initial episode of steroid-sensitive NS is Prednisolone 60 mg/m²/day (or 2 mg/kg/day, max 60 mg) for 6 weeks, continued with 40 mg/m² (or 1.5 mg/kg) on alternate days for 6 weeks, then tapered over 6 weeks."
+},
+{
+"q": "How is a RELAPSE managed in a child with Steroid-Sensitive Nephrotic Syndrome?",
+"options": [
+"A) Immediate renal transplantation",
+"B) High-dose oral Cyclophosphamide for 12 months",
+"C) Prednisolone 60 mg/m²/day (or 2 mg/kg/day) until remission for 3 days, followed by 40 mg/m² (1.5 mg/kg) on alternate days for at least 4 weeks",
+"D) Strict fluid restriction without any medication"
+],
+"correct": 2,
+"hint": "Restart daily full-dose steroids until urine becomes protein-free for 3 days, then transition to alternate days.",
+"explanation": "Relapse management involves Prednisolone 60 mg/m²/day until remission (urine nil/trace) for 3 consecutive days, then Prednisolone 40 mg/m² on alternate days for at least 4 weeks."
+},
+{
+"q": "Which second-line immunosuppressive agent can be prescribed for Frequent Relapsing or Steroid-Dependent Nephrotic Syndrome at a dose of 2 mg/kg/day for 10–12 weeks (max cumulative dose 168 mg/kg)?",
+"options": [
+"A) Azathioprine",
+"B) Methotrexate",
+"C) Hydroxychloroquine",
+"D) Cyclophosphamide"
+],
+"correct": 3,
+"hint": "An alkylating agent used to induce long-term remission in steroid-dependent cases.",
+"explanation": "For frequent relapses or steroid dependence, oral Cyclophosphamide at 2 mg/kg/day for 10–12 weeks (maximum cumulative dose 168 mg/kg) is an established second-line therapy."
+},
+{
+"q": "Which immunosuppressive regimens are indicated for STEROID-RESISTANT Nephrotic Syndrome according to guidelines?",
+"options": [
+"A) Mycophenolate mofetil (1200 mg/m²/day in two divided doses) or Mycophenolate sodium combined with high-dose Prednisolone, or Calcineurin Inhibitors (Cyclosporine/Tacrolimus)",
+"B) Penicillin G intramuscular injection every 3 weeks alone",
+"C) Low-dose Aspirin and Vitamin C",
+"D) High-dose Furosemide monotherapy"
+],
+"correct": 0,
+"hint": "Utilizes MMF/calcineurin inhibitors to achieve remission when steroids fail.",
+"explanation": "Steroid-resistant disease management includes Mycophenolate mofetil (MMF 1200 mg/m²/day) or Mycophenolate sodium with high-dose Prednisolone, or calcineurin inhibitors (Cyclosporine/Tacrolimus)."
+},
+{
+"q": "What dietary dietary restrictions are essential during the acute phase of PSGN accompanied by oliguria and hypertension?",
+"options": [
+"A) High sodium diet with unrestricted fluids",
+"B) Restriction of sodium, potassium, and fluids until blood urea reduces and urine output increases",
+"C) Complete fasting for 14 days",
+"D) Unlimited potassium supplementation"
+],
+"correct": 1,
+"hint": "Prevent hyperkalemic cardiac arrest and hypertensive fluid overload while oliguric.",
+"explanation": "In acute PSGN, intake of sodium, potassium, and fluids should be restricted until blood urea levels fall and urine output increases."
+},
+{
+"q": "What antibiotic protocol is indicated in PSGN management?",
+"options": [
+"A) High-dose IV Vancomycin for 6 weeks",
+"B) Oral Fluconazole for 14 days",
+"C) A 10-day course of oral Penicillin V (or Amoxicillin / Erythromycin) to eliminate nephritogenic streptococcal infection",
+"D) Antibiotics are contraindicated in PSGN"
+],
+"correct": 2,
+"hint": "Eradicates residual streptococci from throat/skin to prevent spread to contacts.",
+"explanation": "A primary principle of PSGN management is eliminating the streptococcal infection with a course of penicillin (or erythromycin if allergic)."
+},
+{
+"q": "Which antihypertensive medication is recommended in PSGN guidelines at a dose of 0.25 to 0.50 mg/kg/day to control nephritic hypertension?",
+"options": [
+"A) Propranolol",
+"B) Methyldopa",
+"C) Hydrochlorothiazide",
+"D) Nifedipine"
+],
+"correct": 3,
+"hint": "A dihydropyridine calcium channel blocker used orally/sublingually for acute blood pressure control.",
+"explanation": "In PSGN management, mild hypertension is managed with salt/water restriction, while moderate to severe hypertension is treated with antihypertensives such as oral Nifedipine (0.25–0.50 mg/kg/day, max 2 mg/kg/day)."
+},
+{
+"q": "What absolute indications warrant ACUTE DIALYSIS in a child suffering from severe PSGN?",
+"options": [
+"A) Severe acute renal failure with prolonged oliguria/anuria, refractory hyperkalemia, severe metabolic acidosis, uremic encephalopathy/pericarditis, or life-threatening fluid overload",
+"B) Trace proteinuria on day 2",
+"C) Asymptomatic microscopic hematuria",
+"D) Serum creatinine of 50 µmol/L"
+],
+"correct": 0,
+"hint": "Uncontrolled uremia, hyperkalemia, or pulmonary edema unresponsive to medical therapy.",
+"explanation": "Indications for acute dialysis in PSGN with prolonged oliguria include severe renal failure, refractory hyperkalemia, severe metabolic acidosis, uremic pericarditis/encephalopathy, and fluid overload."
+},
+{
+"q": "What serious infectious complication is a major risk in children with active Nephrotic Syndrome due to urinary loss of immunoglobulins (IgG) and complement factors?",
+"options": [
+"A) Viral molluscum contagiosum",
+"B) Spontaneous Bacterial Peritonitis (often caused by Streptococcus pneumoniae)",
+"C) Fungal tinea capitis",
+"D) Parasitic schistosomiasis"
+],
+"correct": 1,
+"hint": "Infection of ascites fluid by encapsulated bacteria.",
+"explanation": "Children with active nephrotic syndrome have increased susceptibility to severe bacterial infections (e.g., spontaneous bacterial peritonitis, cellulitis, pneumonia) particularly from encapsulated organisms like Streptococcus pneumoniae and H. influenzae due to urinary loss of IgG and complement factor B."
+},
+{
+"q": "What hypercoagulable complication can occur in Nephrotic Syndrome due to urinary loss of Antithrombin III and increased blood viscosity?",
+"options": [
+"A) Hemophilia A",
+"B) Von Willebrand disease",
+"C) Renal Vein Thrombosis and deep vein thrombosis",
+"D) Immune thrombocytopenic purpura"
+],
+"correct": 2,
+"hint": "Occlusion of renal venous drainage presenting with flank pain, hematuria, and acute GFR drop.",
+"explanation": "Nephrotic syndrome creates a hypercoagulable state (urinary loss of antithrombin III, increased fibrinogen, platelet aggregation, and hemoconcentration), predisposing patients to Renal Vein Thrombosis and thromboembolism."
+},
+{
+"q": "A 3-year-old boy presents with a 4-day history of swelling around his eyes every morning, which now extends to his abdomen and lower legs. Exam shows pitting edema, ascites, BP 95/60 mmHg. Lab results: 24-hr urine protein 3.2 g/day (4+ dipstick), Serum Albumin 1.4 g/dL, Total Cholesterol 340 mg/dL, Serum C3 normal, Serum Creatinine normal.\n1. What is the diagnosis?\n2. What is the most likely underlying histology?\n3. What is the initial medical management?",
+"options": [
+"A) 1. PSGN; 2. Diffuse proliferative GN; 3. IV Furosemide and Ciprofloxacin",
+"B) 1. Lupus Nephritis; 2. Wire-loop lesions; 3. Hydroxychloroquine",
+"C) 1. IgA Nephropathy; 2. Mesangial IgA deposits; 3. Tonsillectomy",
+"D) 1. Minimal Change Nephrotic Syndrome (MCNS); 2. Normal light microscopy / podocyte foot process effacement; 3. Oral Prednisolone 60 mg/m²/day for 6 weeks, then 40 mg/m² alternate days for 6 weeks"
+],
+"correct": 3,
+"hint": "Classic presentation of pediatric nephrotic syndrome in a 3-year-old with normal BP and normal C3.",
+"explanation": "The clinical picture (triad of nephrotic proteinuria, hypoalbuminemia, edema, hyperlipidemia, normal BP, normal C3 in a 3-year-old) is pathognomonic for MCNS. Initial treatment is oral Prednisolone 60 mg/m²/day for 6 weeks, followed by 40 mg/m² on alternate days for 6 weeks."
+},
+{
+"q": "A 7-year-old girl is brought to the ED with dark, cola-colored urine, facial puffiness, and headache. Two weeks ago, she was treated for skin impetigo. Exam: BP 138/88 mmHg (>95th percentile), periorbital edema. Urinalysis: 2+ protein, abundant dysmorphic RBCs, RBC casts. Serum C3 is 0.25 g/L (markedly depressed), ASO titer elevated.\n1. What is the diagnosis?\n2. What electron microscopy finding is expected?\n3. What is the prognosis and expected C3 recovery timeline?",
+"options": [
+"A) 1. Acute Post-Streptococcal Glomerulonephritis (PSGN); 2. Subepithelial electron-dense 'humps'; 3. Excellent prognosis; C3 normalizes in 6 to 8 weeks",
+"B) 1. Minimal Change Disease; 2. Fusion of foot processes; 3. Requires 5 years of steroids",
+"C) 1. Alport Syndrome; 2. Lamellated basement membrane; 3. Progresses to end-stage renal disease by age 10",
+"D) 1. Membranous Nephropathy; 2. Subepithelial spikes; 3. Poor prognosis requiring dialysis"
+],
+"correct": 0,
+"hint": "Post-impetigo acute nephritic syndrome with low C3 and subepithelial humps.",
+"explanation": "Presentation (cola-colored urine, edema, hypertension, RBC casts post-impetigo, low C3, high ASO) is classic for PSGN. EM shows subepithelial humps. Prognosis in children is excellent, with C3 normalizing in 6–8 weeks."
+},
+{
+"q": "A 4-year-old girl with confirmed steroid-sensitive nephrotic syndrome achieved complete remission 2 months ago. Today, her mother notices facial puffiness, and urine dipstick shows 3+ protein for 3 consecutive days during an upper respiratory infection.\n1. What clinical event has occurred?\n2. How is this condition defined?\n3. What is the immediate pharmacological management?",
+"options": [
+"A) 1. Acute Renal Failure; 2. GFR drop >50%; 3. Emergency hemodialysis",
+"B) 1. Relapse of Nephrotic Syndrome; 2. Proteinuria 3+ on 3 consecutive days in a child previously in remission; 3. Prednisolone 60 mg/m²/day until urine protein is nil/trace for 3 days, then 40 mg/m² alternate days for 4 weeks",
+"C) 1. Steroid Resistance; 2. Failure to clear protein after 8 weeks; 3. Start Tacrolimus immediately",
+"D) 1. Urinary tract infection; 2. Positive leukocyte esterase; 3. Oral Cotrimoxazole"
+],
+"correct": 1,
+"hint": "Re-emergence of 3+ proteinuria for 3 consecutive days defines a relapse, treated by re-inducing with 60 mg/m²/day Prednisolone.",
+"explanation": "Proteinuria 3+ on 3 consecutive days in a previously remitted child constitutes a Relapse (often triggered by URTI). Management requires Prednisolone 60 mg/m²/day until remission for 3 days, followed by 40 mg/m² alternate days for at least 4 weeks."
+},
+{
+"q": "A 5-year-old boy with Nephrotic Syndrome receives daily Prednisolone 60 mg/m²/day for 4 weeks, followed by 40 mg/m² on alternate days for 4 weeks. Repeat urinalysis demonstrates persistent 4+ proteinuria, serum albumin remains 1.5 g/dL, and anasarca persists.\n1. What classification applies to this patient's disease?\n2. What diagnostic procedure is indicated next?\n3. What second-line treatment options are recommended?",
+"options": [
+"A) 1. Steroid-Sensitive Disease; 2. Chest CT; 3. Continue same Prednisolone dose for 1 year",
+"B) 1. Spontaneous Remission; 2. No test needed; 3. Discontinue all medications",
+"C) 1. Steroid-Resistant Nephrotic Syndrome; 2. Renal Biopsy; 3. Mycophenolate mofetil (MMF) + high-dose Prednisolone, or Calcineurin Inhibitors (Cyclosporine / Tacrolimus)",
+"D) 1. Post-streptococcal glomerulonephritis; 2. ASO titer; 3. Oral Penicillin V"
+],
+"correct": 2,
+"hint": "Failure to achieve remission after an 8-week structured steroid trial defines Steroid Resistance, requiring biopsy and non-steroid immunosuppression.",
+"explanation": "Lack of remission after 4 weeks daily + 4 weeks alternate-day Prednisolone defines Steroid Resistance. A renal biopsy is indicated to evaluate underlying pathology (e.g., FSGS). Treatment transitions to MMF or Calcineurin inhibitors (Cyclosporine/Tacrolimus)."
+},
+{
+"q": "A 6-year-old child admitted with acute PSGN presents on Day 2 with severe headache, somnolence, nausea, blurred vision, and BP 152/102 mmHg (>30% above 95th percentile for age). Chest exam shows bilateral lower lung crepitations.\n1. What acute life-threatening emergency has developed?\n2. What is the primary cause of this emergency?\n3. What immediate pharmacological and supportive interventions are required?",
+"options": [
+"A) 1. Diabetic Ketoacidosis; 2. Insulin deficiency; 3. IV insulin infusion and normal saline boluses",
+"B) 1. Bacterial Meningitis; 2. Pneumococcal infection; 3. IV Ceftriaxone and Vancomycin",
+"C) 1. Acute Pulmonary Embolism; 2. Hypercoagulability; 3. Systemic Thrombolysis with tPA",
+"D) 1. Hypertensive Emergency / Encephalopathy with incipient Heart Failure; 2. Severe fluid retention and acute ECF volume expansion; 3. Strict fluid/salt restriction, IV Furosemide (2–4 mg/kg), and antihypertensives (e.g., oral/sublingual Nifedipine)"
+],
+"correct": 3,
+"hint": "Hypertension >30% above 95th percentile with neurological signs indicates hypertensive encephalopathy requiring urgent fluid removal and vasodilators.",
+"explanation": "BP >30% above 95th percentile with headache, somnolence, and pulmonary crepitations represents a Hypertensive Emergency (Encephalopathy and cardiac strain) caused by ECF volume overload. Management requires strict fluid/salt restriction, IV Furosemide (2-4 mg/kg), and antihypertensives (e.g., Nifedipine)."
+},
+{
+"q": "A 4-year-old child with active Nephrotic Syndrome and severe ascites presents to the emergency room with fever (38.9°C), severe generalized abdominal pain, widespread abdominal tenderness, guarding, and rebound tenderness.\n1. What life-threatening complication must be immediately suspected?\n2. What is the most common causative organism?\n3. Why are nephrotic children uniquely predisposed to this infection?",
+"options": [
+"A) 1. Spontaneous Bacterial Peritonitis (SBP); 2. Streptococcus pneumoniae; 3. Urinary loss of immunoglobulins (IgG) and complement factor B combined with ascitic fluid accumulation",
+"B) 1. Acute Appendicitis; 2. Bacteroides fragilis; 3. Fecalith obstruction of the appendix",
+"C) 1. Intussusception; 2. Rotavirus; 3. Hypertrophied Peyer's patches",
+"D) 1. Acute Pancreatitis; 2. Cytomegalovirus; 3. Hypertriglyceridemia"
+],
+"correct": 0,
+"hint": "Infection of peritoneal fluid in an immunocompromised nephrotic child, classically caused by pneumococcus.",
+"explanation": "Fever, diffuse abdominal pain, and rebound tenderness in an edematous child indicate Spontaneous Bacterial Peritonitis (SBP), most commonly caused by Streptococcus pneumoniae. Susceptibility stems from urinary loss of IgG and complement factor B."
+},
+{
+"q": "A 5-year-old child with severe relapsing Nephrotic Syndrome and massive anasarca suddenly develops severe right-sided flank pain, gross hematuria, a sudden rise in serum creatinine, and a drop in urine output.\n1. What vascular complication has occurred?\n2. What pathophysiology underlies this state?\n3. What laboratory urinary loss directly contributes to this condition?",
+"options": [
+"A) 1. Acute Pyelonephritis; 2. Ascending E. coli infection; 3. Loss of Tamm-Horsfall protein",
+"B) 1. Renal Vein Thrombosis (RVT); 2. Hypercoagulability from hemoconcentration, thrombocytosis, and elevated fibrinogen; 3. Urinary loss of Antithrombin III",
+"C) 1. Renal Artery Stenosis; 2. Fibromuscular dysplasia; 3. Loss of renin",
+"D) 1. Wilms tumor rupture; 2. Traumatic capsular tear; 3. Loss of erythropoietin"
+],
+"correct": 1,
+"hint": "Hypercoagulable venous thrombosis in the renal circulation caused by urinary loss of anticoagulant proteins.",
+"explanation": "Flank pain, gross hematuria, and acute GFR drop in anasarca point to Renal Vein Thrombosis. Nephrotic syndrome creates a hypercoagulable state due to urinary loss of Antithrombin III, elevated fibrinogen, thrombocytosis, and intravascular volume depletion."
+},
+{
+"q": "An 8-year-old boy diagnosed with acute glomerulonephritis has persistent low serum C3 complement levels at 14 weeks (>3 months) after onset, despite resolution of his gross hematuria.\n1. Why is a RENAL BIOPSY indicated in this patient?\n2. What differential diagnosis must be evaluated when hypocomplementemia persists past 8–12 weeks?\n3. How does this contrast with typical PSGN?",
+"options": [
+"A) 1. Biopsy is NOT indicated; 2. Minimal Change Disease; 3. PSGN complement remains low permanently",
+"B) 1. To rule out Wilms tumor; 2. Neuroblastoma; 3. PSGN does not affect complement",
+"C) 1. Persistent hypocomplementemia >3 months is an absolute indication for renal biopsy; 2. Membranoproliferative Glomerulonephritis (MPGN) or C3 Glomerulopathy; 3. In typical PSGN, serum C3 normalizes within 6 to 8 weeks",
+"D) 1. To evaluate for renal cell carcinoma; 2. Polycystic kidney disease; 3. Biopsy is performed only for kidney stones"
+],
+"correct": 2,
+"hint": "PSGN complement C3 MUST normalize within 6-8 weeks; failure to normalize past 3 months points toward MPGN.",
+"explanation": "Serum C3 in PSGN normalizes in 6 to 8 weeks. Hypocomplementemia persisting >3 months (>12 weeks) is a mandatory indication for renal biopsy to rule out Membranoproliferative Glomerulonephritis (MPGN) or C3 Glomerulopathy."
+},
+{
+"q": "A healthcare provider is discharging a 3-year-old child who recently achieved remission from his first episode of Minimal Change Nephrotic Syndrome on high-dose daily Prednisolone.\n1. What routine home monitoring instruction should be given to the parents?\n2. What dietary advice regarding sodium is essential?\n3. What vaccine precaution must be emphasized during high-dose steroid therapy?",
+"options": [
+"A) 1. Perform daily blood glucose fingerpricks; 2. Unlimited salt intake; 3. Give live MMR vaccine immediately",
+"B) 1. Check daily weight and measure 24-hr urine output; 2. Strict zero-protein diet; 3. Avoid all routine vaccines permanently",
+"C) 1. Measure daily blood pressure with an adult cuff; 2. High sodium diet; 3. Administer live varicella vaccine daily",
+"D) 1. Test morning urine daily with dipstick for protein; 2. Restrict salt to normal cooking amounts (no added table salt); 3. Avoid LIVE attenuated vaccines (e.g., MMR, Varicella) while on high-dose immunosuppressive corticosteroids"
+],
+"correct": 3,
+"hint": "Daily morning urine dipstick catches early relapses, low salt prevents fluid retention, and live vaccines are contraindicated during high-dose steroid immunosuppression.",
+"explanation": "Parent education requires daily morning urine testing with dipstick to detect early relapses, salt restriction during edematous/steroid phases, and avoiding live attenuated vaccines during high-dose corticosteroid therapy due to immunosuppression."
+},
+{
+"q": "A 6-year-old child admitted with severe PSGN develops progressive oliguria (<0.3 mL/kg/h) on Day 3 of admission. Serum Potassium rises to 6.9 mmol/L with tall peaked T waves on ECG, Blood Urea Nitrogen is 35 mmol/L, and Creatinine is 380 µmol/L.\n1. What metabolic emergency is present?\n2. What immediate medical measures should be instituted to stabilize the cardiac membrane and shift potassium into cells?\n3. What intervention is indicated if hyperkalemia and fluid overload persist?",
+"options": [
+"A) 1. Severe Hyperkalemia and Acute Kidney Injury; 2. IV Calcium Gluconate (stabilize membrane), IV Insulin with Dextrose, and nebulized Salbutamol (shift K+ intracellularly); 3. Emergency Dialysis (Hemodialysis or Peritoneal Dialysis)",
+"B) 1. Hypokalemia; 2. IV Potassium Chloride infusion; 3. High-protein diet",
+"C) 1. Hypercalcemia; 2. IV Calcitonin; 3. Immediate nephrectomy",
+"D) 1. Hyponatremia; 2. 3% Hypertonic saline bolus; 3. Liver transplantation"
+],
+"correct": 0,
+"hint": "Hyperkalemia >6.5 mmol/L with ECG changes requires immediate membrane stabilization (calcium gluconate), intracellular shift (insulin/salbutamol), and emergent dialysis if refractory.",
+"explanation": "K+ 6.9 mmol/L with peaked T waves is a cardiac emergency. Immediate therapy includes IV Calcium Gluconate (cardioprotection), IV Insulin + Dextrose and Salbutamol (shift K+ into cells), and Kayexalate. Refractory hyperkalemia and acute renal failure require emergency dialysis."
+}
+]
+}
+]
