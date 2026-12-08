@@ -1,0 +1,607 @@
+[
+{
+"topic": "Edwards Syndrome",
+"questions": [
+{
+"q": "What is the genetic definition of Edwards syndrome?",
+"options": [
+"A) A genetic condition where a baby has three copies of chromosome 18 instead of the usual two",
+"B) Complete absence of one X chromosome in females",
+"C) An extra copy of chromosome 21 in all nucleated cells",
+"D) A sex-chromosome aneuploidy resulting in a 47,XXY karyotype"
+],
+"correct": 0,
+"hint": "It is also known as trisomy 18.",
+"explanation": "Edwards syndrome is defined as a genetic condition in which a baby has three copies of chromosome 18 instead of the usual two."
+},
+{
+"q": "What is the total number of chromosomes in a cell from an individual with full Edwards syndrome?",
+"options": [
+"A) 45 chromosomes",
+"B) 47 chromosomes",
+"C) 46 chromosomes",
+"D) 48 chromosomes"
+],
+"correct": 1,
+"hint": "Full trisomy adds one extra autosome to the normal diploid number of 46.",
+"explanation": "A karyotype showing full trisomy 18 demonstrates 47 total chromosomes, with three copies of chromosome 18."
+},
+{
+"q": "Who first formally described the syndrome now known as Edwards syndrome in 1960?",
+"options": [
+"A) Dr. John Langdon Down",
+"B) Dr. Bertil Hall",
+"C) Dr. John H. Edwards",
+"D) Dr. Jérôme Lejeune"
+],
+"correct": 2,
+"hint": "The syndrome was named after the British human geneticist who lived from 1928 to 2007.",
+"explanation": "Edwards syndrome was named after Dr. John H. Edwards (1928–2007), who first described the condition in 1960."
+},
+{
+"q": "Where does Edwards syndrome rank in frequency among autosomal trisomies in live births?",
+"options": [
+"A) It is the most common autosomal trisomy",
+"B) It is the third most common autosomal trisomy after Patau syndrome",
+"C) It is the rarest autosomal trisomy recorded",
+"D) It is the second most common autosomal trisomy, after Down syndrome"
+],
+"correct": 3,
+"hint": "It is secondary in prevalence only to trisomy 21.",
+"explanation": "Edwards syndrome is the second most common autosomal trisomy in live births, following Down syndrome (trisomy 21)."
+},
+{
+"q": "What is the estimated live birth prevalence of Edwards syndrome globally?",
+"options": [
+"A) 1 in 6,000 live births (estimates range from 1 in 5,000 to 1 in 7,500)",
+"B) 1 in 800 to 1 in 1,000 live births",
+"C) 1 in 500 live births",
+"D) 1 in 20,000 live births"
+],
+"correct": 0,
+"hint": "Estimates generally cluster around 1 per 5,000 to 7,500 births.",
+"explanation": "The global epidemiology estimates Edwards syndrome incidence at approximately 1 in 6,000 live births (ranging between 1 in 5,000 and 1 in 7,500)."
+},
+{
+"q": "What percentage of Edwards syndrome cases are classified as Full Trisomy 18?",
+"options": [
+"A) 50%",
+"B) About 95%",
+"C) 5%",
+"D) 1%"
+],
+"correct": 1,
+"hint": "The vast majority of cases have the extra chromosome 18 in every single cell.",
+"explanation": "Full trisomy 18 accounts for about 95% of cases, representing the most common and severe form where every cell carries an extra chromosome 18."
+},
+{
+"q": "What percentage of Edwards syndrome cases are categorized as Mosaic trisomy 18?",
+"options": [
+"A) 95%",
+"B) 25%",
+"C) About 5%",
+"D) 1 in 100 cases"
+],
+"correct": 2,
+"hint": "It occurs in about 1 in 20 affected individuals, where only some cells carry the extra chromosome.",
+"explanation": "Mosaic Edwards syndrome accounts for about 5% of cases (roughly 1 in 20), presenting with a mixture of normal and trisomic cells."
+},
+{
+"q": "What is the reported sex ratio (girls to boys) among live-born infants with Edwards syndrome?",
+"options": [
+"A) 1 : 1",
+"B) 1 : 4",
+"C) 2 : 1",
+"D) 4 : 1"
+],
+"correct": 3,
+"hint": "Female infants have a higher rate of survival to live birth than males.",
+"explanation": "Epidemiological data shows a 4 : 1 female-to-male (girls to boys) ratio among live-born babies with Edwards syndrome."
+},
+{
+"q": "What proportion of pregnancies affected by Edwards syndrome are lost before birth?",
+"options": [
+"A) More than 95% of affected pregnancies",
+"B) 50% of affected pregnancies",
+"C) 10% of affected pregnancies",
+"D) Less than 5% of affected pregnancies"
+],
+"correct": 0,
+"hint": "The majority of loss occurs during the first trimester.",
+"explanation": "Over 95% of pregnancies with trisomy 18 are lost before birth, primarily due to severe early fetal developmental failure in the first trimester."
+},
+{
+"q": "What proportion of live-born infants with Edwards syndrome die during their first week of life?",
+"options": [
+"A) Less than 10%",
+"B) More than 50%",
+"C) Exactly 25%",
+"D) 100%"
+],
+"correct": 1,
+"hint": "More than half of live-born neonates succumb within 7 days of delivery.",
+"explanation": "Prognostic data indicates that >50% of live-born infants with Edwards syndrome die within the first week of life."
+},
+{
+"q": "What is the primary recognized biological risk factor for the meiotic nondisjunction error that causes Edwards syndrome?",
+"options": [
+"A) Maternal alcohol consumption during early pregnancy",
+"B) Paternal occupational chemical exposure",
+"C) Advanced maternal age",
+"D) Maternal folic acid deficiency"
+],
+"correct": 2,
+"hint": "Older oocytes are more prone to faulty chromosome division during meiosis.",
+"explanation": "Advanced maternal age is the primary known risk factor because older human eggs have a higher likelihood of non-disjunction during meiotic division."
+},
+{
+"q": "What specific cellular division failure leads to an egg carrying two copies of chromosome 18?",
+"options": [
+"A) Mitotic telophase cleavage",
+"B) Chromosomal translocation",
+"C) Microdeletion of chromosome 18q",
+"D) Meiotic nondisjunction"
+],
+"correct": 3,
+"hint": "The pair of chromosome 18 fails to separate properly during gametogenesis.",
+"explanation": "Meiotic nondisjunction occurs when a pair of chromosome 18 fails to separate during cell division, resulting in an egg or sperm carrying two copies."
+},
+{
+"q": "What is the estimated recurrence risk for a couple who previously had a baby with trisomy 18 due to sporadic meiotic nondisjunction?",
+"options": [
+"A) About 1%",
+"B) 25%",
+"C) 50%",
+"D) 100%"
+],
+"correct": 0,
+"hint": "Sporadic chance non-disjunction events carry a low recurrence baseline.",
+"explanation": "For parents of a previous baby affected by sporadic nondisjunction trisomy 18, the chance of recurrence in a subsequent pregnancy is low, estimated at about 1%."
+},
+{
+"q": "Which classic physical posture of the hands is a characteristic external sign of Edwards syndrome in a newborn?",
+"options": [
+"A) Single transverse palmar crease with 5th digit clinodactyly",
+"B) Clenched hands with overlapping fingers (index finger over 3rd, 5th finger over 4th)",
+"C) Arachnodactyly with thumb adduction",
+"D) Polydactyly of the radial border"
+],
+"correct": 1,
+"hint": "The second digit overlaps the third, and the fifth digit overlaps the fourth in a tight fist.",
+"explanation": "A pathognomonic physical finding in Edwards syndrome is clenched fists with overlapping digits (specifically the 2nd index finger overlapping the 3rd, and the 5th finger overlapping the 4th)."
+},
+{
+"q": "What characteristic structural deformity of the feet is classically described in infants with Edwards syndrome?",
+"options": [
+"A) Sandal gap between 1st and 2nd toes",
+"B) Talipes equinovarus (clubfoot) only",
+"C) Rocker-bottom feet",
+"D) Pes cavus"
+],
+"correct": 2,
+"hint": "Convex plantar surface with a prominent calcaneus, resembling the bottom of a rocking chair.",
+"explanation": "Rocker-bottom feet (prominent heel with a rounded convex sole) are a characteristic skeletal manifestation of Edwards syndrome."
+},
+{
+"q": "Which combination of craniofacial dysmorphic features is typical of Edwards syndrome?",
+"options": [
+"A) Flat facial profile, epicanthal folds, and macroglossia",
+"B) Triangular face, blue sclerae, and cleft palate",
+"C) Coarse facial features, synophrys, and long philtrum",
+"D) Microcephaly, prominent occiput, micrognathia (small jaw), and low-set dysplastic ears (strawberry skull)"
+],
+"correct": 3,
+"hint": "Look for a small head, protruding back of the skull, micrognathia, and ear dysmorphism.",
+"explanation": "Craniofacial features of Edwards syndrome include microcephaly, a prominent occiput (back of head), small chin/jaw (micrognathia), low-set dysplastic ears, and a 'strawberry-shaped' skull on imaging."
+},
+{
+"q": "What specific skeletal abnormality of the anterior chest wall is noted among physical features of Edwards syndrome?",
+"options": [
+"A) Short sternum",
+"B) Pectus carinatum",
+"C) Shield chest with wide nipple distance",
+"D) Flail chest"
+],
+"correct": 0,
+"hint": "An abnormally abbreviated breastbone.",
+"explanation": "A short sternum is a recognized thoracic skeletal feature in infants with trisomy 18."
+},
+{
+"q": "What intrauterine growth pattern is characteristically observed in fetuses affected by Edwards syndrome?",
+"options": [
+"A) Macrosomia (>90th percentile)",
+"B) Small for dates / Severe Intrauterine Growth Restriction (IUGR)",
+"C) Asymmetric growth with brain sparing",
+"D) Normal birth weight with rapid postnatal catch-up"
+],
+"correct": 1,
+"hint": "Fetuses consistently fail to achieve expected gestational growth parameters.",
+"explanation": "Trisomy 18 causes severe early-onset intrauterine growth restriction (IUGR), resulting in newborns that are markedly small for dates."
+},
+{
+"q": "What neuromuscular tone and movement characteristics are typically seen in newborns with full Edwards syndrome?",
+"options": [
+"A) Marked generalized hypotonia with hyperextensible joints",
+"B) Choreoathetosis",
+"C) Muscle stiffness (hypertonia/rigidity), weak cry, and severe developmental delay",
+"D) Normal muscle tone and active spontaneous movements"
+],
+"correct": 2,
+"hint": "In contrast to Down syndrome hypotonia, infants with trisomy 18 often show muscle stiffness.",
+"explanation": "Infants with Edwards syndrome typically exhibit hypertonia (stiff muscles), weak cry, poor suck/swallow reflexes, and profound global developmental delay."
+},
+{
+"q": "Which congenital heart defects are most commonly present internally in infants with Edwards syndrome?",
+"options": [
+"A) Tetralogy of Fallot and Ebstein anomaly",
+"B) Coarctation of the aorta and bicuspid aortic valve",
+"C) Transposition of the great arteries",
+"D) Ventricular Septal Defect (VSD), Atrial Septal Defect (ASD), and Patent Ductus Arteriosus (PDA)"
+],
+"correct": 3,
+"hint": "Includes septal defects between upper/lower chambers and a persistently open fetal duct.",
+"explanation": "Congenital cardiac malformations are extremely common in Edwards syndrome, predominantly septal defects (VSD, ASD) and persistent patent ductus arteriosus (PDA)."
+},
+{
+"q": "Approximately what percentage of infants with Edwards syndrome experience neurological seizures?",
+"options": [
+"A) Seizures occur in about 30% of cases",
+"B) 100% of cases",
+"C) Less than 1% of cases",
+"D) Seizures do not occur in trisomy 18"
+],
+"correct": 0,
+"hint": "Roughly one-third of affected babies develop seizure activity.",
+"explanation": "Neurological involvement in Edwards syndrome manifests as seizures in approximately 30% of affected infants."
+},
+{
+"q": "What amniotic fluid abnormality is frequently detected on antenatal sonography in pregnancies carrying a fetus with Edwards syndrome?",
+"options": [
+"A) Anhydramnios",
+"B) Polyhydramnios (excess amniotic fluid)",
+"C) Oligohydramnios",
+"D) Chorioamnionitis"
+],
+"correct": 1,
+"hint": "Impaired fetal swallowing of amniotic fluid leads to an overaccumulation in the amniotic sac.",
+"explanation": "Polyhydramnios (excess amniotic fluid) is a frequent antenatal ultrasound finding caused by inadequate fetal swallowing secondary to central nervous system and gastrointestinal dysfunction."
+},
+{
+"q": "What umbilical cord vascular anomaly is associated with Edwards syndrome on prenatal ultrasound?",
+"options": [
+"A) Umbilical cord stricture",
+"B) Four-vessel umbilical cord",
+"C) Single umbilical artery (two-vessel cord)",
+"D) True cord knot"
+],
+"correct": 2,
+"hint": "Absence of one umbilical artery, leaving only one artery and one vein.",
+"explanation": "A single umbilical artery (presence of only two cord vessels instead of three) is a common soft marker identified on prenatal sonography in trisomy 18."
+},
+{
+"q": "What is the gold standard diagnostic investigation required to definitively confirm Edwards syndrome?",
+"options": [
+"A) Non-Invasive Prenatal Testing (NIPT) alone",
+"B) Fetal echocardiography",
+"C) Quadruple serum screening",
+"D) Chromosomal Karyotyping"
+],
+"correct": 3,
+"hint": "Cytogenetic analysis that directly visualizes and counts all 47 chromosomes.",
+"explanation": "Chromosomal karyotyping is the gold standard diagnostic test that definitively proves Edwards syndrome by demonstrating 47,XX,+18 or 47,XY,+18."
+},
+{
+"q": "What is the expected cytogenetic karyotype designation for a female neonate with full Edwards syndrome?",
+"options": [
+"A) 47,XX,+18",
+"B) 47,XY,+18",
+"C) 45,X",
+"D) 47,XX,+21"
+],
+"correct": 0,
+"hint": "47 total chromosomes, female sex chromosomes (XX), and an extra 18th chromosome.",
+"explanation": "A female infant with complete Edwards syndrome has a karyotype designation of 47,XX,+18."
+},
+{
+"q": "Which two biochemical analytes are measured during 1st-trimester maternal serum screening for Edwards syndrome?",
+"options": [
+"A) Alpha-fetoprotein (AFP) and unconjugated estriol",
+"B) Pregnancy-Associated Plasma Protein A (PAPP-A) and free beta-hCG",
+"C) Inhibin-A and progesterone",
+"D) Luteinizing hormone (LH) and follicle-stimulating hormone (FSH)"
+],
+"correct": 1,
+"hint": "Combined with nuchal translucency ultrasound at 11–13 weeks.",
+"explanation": "First-trimester serum screening evaluates PAPP-A and free beta-hCG alongside fetal nuchal translucency measurement."
+},
+{
+"q": "What is the classic serum analyte pattern on 2nd-trimester Quadruple screening in a pregnancy with Edwards syndrome?",
+"options": [
+"A) Elevated AFP with normal beta-hCG",
+"B) High beta-hCG, high inhibin-A, low AFP, and low estriol",
+"C) Low beta-hCG, low unconjugated estriol, low AFP, and low inhibin-A",
+"D) Elevated estriol with low PAPP-A"
+],
+"correct": 2,
+"hint": "In trisomy 18, all four markers in the Quad screen tend to be abnormally decreased.",
+"explanation": "In 2nd-trimester Quad screening for trisomy 18, maternal serum levels of beta-hCG, unconjugated estriol, AFP, and inhibin-A are characteristically reduced."
+},
+{
+"q": "At what gestational age is Amniocentesis typically performed to obtain amniotic fluid for diagnostic karyotyping when trisomy 18 is suspected?",
+"options": [
+"A) 6 to 8 weeks GA",
+"B) 10 to 12 weeks GA",
+"C) 28 to 32 weeks GA",
+"D) Between 15 and 20 weeks GA"
+],
+"correct": 3,
+"hint": "Mid-second trimester invasive procedure sampling amniotic fluid.",
+"explanation": "Amniocentesis is routinely performed between 15 and 20 weeks of gestational age for prenatal cytogenetic diagnosis."
+},
+{
+"q": "What invasive prenatal diagnostic procedure samples placental tissue to obtain fetal chromosomes earlier in pregnancy (10–13 weeks)?",
+"options": [
+"A) Chorionic Villus Sampling (CVS)",
+"B) Cordocentesis / Percutaneous Umbilical Blood Sampling",
+"C) Maternal liver biopsy",
+"D) Fetoscopy"
+],
+"correct": 0,
+"hint": "Biopsy of chorionic villi from the developing placenta.",
+"explanation": "Chorionic Villus Sampling (CVS) involves taking a small biopsy of placental tissue during the late first trimester for early fetal karyotyping."
+},
+{
+"q": "What post-natal imaging investigation is indicated immediately after birth to define internal structural heart defects in an infant with suspected Edwards syndrome?",
+"options": [
+"A) Chest Fluoroscopy",
+"B) Echocardiography",
+"C) Electroencephalogram (EEG)",
+"D) Coronary Angiography"
+],
+"correct": 1,
+"hint": "Ultrasound evaluation of cardiac anatomy and blood flow.",
+"explanation": "Echocardiography is the primary imaging modality used postnatally to identify associated cardiac anomalies such as VSD, ASD, and PDA."
+},
+{
+"q": "What percentage of live-born infants with Edwards syndrome survive past their first birthday?",
+"options": [
+"A) 50%",
+"B) 25%",
+"C) Less than 10% (about 13 in 100 live-born babies)",
+"D) 0% (none survive past birth)"
+],
+"correct": 2,
+"hint": "A small fraction (approximately 13 in 100) survive beyond age one.",
+"explanation": "Prognostic figures indicate that <10% of live-born babies with Edwards syndrome survive past their 1st birthday (approximately 13 in 100 live births)."
+},
+{
+"q": "What specific organ tumor surveillance is required for the small subgroup of children with Edwards syndrome who survive long-term into childhood?",
+"options": [
+"A) Surveillance for lung and bone tumors",
+"B) Brain tumor screening with annual MRI",
+"C) Thyroid carcinoma ultrasound",
+"D) Checks for liver and kidney tumors (e.g., hepatoblastoma, Wilms tumor)"
+],
+"correct": 3,
+"hint": "Long-term survivors face an increased risk of specific abdominal embryonal neoplasms.",
+"explanation": "Long-term survivors with Edwards syndrome have an increased risk of developing abdominal tumors, particularly liver (hepatoblastoma) and kidney (Wilms) tumors, necessitating regular surveillance."
+},
+{
+"q": "Why do individuals with Mosaic trisomy 18 (~5% of cases) typically demonstrate a milder clinical presentation and longer survival?",
+"options": [
+"A) Because normal cells (46 chromosomes) share the physiological workload alongside trisomic cells",
+"B) Because mosaicism eliminates heart defects completely",
+"C) Because mosaicism is caused by dietary factors",
+"D) Because all mosaic cells lose the extra chromosome by age 2"
+],
+"correct": 0,
+"hint": "Presence of a normal cell line cushions organ systems from full gene overdose.",
+"explanation": "In mosaic trisomy 18, only a fraction of cells carry the extra chromosome 18 while normal cells (46,XX or 46,XY) share normal gene expression, producing a milder phenotype and better survival potential."
+},
+{
+"q": "What is the foundational management philosophy for a newborn diagnosed with full Edwards syndrome?",
+"options": [
+"A) Immediate high-dose chemotherapy",
+"B) Supportive care planned collaboratively with the family, focusing on comfort and quality of life",
+"C) Mandatory emergency open-heart surgery on Day 1",
+"D) Institutionalization without parental contact"
+],
+"correct": 1,
+"hint": "There is no cure; clinical focus centers on palliative and family-centered supportive measures.",
+"explanation": "Because there is no cure and overall prognosis is grave, care is supportive and planned collaboratively with parents, prioritizing comfort, symptom relief, and family guidance."
+},
+{
+"q": "Which supportive therapies should be incorporated to assist development in surviving children with Edwards syndrome?",
+"options": [
+"A) High-dose steroid therapy alone",
+"B) Strict bed rest without movement",
+"C) Physiotherapy, speech therapy, and early developmental intervention",
+"D) Gene therapy infusions"
+],
+"correct": 2,
+"hint": "Allied health services that address motor stiffness, feeding, and speech.",
+"explanation": "Surviving children benefit from multidisciplinary supportive care, including physiotherapy, speech therapy, occupational therapy, and early intervention programs."
+},
+{
+"q": "What key medical service should be offered to parents who have had an earlier baby with Edwards syndrome or who carry a structural chromosome translocation?",
+"options": [
+"A) Radiation therapy",
+"B) Involuntary sterilization",
+"C) Routine organ transplantation",
+"D) Genetic counseling"
+],
+"correct": 3,
+"hint": "Provides information regarding recurrence risks and future reproductive choices.",
+"explanation": "Genetic counseling is essential for affected families to explain recurrence risks, discuss parental karyotyping, and outline antenatal screening/diagnostic options for future pregnancies."
+},
+{
+"q": "What biological mechanism gives rise to Partial Trisomy 18 (occurring in ~1 in 100 cases of Edwards syndrome)?",
+"options": [
+"A) Only a piece of chromosome 18 is present in excess, often resulting from a parental translocation",
+"B) Post-zygotic loss of an X chromosome",
+"C) Nondisjunction during paternal meiosis II exclusively",
+"D) Triploidy involving all autosomes"
+],
+"correct": 0,
+"hint": "Involves an extra segment or translocated fragment of chromosome 18 rather than a whole extra chromosome.",
+"explanation": "Partial trisomy 18 occurs when only a segment of chromosome 18 is duplicated, frequently secondary to a balanced parental translocation."
+},
+{
+"q": "What respiratory complication is common in infants with Edwards syndrome due to brainstem immaturity?",
+"options": [
+"A) Asthma exacerbations",
+"B) Central breathing pauses (Apnea)",
+"C) Meconium aspiration syndrome in 100% of cases",
+"D) Pulmonary hemorrhage"
+],
+"correct": 1,
+"hint": "Unstable respiratory drive causing transient cessation of breathing.",
+"explanation": "Central nervous system immaturity in trisomy 18 frequently leads to central apneic spells (breathing pauses) and feeding-swallowing incoordination."
+},
+{
+"q": "What screening tool analyzes cell-free fetal DNA circulating in maternal blood to assess the risk of Edwards syndrome?",
+"options": [
+"A) Maternal serum ferritin assay",
+"B) Direct Coombs test",
+"C) Non-Invasive Prenatal Testing (NIPT)",
+"D) Karyotyping of maternal neutrophils"
+],
+"correct": 2,
+"hint": "NIPT isolates fetal DNA fragments from maternal plasma.",
+"explanation": "NIPT (Non-Invasive Prenatal Testing) isolates and sequences cell-free fetal DNA in maternal blood, serving as a highly sensitive screening tool for trisomy 18."
+},
+{
+"q": "What is the expected karyotype designation for a male neonate with full Edwards syndrome?",
+"options": [
+"A) 45,X",
+"B) 47,XX,+18",
+"C) 47,XXY",
+"D) 47,XY,+18"
+],
+"correct": 3,
+"hint": "47 total chromosomes, male sex chromosomes (XY), and an extra chromosome 18.",
+"explanation": "A male infant with full trisomy 18 has a cytogenetic karyotype of 47,XY,+18."
+},
+{
+"q": "A newborn girl born at 38 weeks weighing 1.8 kg presents with microcephaly, a prominent occiput, micrognathia, low-set dysplastic ears, clenched fists with the index finger overlapping the 3rd digit, rocker-bottom feet, and a loud systolic murmur.\n1. What is the most likely clinical diagnosis?\n2. What is the expected cytogenetic karyotype?\n3. What test provides gold-standard confirmation?",
+"options": [
+"A) 1. Edwards syndrome (trisomy 18); 2. 47,XX,+18; 3. Peripheral blood Karyotyping",
+"B) 1. Down syndrome (trisomy 21); 2. 47,XX,+21; 3. Serum ferritin level",
+"C) 1. Turner syndrome (45,X); 2. 45,X; 3. Chest radiograph",
+"D) 1. Patau syndrome (trisomy 13); 2. 47,XX,+13; 3. Urine dipstick"
+],
+"correct": 0,
+"hint": "Classic presentation featuring micrognathia, overlapping fingers, rocker-bottom feet, and trisomy 18 karyotype.",
+"explanation": "The clinical presentation (IUGR, microcephaly, prominent occiput, micrognathia, overlapping clenched digits, rocker-bottom feet, VSD) is classic for Edwards syndrome. Expected karyotype is 47,XX,+18, confirmed by cytogenetic karyotyping."
+},
+{
+"q": "A 39-year-old pregnant female undergoes antenatal screening. NIPT reveals a high risk for trisomy 18. Fetal ultrasound at 16 weeks GA shows severe IUGR, polyhydramnios, a single umbilical artery, and clenched fetal hands.\n1. What procedure should be offered to confirm the diagnosis?\n2. At what gestational age is this test typically performed?\n3. What is the expected survival prognosis if the baby is born alive?",
+"options": [
+"A) 1. Repeat NIPT at delivery; 2. 38 weeks GA; 3. 100% cure rate",
+"B) 1. Amniocentesis for confirmatory karyotyping; 2. Between 15 and 20 weeks GA; 3. <10% survive past their 1st birthday",
+"C) 1. Maternal liver biopsy; 2. 8 weeks GA; 3. 50% survive to adulthood",
+"D) 1. Emergency C-section; 2. 24 weeks GA; 3. Normal survival"
+],
+"correct": 1,
+"hint": "Second-trimester amniocentesis provides fetal cells for karyotyping; prognosis remains guarded.",
+"explanation": "High-risk NIPT and sonographic soft markers require diagnostic confirmation via amniocentesis (performed at 15–20 weeks GA) for fetal karyotyping. If born alive, <10% of infants with trisomy 18 survive past 1 year."
+},
+{
+"q": "An infant with confirmed full trisomy 18 is admitted to the NICU with cyanosis and respiratory distress. Echocardiography demonstrates a large VSD, an ASD, and a PDA. The infant also experiences intermittent central apneic spells and seizures.\n1. How common are cardiac defects in Edwards syndrome?\n2. What is the approximate prevalence of seizures in these infants?\n3. What proportion succumb during the first week of life?",
+"options": [
+"A) 1. Extremely rare (<1%); 2. 100%; 3. 5%",
+"B) 1. Moderate (10%); 2. 50%; 3. 25%",
+"C) 1. Very common (majority of cases); 2. About 30%; 3. More than 50% die in the first week",
+"D) 1. Absent; 2. 0%; 3. 100% die at birth"
+],
+"correct": 2,
+"hint": "Internal cardiac defects and central nervous system complications drive high early mortality.",
+"explanation": "Structural heart defects (VSD, ASD, PDA) are very common in Edwards syndrome, seizures occur in ~30% of infants, and >50% of live-born infants die within the first week of life."
+},
+{
+"q": "A genetic counselor meets with a couple whose first child was born with full trisomy 18 (47,XY,+18). Both parents undergo karyotyping and are found to have normal 46,XX and 46,XY complements.\n1. What is the recurrence risk in their next pregnancy?\n2. What was the origin of the extra chromosome?\n3. What counseling should be provided?",
+"options": [
+"A) 1. 50%; 2. Paternal translocation; 3. Recommend adoption only",
+"B) 1. 25%; 2. Mitotic error; 3. Advise chelation therapy",
+"C) 1. 100%; 2. Maternal translocation; 3. Reassure that all future children will be healthy",
+"D) 1. Low (about 1%); 2. Sporadic meiotic nondisjunction (usually maternal egg); 3. Reassure that the event was sporadic, while offering early antenatal screening in future pregnancies"
+],
+"correct": 3,
+"hint": "Normal parental karyotypes indicate a chance nondisjunction event with low recurrence risk.",
+"explanation": "When parental karyotypes are normal, the extra chromosome 18 resulted from a chance meiotic nondisjunction event (usually maternal). Recurrence risk is low (~1%), and parents should be reassured while offered early antenatal screening for peace of mind."
+},
+{
+"q": "A 2-year-old child with Mosaic trisomy 18 presents for routine pediatric follow-up. The child is walking with assistance and has mild developmental delays. Cytogenetic reports show 45,X/47,XX,+18 mosaicism in blood lymphocytes.\n1. What is the biological mechanism of mosaicism?\n2. How does mosaicism affect clinical severity?\n3. What long-term organ tumor surveillance is indicated for surviving children?",
+"options": [
+"A) 1. Post-zygotic mitotic nondisjunction after fertilization; 2. Clinical presentation is often milder due to normal cell lines; 3. Abdominal ultrasound screening for liver and kidney tumors",
+"B) 1. Meiotic nondisjunction in both parents; 2. Clinical presentation is 100% fatal; 3. Brain MRI monthly",
+"C) 1. Robertsonian translocation; 2. No physical features are present; 3. Bone scan annually",
+"D) 1. Viral infection in utero; 2. Causes severe macrocephaly; 3. Chest CT every 3 months"
+],
+"correct": 0,
+"hint": "Post-zygotic mitotic errors produce a mixture of normal and trisomic cells, yielding a milder phenotype and longer survival.",
+"explanation": "Mosaic trisomy 18 (~5%) arises from post-zygotic mitotic nondisjunction. Normal cell lines ameliorate severity, allowing some children to survive into childhood/adulthood. Long-term survivors require surveillance for liver (hepatoblastoma) and kidney (Wilms) tumors."
+},
+{
+"q": "An obstetrician reviews second-trimester serum screening results for a 37-year-old primigravida at 16 weeks gestation.\n1. What serum Quad screen pattern suggests Edwards syndrome?\n2. Does a positive Quad screen establish a definitive diagnosis?\n3. What procedure is required for confirmation?",
+"options": [
+"A) 1. Elevated beta-hCG and elevated AFP; 2. Yes, it is 100% diagnostic; 3. Repeat blood test in 4 weeks",
+"B) 1. Low beta-hCG, low unconjugated estriol, low AFP, and low inhibin-A; 2. No, it is a screening test only; 3. Amniocentesis for confirmatory karyotyping",
+"C) 1. High estriol and high PAPP-A; 2. Yes; 3. Immediate delivery",
+"D) 1. Normal values across all 4 markers; 2. No; 3. Fetal MRI"
+],
+"correct": 1,
+"hint": "Trisomy 18 produces a generalized reduction across second-trimester Quad screen markers, requiring invasive karyotype confirmation.",
+"explanation": "Quad screen in trisomy 18 characteristically shows low levels across all four markers (beta-hCG, estriol, AFP, inhibin-A). Screening tests are not diagnostic and require confirmation via amniocentesis for cytogenetic karyotyping."
+},
+{
+"q": "A term neonate weighing 1.6 kg is examined in the delivery room. Physical features include severe IUGR, a weak cry, hypertonia, microcephaly, prominent occiput, small jaw, short sternum, low-set ears, clenched hands with overlapping digits, and rocker-bottom feet.\n1. What syndrome is clinically suspected?\n2. What is the live birth sex ratio for this condition?\n3. What is the cornerstone of medical management?",
+"options": [
+"A) 1. Down syndrome; 2. 1:1; 3. Radical organ surgery",
+"B) 1. Turner syndrome; 2. 100% males; 3. Growth hormone therapy",
+"C) 1. Edwards syndrome (trisomy 18); 2. 4 : 1 girls to boys; 3. Supportive, comfort-focused care planned collaboratively with the family",
+"D) 1. Klinefelter syndrome; 2. 100% females; 3. High-dose testosterone"
+],
+"correct": 2,
+"hint": "Classic physical cluster of trisomy 18 in a female-predominant live-born cohort.",
+"explanation": "The clinical findings describe Edwards syndrome (trisomy 18). Live-born infants demonstrate a 4:1 female-to-male sex ratio. Because there is no cure, management centers on family-centered supportive and palliative care."
+},
+{
+"q": "A 35-year-old woman at 12 weeks gestation undergoes first-trimester screening. Ultrasound reveals an increased nuchal translucency measurement and fetal growth retardation.\n1. What serum markers are measured in the 1st trimester?\n2. What invasive diagnostic test can be offered at 10–13 weeks GA?\n3. What is the underlying genetic cause in 95% of cases?",
+"options": [
+"A) 1. TSH and glucose; 2. Lumbar puncture; 3. Paternal translocation",
+"B) 1. Ferritin and bilirubin; 2. Amniocentesis; 3. Mitotic error",
+"C) 1. Quad screen markers; 2. Umbilical blood sampling; 3. Single gene deletion",
+"D) 1. PAPP-A and free beta-hCG; 2. Chorionic Villus Sampling (CVS); 3. Maternal meiotic nondisjunction of chromosome 18"
+],
+"correct": 3,
+"hint": "Combined first-trimester screening evaluates PAPP-A, free beta-hCG, and nuchal translucency, followed by CVS if high risk.",
+"explanation": "First-trimester screening evaluates PAPP-A and free beta-hCG alongside nuchal translucency. High-risk results can be confirmed early via CVS (10–13 weeks GA). Meiotic nondisjunction (usually maternal) accounts for 95% of full trisomy 18 cases."
+},
+{
+"q": "A neonate with full trisomy 18 experiences frequent apneic spells, seizures, and feeding failure during the first 3 days of life. Karyotyping confirms 47,XY,+18.\n1. What is the approximate prevalence of seizures in Edwards syndrome?\n2. What causes the central apnea and feeding difficulty?\n3. What proportion of infants die within the first week?",
+"options": [
+"A) 1. Seizures occur in ~30% of cases; 2. Central nervous system immaturity and brain stem dysfunction; 3. More than 50% die in the first week",
+"B) 1. 100%; 2. Severe lung infection; 3. 5%",
+"C) 1. 0%; 2. Metabolic acidosis; 3. 100%",
+"D) 1. 5%; 2. Hypocalcemia; 3. 10%"
+],
+"correct": 0,
+"hint": "Central nervous system dysfunction causes central apnea and seizures, contributing to >50% mortality in week one.",
+"explanation": "Seizures occur in ~30% of infants with Edwards syndrome. Central nervous system immaturity and brain dysfunction cause central apnea and severe feeding discoordination. Over 50% of live-born infants die during the first week."
+},
+{
+"q": "A couple has a newborn diagnosed with Partial trisomy 18. Cytogenetic testing of the parents reveals that the father is a carrier of a balanced reciprocal translocation involving chromosome 18.\n1. How does partial trisomy 18 differ biologically from full trisomy 18?\n2. How common is partial trisomy 18 among Edwards syndrome cases?\n3. Why is parental karyotyping essential in partial trisomy 18?",
+"options": [
+"A) 1. It involves an extra X chromosome; 2. 50% of cases; 3. To rule out Down syndrome",
+"B) 1. Only a fragment/segment of chromosome 18 is present in excess (often translocated); 2. About 1 in 100 cases (~1%); 3. To identify a balanced parental translocation carrier and determine exact family recurrence risk",
+"C) 1. It is caused by an extra chromosome 21; 2. 95% of cases; 3. It is not necessary",
+"D) 1. It is non-genetic; 2. 10% of cases; 3. To screen for infection"
+],
+"correct": 1,
+"hint": "Partial trisomy 18 involves a duplicated chromosome 18 fragment derived from a parental translocation, requiring parental cytogenetic study.",
+"explanation": "Partial trisomy 18 (~1% of cases) involves duplication of a segment of chromosome 18 rather than a whole extra chromosome, frequently inherited from a parent carrying a balanced translocation. Parental karyotyping is crucial to identify carriers and define precise recurrence risks for future pregnancies."
+}
+]
+}
+]
