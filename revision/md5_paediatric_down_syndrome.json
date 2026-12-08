@@ -1,655 +1,607 @@
+[
 {
-  "topic": "Down Syndrome",
-  "questions": [
-    {
-      "pts": 10,
-      "q": "Who first described the clinical syndrome now known as Down syndrome in 1886?",
-      "options": [
-        "A) Dr. Bertil Hall",
-        "B) Dr. John Langdon Down",
-        "C) Dr. Robert Edwards",
-        "D) Dr. Jérôme Lejeune"
-      ],
-      "correct": 1,
-      "hint": "The syndrome bears the name of the British physician who first categorized its features.",
-      "explanation": "Down syndrome was named after Dr. John Langdon Down, the British physician who first formally described the syndrome in 1886."
-    },
-    {
-      "pts": 10,
-      "q": "What is the general population incidence of Down syndrome per live births across all economies and races?",
-      "options": [
-        "A) 1 in 800 to 1,000 live births",
-        "B) 1 in 100 live births",
-        "C) 1 in 5,000 to 7,500 live births",
-        "D) 1 in 2,000 to 2,500 live births"
-      ],
-      "correct": 0,
-      "hint": "It is the most common autosomal chromosomal disorder in newborns.",
-      "explanation": "Down syndrome is the most common autosomal chromosomal disorder, occurring in approximately 1 in 800 to 1,000 live births globally."
-    },
-    {
-      "pts": 10,
-      "q": "What percentage of Down syndrome cases are caused by complete trisomy 21 resulting from meiotic nondisjunction?",
-      "options": [
-        "A) 50%",
-        "B) 75%",
-        "C) 95%",
-        "D) 99%"
-      ],
-      "correct": 2,
-      "hint": "The vast majority of cases stem from non-separation of the 21st chromosome pair during maternal meiosis.",
-      "explanation": "Complete trisomy 21 due to meiotic nondisjunction of the 21st chromosome accounts for approximately 95% of all Down syndrome cases."
-    },
-    {
-      "pts": 10,
-      "q": "What percentage of Down syndrome cases are attributable to Robertsonian translocations?",
-      "options": [
-        "A) 1%",
-        "B) 2%",
-        "C) 12%",
-        "D) 4%"
-      ],
-      "correct": 3,
-      "hint": "Translocations represent a minor fraction of cases and are often inherited from a carrier parent.",
-      "explanation": "Robertsonian translocations account for approximately 4% of Down syndrome cases, whereas chromosomal mosaicism accounts for about 1%."
-    },
-    {
-      "pts": 10,
-      "q": "Which single palmar physical finding on the hands is characteristic of Down syndrome?",
-      "options": [
-        "A) Heberden's nodes",
-        "B) Simian crease (single transverse palmar crease)",
-        "C) Dupuytren's contracture",
-        "D) Janeway lesions"
-      ],
-      "correct": 1,
-      "hint": "A single continuous flexion crease extending horizontally across the palm.",
-      "explanation": "A single transverse palmar crease (historically termed a simian crease) is a classic physical feature of Down syndrome."
-    },
-    {
-      "pts": 10,
-      "q": "What is the term for the characteristic wide space between the first and second toes seen in infants with Down syndrome?",
-      "options": [
-        "A) Sandal gap",
-        "B) Clinodactyly",
-        "C) Kennedy's crease",
-        "D) Syndactyly"
-      ],
-      "correct": 0,
-      "hint": "It creates a visible separation on the plantar surface between the big toe and second toe.",
-      "explanation": "A prominent space between the first and second toes is clinically described as a sandal gap."
-    },
-    {
-      "pts": 10,
-      "q": "What deep skin crease located on the sole of the foot is described among physical findings in Down syndrome?",
-      "options": [
-        "A) Simian crease",
-        "B) Nuchal fold",
-        "C) Epicanthal crease",
-        "D) Kennedy's crease"
-      ],
-      "correct": 3,
-      "hint": "A deep vertical furrow running along the plantar surface of the foot.",
-      "explanation": "Kennedy's crease is a deep vertical crease observed on the sole of the foot in children with Down syndrome."
-    },
-    {
-      "pts": 10,
-      "q": "Under Bertil Hall's criteria (1966), how many physical features out of 10 must be present to establish a high clinical suspicion for Down syndrome in a newborn?",
-      "options": [
-        "A) More than 2 features",
-        "B) More than 4 features",
-        "C) More than 6 features",
-        "D) Exactly 10 features"
-      ],
-      "correct": 2,
-      "hint": "A majority score out of the 10 classic criteria indicates high probability.",
-      "explanation": "According to Dr. Bertil Hall's criteria, the presence of more than 6 out of 10 physical features indicates a high clinical suspicion for Down syndrome."
-    },
-    {
-      "pts": 10,
-      "q": "What is the gold standard, definitive diagnostic test required to confirm Down syndrome?",
-      "options": [
-        "A) Quadruple serum screening",
-        "B) Confirmatory blood Karyotyping",
-        "C) Echocardiography",
-        "D) Nuchal translucency ultrasound"
-      ],
-      "correct": 1,
-      "hint": "Cytogenetic analysis that counts and visualizes all 47 chromosomes.",
-      "explanation": "Confirmatory diagnosis requires chromosomal karyotyping, demonstrating 47 chromosomes with trisomy of the 21st chromosome."
-    },
-    {
-      "pts": 10,
-      "q": "What is the average reported life expectancy for an individual with Down syndrome?",
-      "options": [
-        "A) 50 to 55 years",
-        "B) 10 to 15 years",
-        "C) 20 to 25 years",
-        "D) 70 to 75 years"
-      ],
-      "correct": 0,
-      "hint": "Advances in medical management have extended median survival into the fifth decade.",
-      "explanation": "The overall life expectancy for a person with Down syndrome is reported as 50 to 55 years."
-    },
-    {
-      "pts": 20,
-      "q": "What is the reported risk of delivering a child with Down syndrome for a mother at 35 years of age?",
-      "options": [
-        "A) 1 in 2,300",
-        "B) 1 in 1,200",
-        "C) 1 in 290",
-        "D) 1 in 46"
-      ],
-      "correct": 2,
-      "hint": "Incidence increases non-linearly after 30 years, reaching approximately 0.35% at age 35.",
-      "explanation": "According to maternal age risk tables, the incidence of Down syndrome at 35 years of age is 1 in 290 live births."
-    },
-    {
-      "pts": 20,
-      "q": "What incidence of Down syndrome corresponds to a maternal delivery age of 45 years?",
-      "options": [
-        "A) 1 in 880",
-        "B) 1 in 290",
-        "C) 1 in 100",
-        "D) 1 in 46"
-      ],
-      "correct": 3,
-      "hint": "Advanced maternal age at 45 confers a risk greater than 2%.",
-      "explanation": "At maternal age 45 years, the incidence of Down syndrome escalates sharply to 1 in 46 live births."
-    },
-    {
-      "pts": 20,
-      "q": "Which acrocentric chromosomes are most frequently involved in Robertsonian translocations leading to Down syndrome?",
-      "options": [
-        "A) Chromosomes 1, 2, 3, and 5",
-        "B) Chromosomes 13, 14, 15, 21, and 22",
-        "C) Chromosomes 8, 9, and 18",
-        "D) Chromosomes X and Y"
-      ],
-      "correct": 1,
-      "hint": "Group D and G acrocentric chromosomes where centric fusion occurs.",
-      "explanation": "Robertsonian translocations causing Down syndrome most commonly involve acrocentric chromosomes 13, 14, 15, 21, and 22."
-    },
-    {
-      "pts": 20,
-      "q": "How does chromosomal mosaicism (1% of Down syndrome cases) arise biologically?",
-      "options": [
-        "A) Mitotic nondisjunction during early post-zygotic cell divisions",
-        "B) Meiotic nondisjunction during maternal oogenesis",
-        "C) Reciprocal translocation between two non-homologous autosomes",
-        "D) Inversion of the long arm of chromosome 21"
-      ],
-      "correct": 0,
-      "hint": "It occurs after fertilization during mitosis, producing two distinct cell populations.",
-      "explanation": "Mosaicism results from mitotic nondisjunction during early post-zygotic cleavage, leading to an individual with a mixture of normal (46) and trisomic (47) cell lines."
-    },
-    {
-      "pts": 20,
-      "q": "Which constellation of facial dysmorphic features is classic for Down syndrome?",
-      "options": [
-        "A) Micrognathia, strawberry-shaped skull, and low-set dysplastic ears",
-        "B) Webbed neck, low posterior hairline, and high arched palate",
-        "C) Upward slanting palpebral fissures, epicanthal folds, flat nasal bridge with hypertelorism, and protruding tongue",
-        "D) Long face, large prominent ears, and macro-orchidism"
-      ],
-      "correct": 2,
-      "hint": "Features involve the eyes, nose, and oral cavity.",
-      "explanation": "Characteristic cranial and facial features of Down syndrome include upward slanting palpebral fissures, epicanthal folds, flat nasal bridge, hypertelorism, flat occiput, and a protruding tongue."
-    },
-    {
-      "pts": 20,
-      "q": "What digit abnormality of the fifth finger is typically seen on physical examination of Down syndrome hands?",
-      "options": [
-        "A) Polydactyly",
-        "B) Syndactyly",
-        "C) Arachnodactyly",
-        "D) Short 5th digit with clinodactyly"
-      ],
-      "correct": 3,
-      "hint": "An abbreviated finger displaying inward radial curvature toward the fourth digit.",
-      "explanation": "Down syndrome hand dysmorphism includes short broad hands, hypoplasia of the 5th finger, and clinodactyly (inward curving of the fifth digit)."
-    },
-    {
-      "pts": 20,
-      "q": "Which set of 10 physical features comprises Hall's criteria (1966) for Down syndrome screening in newborns?",
-      "options": [
-        "A) Poor Moro reflex, hypotonia, flat facial profile, upward slanting palpebral fissures, simple small round ears, redundant loose neck skin, single palmar crease, hyperextensible large joints, abnormal pelvis radiograph, and hypoplasia of 5th finger",
-        "B) Microcephaly, rocker-bottom feet, clenched hands with overlapping digits, short sternum, low-set ears, cleft lip, omphalocele, VSD, hypoplastic nails, and renal agenesis",
-        "C) Webbed neck, shield chest, cubitus valgus, short 4th metacarpal, lymphedema, coarctation of aorta, streak ovaries, high palate, low hairline, and nevi",
-        "D) Tall stature, gynecomastia, small firm testes, sparse facial hair, long legs, eunuchoid proportions, high FSH, high LH, low testosterone, and azoospermia"
-      ],
-      "correct": 0,
-      "hint": "Look for neuromuscular tone, craniofacial, digital, and pelvic signs.",
-      "explanation": "Hall's criteria includes: poor Moro reflex, hypotonia, flat facial profile, upward slanting palpebral fissures, simple small ears, redundant neck skin, single palmar crease, hyperextensible large joints, abnormal pelvis radiograph, and hypoplasia of the 5th finger."
-    },
-    {
-      "pts": 20,
-      "q": "What gastrointestinal anomaly occurs in approximately 12% of infants with Down syndrome, presenting in the neonatal period with bilious vomiting?",
-      "options": [
-        "A) Meckel's diverticulum",
-        "B) Duodenal atresia",
-        "C) Pyloric stenosis",
-        "D) Intussusception"
-      ],
-      "correct": 1,
-      "hint": "Congenital occlusion of the second part of the duodenum causing early upper GI obstruction.",
-      "explanation": "Duodenal atresia occurs in 12% of infants with Down syndrome and presents with neonatal bilious vomiting and a 'double bubble' sign on abdominal radiography."
-    },
-    {
-      "pts": 20,
-      "q": "What structural gastrointestinal disorder causes severe constipation in children with Down syndrome due to aganglionosis of the distal colon?",
-      "options": [
-        "A) Annular pancreas",
-        "B) Celiac disease",
-        "C) Biliary atresia",
-        "D) Hirschsprung disease"
-      ],
-      "correct": 3,
-      "hint": "Failure of neural crest cells to migrate to the myenteric plexus of the rectum and distal colon.",
-      "explanation": "Hirschsprung disease (congenital aganglionic megacolon) is significantly associated with Down syndrome, presenting as neonatal failure to pass meconium or severe constipation."
-    },
-    {
-      "pts": 20,
-      "q": "Which musculoskeletal abnormality involving the upper cervical spine poses a risk of spinal cord compression in Down syndrome?",
-      "options": [
-        "A) Spondylolisthesis at L5-S1",
-        "B) Scoliosis of the thoracic spine",
-        "C) Instability / subluxation of the atlantoaxial joint (C1 & C2)",
-        "D) Klippel-Feil syndrome"
-      ],
-      "correct": 2,
-      "hint": "Ligamentous laxity between the first and second cervical vertebrae.",
-      "explanation": "Ligamentous laxity in Down syndrome predisposes patients to atlantoaxial subluxation (instability between C1 and C2), which can cause spinal cord compression."
-    },
-    {
-      "pts": 30,
-      "q": "What represents the single primary cause of infant mortality in children born with Down syndrome?",
-      "options": [
-        "A) Congenital cardiac anomalies (e.g., AVSD / endocardial cushion defects)",
-        "B) Duodenal atresia",
-        "C) Acute leukemia",
-        "D) Severe upper respiratory tract infections"
-      ],
-      "correct": 0,
-      "hint": "Structural heart malformations account for the highest infant mortality.",
-      "explanation": "Congenital cardiac anomalies (particularly AVSD/endocardial cushion defects, VSD, and ASD) are the major cause of mortality in Down syndrome infants."
-    },
-    {
-      "pts": 30,
-      "q": "What proportion of Down syndrome infants born with congenital heart defects die during infancy if the anomalies are unmanaged?",
-      "options": [
-        "A) 10%",
-        "B) 50%",
-        "C) 80%",
-        "D) 100%"
-      ],
-      "correct": 1,
-      "hint": "Half of affected infants succumb during the first year of life without cardiac intervention.",
-      "explanation": "Approximately 50% of Down syndrome infants born with cardiac anomalies succumb during infancy if the cardiac defects are unmanaged."
-    },
-    {
-      "pts": 30,
-      "q": "What specific hematological malignancy or pre-malignant disorder is uniquely increased in neonates and young infants with Down syndrome?",
-      "options": [
-        "A) Acute Promyelocytic Leukemia (APL)",
-        "B) Chronic Myelogenous Leukemia (CML)",
-        "C) Transient Myeloproliferative Disorder (TMD) / Acute Megakaryoblastic Leukemia (AMKL)",
-        "D) Adult T-cell Leukemia"
-      ],
-      "correct": 2,
-      "hint": "A blast proliferation involving megakaryocytic progenitor cells in young children.",
-      "explanation": "Down syndrome children have an increased risk of leukemias, including Transient Myeloproliferative Disorder (TMD) in neonates and Acute Megakaryoblastic Leukemia (AML-M7) as well as ALL."
-    },
-    {
-      "pts": 30,
-      "q": "What endocrine dysfunction is highly prevalent in Down syndrome, requiring routine clinical screening with thyroid function tests (TFTs)?",
-      "options": [
-        "A) Cushing's syndrome",
-        "B) Type 1 Diabetes Mellitus",
-        "C) Primary Adrenal Insufficiency",
-        "D) Hypothyroidism"
-      ],
-      "correct": 3,
-      "hint": "Decreased production of thyroid hormones causing sluggishness, weight gain, and constipation.",
-      "explanation": "Hypothyroidism is a common systemic endocrine complication in Down syndrome, requiring baseline and periodic TFT screening."
-    },
-    {
-      "pts": 30,
-      "q": "What early neurodegenerative complication typically develops in adults with Down syndrome starting as early as their 4th decade of life?",
-      "options": [
-        "A) Early-onset Alzheimer's disease",
-        "B) Amyotrophic Lateral Sclerosis (ALS)",
-        "C) Parkinson's disease",
-        "D) Huntington's disease"
-      ],
-      "correct": 0,
-      "hint": "Triplication of the APP gene on chromosome 21 leads to progressive cognitive decline in early mid-life.",
-      "explanation": "Due to gene dosage effects of the Amyloid Precursor Protein (APP) gene on chromosome 21, adults with Down syndrome frequently develop early-onset Alzheimer's disease by their 40s."
-    },
-    {
-      "pts": 30,
-      "q": "What characteristic radiological finding is demonstrated on erect abdominal X-ray in a newborn with Down syndrome and duodenal atresia?",
-      "options": [
-        "A) 'Football sign'",
-        "B) 'Rigler's sign'",
-        "C) 'Double bubble' sign",
-        "D) 'Thumbprinting sign'"
-      ],
-      "correct": 2,
-      "hint": "Air-filled distension of the stomach and bulbous proximal duodenum.",
-      "explanation": "Erect abdominal radiography in duodenal atresia shows gas filling the stomach and proximal duodenum with an absence of distal intestinal gas, known as the 'double bubble' sign."
-    },
-    {
-      "pts": 30,
-      "q": "What ultrasonographic measurement performed at the 12th week of gestation serves as an early soft marker for Down syndrome?",
-      "options": [
-        "A) Oligohydramnios",
-        "B) Increased nuchal fold thickness / nuchal translucency",
-        "C) Absent renal bladders",
-        "D) Femoral bowing"
-      ],
-      "correct": 1,
-      "hint": "Fluid collection behind the fetal neck measured in the late first trimester.",
-      "explanation": "An increased nuchal fold thickness (nuchal translucency) on 12th-week fetal ultrasound is an established early screening marker for Down syndrome."
-    },
-    {
-      "pts": 30,
-      "q": "Which four serum markers comprise the 2nd-trimester Quadruple Screen for Down syndrome?",
-      "options": [
-        "A) Serum ferritin, TSH, glucose, and bilirubin",
-        "B) PAPP-A, Beta-hCG, Estriol, and Progesterone",
-        "C) Uric acid, Calcium, LDH, and Potassium",
-        "D) Free Beta-hCG, Unconjugated Estriol, Inhibin-A, and Alpha-Fetoprotein (AFP)"
-      ],
-      "correct": 3,
-      "hint": "Evaluates hCG, estriol, inhibin-A, and AFP to achieve an 80% detection rate.",
-      "explanation": "The early 2nd-trimester Quadruple screen measures free Beta-hCG, unconjugated estriol, inhibin-A, and alpha-fetoprotein (AFP), achieving approximately 80% sensitivity."
-    },
-    {
-      "pts": 30,
-      "q": "What is the reported accuracy of Cell-Free Fetal DNA testing (NIPT) in maternal blood for screening Down syndrome?",
-      "options": [
-        "A) 98%",
-        "B) 50%",
-        "C) 70%",
-        "D) 100%"
-      ],
-      "correct": 0,
-      "hint": "Minimally invasive prenatal test with nearly 100% sensitivity.",
-      "explanation": "Non-invasive prenatal testing (NIPT) analyzing cell-free fetal DNA in maternal blood provides approximately 98% accuracy for detecting Down syndrome."
-    },
-    {
-      "pts": 30,
-      "q": "What audiological complication is frequently seen in children with Down syndrome due to Eustachian tube dysfunction and midfacial hypoplasia?",
-      "options": [
-        "A) Otosclerosis",
-        "B) Acoustic neuroma",
-        "C) Conductive hearing loss secondary to otitis media",
-        "D) Pure sensorineural presbycusis"
-      ],
-      "correct": 2,
-      "hint": "Recurrent middle ear effusions impair sound conduction.",
-      "explanation": "Recurrent upper respiratory tract infections and anatomic Eustachian tube dysfunction lead to chronic otitis media with effusion, causing conductive hearing loss."
-    },
-    {
-      "pts": 40,
-      "q": "What percentage of individuals with Down syndrome experience behavioral or psychiatric disorders, such as aggression or autistic features?",
-      "options": [
-        "A) 1% to 2%",
-        "B) 5% to 10%",
-        "C) 10% to 15%",
-        "D) 20% to 40%"
-      ],
-      "correct": 3,
-      "hint": "Up to two-fifths of patients exhibit behavioral challenges requiring therapy.",
-      "explanation": "Behavioral disorders, aggression, and autistic features occur in approximately 20% to 40% of individuals with Down syndrome."
-    },
-    {
-      "pts": 40,
-      "q": "What screening precaution is recommended before a child with Down syndrome participates in high-impact contact sports or gymnastics?",
-      "options": [
-        "A) Exercise stress testing",
-        "B) Cervical spine imaging to rule out atlantoaxial subluxation",
-        "C) Lumbar puncture",
-        "D) DEXA scan"
-      ],
-      "correct": 1,
-      "hint": "Radiological evaluation of the C1-C2 joint space to prevent spinal cord compression.",
-      "explanation": "Cervical spine radiography is recommended to screen for atlantoaxial joint instability before participation in contact sports to prevent traumatic cervical cord injury."
-    },
-    {
-      "pts": 40,
-      "q": "In a family where both parents have normal karyotypes and have had one child with complete trisomy 21 due to meiotic nondisjunction, what is the recurrence risk for Down syndrome in a subsequent pregnancy?",
-      "options": [
-        "A) 1% to 2%",
-        "B) 15%",
-        "C) 50%",
-        "D) 100%"
-      ],
-      "correct": 0,
-      "hint": "Recurrence risk following a sporadic nondisjunction event remains low.",
-      "explanation": "When parental karyotypes are normal, the occurrence was a sporadic nondisjunction event, conferring a low recurrence risk of approximately 1% to 2% in subsequent pregnancies."
-    },
-    {
-      "pts": 40,
-      "q": "What is the recurrence risk for Down syndrome in subsequent pregnancies if the MOTHER is a balanced carrier of a Robertsonian translocation t(14;21)?",
-      "options": [
-        "A) 1% to 2%",
-        "B) 3% to 5%",
-        "C) 5% to 15%",
-        "D) 100%"
-      ],
-      "correct": 2,
-      "hint": "Transmission by carrier mothers carries a moderately elevated risk compared to carrier fathers.",
-      "explanation": "In Robertsonian translocations such as t(14;21), the recurrence risk is 5% to 15% when the translocation is transmitted specifically by a carrier mother."
-    },
-    {
-      "pts": 40,
-      "q": "What is the recurrence risk for Down syndrome in future pregnancies if a parent carries a homologous 21;21 translocation?",
-      "options": [
-        "A) 1% to 2%",
-        "B) 25%",
-        "C) 50%",
-        "D) 100%"
-      ],
-      "correct": 3,
-      "hint": "Every gamete produced by a 21;21 translocation carrier will either contain two copies of chromosome 21 or none.",
-      "explanation": "If a parent carries a 21;21 translocation, 100% of viable pregnancies will result in Down syndrome (as gametes contain either two copies of 21 or none)."
-    },
-    {
-      "pts": 40,
-      "q": "What is the recurrence risk of Down syndrome in subsequent pregnancies for parents of a child diagnosed with mosaic Down syndrome?",
-      "options": [
-        "A) 0%",
-        "B) 1% to 2%",
-        "C) 25%",
-        "D) 50%"
-      ],
-      "correct": 1,
-      "hint": "Post-zygotic mitotic errors carry a low recurrence baseline.",
-      "explanation": "In mosaic Down syndrome (resulting from post-zygotic mitotic errors, typically in younger parents), the recurrence risk remains low at 1% to 2%."
-    },
-    {
-      "pts": 40,
-      "q": "What initial surgical management is indicated for a neonate with Down syndrome who presents with persistent bilious vomiting and a 'double bubble' sign on abdominal X-ray?",
-      "options": [
-        "A) Surgical repair / duodenoduodenostomy for duodenal atresia",
-        "B) Immediate Kasai procedure",
-        "C) Pyloromyotomy",
-        "D) Splenectomy"
-      ],
-      "correct": 0,
-      "hint": "Operative bypass of the obstructed duodenal segment.",
-      "explanation": "Surgical repair (such as duodenoduodenostomy) is required to relieve the congenital upper intestinal obstruction in duodenal atresia."
-    },
-    {
-      "pts": 40,
-      "q": "What is the primary treatment for a 5-year-old child with Down syndrome who is diagnosed with hypothyroidism on routine screening?",
-      "options": [
-        "A) Antithyroid therapy with Methimazole",
-        "B) High-dose oral corticosteroids",
-        "C) Thyroxine (L-thyroxine) supplementation",
-        "D) Subtotal thyroidectomy"
-      ],
-      "correct": 2,
-      "hint": "Hormone replacement therapy to restore normal metabolic rate.",
-      "explanation": "Hypothyroidism in Down syndrome is treated with L-thyroxine supplementation to prevent cognitive decline and growth retardation."
-    },
-    {
-      "pts": 40,
-      "q": "Which supportive services should be integrated into the multidisciplinary care plan for a child with Down syndrome?",
-      "options": [
-        "A) Institutionalization at birth",
-        "B) Monotherapy with growth hormone",
-        "C) Complete restriction from physical activity",
-        "D) Special schooling/arts, neurodevelopmental therapy, speech & language pathology, audiology, ophthalmology, and behavioral therapy"
-      ],
-      "correct": 3,
-      "hint": "Holistic developmental care involving multiple allied health specialties.",
-      "explanation": "Optimal management requires multidisciplinary support including special schooling, neurodevelopmental therapy, speech and language therapy, audiological care, ophthalmology, and behavioral therapy."
-    },
-    {
-      "pts": 40,
-      "q": "What diagnostic procedure should be offered for definitive karyotyping if antenatal Quadruple screening or NIPT indicates a high risk for Down syndrome?",
-      "options": [
-        "A) Immediate emergency cesarean section",
-        "B) Amniocentesis or Chorionic Villus Sampling (CVS)",
-        "C) Maternal liver biopsy",
-        "D) Repeat maternal blood typing"
-      ],
-      "correct": 1,
-      "hint": "Invasive sampling of fetal amniotic fluid or placental villi for cytogenetic analysis.",
-      "explanation": "High-risk antenatal screening results warrant invasive confirmatory diagnostic testing via Chorionic Villus Sampling (CVS) or amniocentesis for fetal karyotyping."
-    },
-    {
-      "pts": 50,
-      "q": "A 40-year-old mother delivers a term infant with hypotonia, a flat facial profile, upward slanting palpebral fissures, a single transverse palmar crease, epicanthal folds, and a sandal gap between the 1st and 2nd toes.\n1. What is the clinical diagnosis?\n2. What test confirms it?\n3. What is the underlying genetic mechanism in 95% of cases?",
-      "options": [
-        "A) 1. Down syndrome; 2. Confirmatory blood Karyotyping; 3. Maternal meiotic nondisjunction of chromosome 21",
-        "B) 1. Edwards syndrome; 2. Urine VMA assay; 3. Paternal mitotic error",
-        "C) 1. Turner syndrome; 2. Chest X-ray; 3. SHOX gene deletion",
-        "D) 1. Klinefelter syndrome; 2. Testosterone level; 3. Robertsonian translocation"
-      ],
-      "correct": 0,
-      "hint": "Classic trisomy 21 presentation linked to advanced maternal age.",
-      "explanation": "The clinical findings describe Down syndrome. Confirmatory diagnosis requires peripheral blood karyotyping (47,XX,+21 or 47,XY,+21). Meiotic nondisjunction during maternal meiosis accounts for 95% of cases."
-    },
-    {
-      "pts": 50,
-      "q": "A 4-month-old infant with confirmed Down syndrome presents with poor feeding, diaphoresis during feeds, poor weight gain, and tachypnea. Exam shows an active precordium and a loud holosystolic murmur at the lower left sternal border.\n1. What major cardiac defect is most strongly associated?\n2. What proportion of affected infants die in infancy if untreated?\n3. What test is required immediately?",
-      "options": [
-        "A) 1. Coarctation of aorta; 2. 10%; 3. Chest CT",
-        "B) 1. Tetralogy of Fallot; 2. 25%; 3. ECG alone",
-        "C) 1. Endocardial cushion defect (AVSD / VSD); 2. 50%; 3. Echocardiography",
-        "D) 1. Bicuspid aortic valve; 2. 90%; 3. Cardiac catheterization"
-      ],
-      "correct": 2,
-      "hint": "An AV canal defect requiring echocardiogram evaluation.",
-      "explanation": "Down syndrome is strongly associated with endocardial cushion defects (AVSD, VSD, ASD). Without management, 50% of affected infants succumb in infancy. Echocardiography provides immediate diagnosis."
-    },
-    {
-      "pts": 50,
-      "q": "A newborn with Down syndrome develops persistent bilious vomiting and abdominal distension within 12 hours of birth. Erect abdominal X-ray shows gas in the stomach and proximal duodenum with no distal intestinal gas ('double bubble' sign).\n1. What gastrointestinal malformation is present?\n2. What percentage of Down syndrome cases have this anomaly?\n3. What is the required management?",
-      "options": [
-        "A) 1. Hirschsprung disease; 2. 1%; 3. High-fiber diet",
-        "B) 1. Pyloric stenosis; 2. 50%; 3. Medical hydration alone",
-        "C) 1. Annular pancreas; 2. 30%; 3. Oral enzyme replacement",
-        "D) 1. Duodenal atresia; 2. 12%; 3. Surgical repair (duodenoduodenostomy)"
-      ],
-      "correct": 3,
-      "hint": "Upper congenital gut obstruction presenting with bilious emesis.",
-      "explanation": "Bilious vomiting with a double-bubble sign indicates duodenal atresia, present in 12% of Down syndrome infants, requiring surgical repair (duodenoduodenostomy)."
-    },
-    {
-      "pts": 50,
-      "q": "A 3-year-old child with Down syndrome presents with progressive constipation, weight gain, cold intolerance, dry skin, and sluggish physical reflexes.\n1. What endocrine complication has developed?\n2. What laboratory test confirms it?\n3. What is the appropriate treatment?",
-      "options": [
-        "A) 1. Cushing's syndrome; 2. Serum cortisol; 3. Adrenalectomy",
-        "B) 1. Hypothyroidism; 2. Thyroid Function Tests (elevated TSH, low Free T4); 3. Oral L-thyroxine supplementation",
-        "C) 1. Type 1 Diabetes; 2. Fasting glucose; 3. Insulin infusion",
-        "D) 1. Hypoparathyroidism; 2. Serum calcium; 3. Vitamin D alone"
-      ],
-      "correct": 1,
-      "hint": "Underactive thyroid gland requiring daily hormone replacement.",
-      "explanation": "Constipation, weight gain, cold intolerance, and sluggishness indicate hypothyroidism. Diagnosis is confirmed by elevated TSH and low Free T4, treated with oral L-thyroxine."
-    },
-    {
-      "pts": 50,
-      "q": "A 2-year-old boy with Down syndrome presents with pallor, easy bruising, petechiae, fever, and fatigue. Blood tests reveal severe anemia, thrombocytopenia, and marked leukocytosis with circulating blast cells.\n1. What malignancy must be evaluated?\n2. What test is indicated next?\n3. What unique transient hematological disorder occurs in neonates with Down syndrome?",
-      "options": [
-        "A) 1. Acute Leukemia (ALL / AML / AMKL); 2. Bone marrow aspirate and biopsy; 3. Transient Myeloproliferative Disorder (TMD)",
-        "B) 1. Hodgkin Lymphoma; 2. Lymph node biopsy; 3. Polycythemia vera",
-        "C) 1. Multiple Myeloma; 2. Serum protein electrophoresis; 3. Aplastic anemia",
-        "D) 1. Chronic Lymphocytic Leukemia; 2. Flow cytometry; 3. Thalassemia major"
-      ],
-      "correct": 0,
-      "hint": "Marrow replacement by leukemic blasts in a child with trisomy 21.",
-      "explanation": "Down syndrome carries a heightened risk of acute leukemias (ALL, AML, megakaryoblastic leukemia) and neonatal Transient Myeloproliferative Disorder (TMD). Evaluation requires bone marrow aspirate and biopsy."
-    },
-    {
-      "pts": 50,
-      "q": "A 6-year-old child with Down syndrome complains of neck pain, gait instability, torticollis, and hyperreflexia in the lower extremities after playing on a trampoline.\n1. What anatomical complication must be urgently suspected?\n2. What imaging study is indicated?\n3. What is the primary risk associated with this condition?",
-      "options": [
-        "A) 1. Lumbar disc herniation; 2. Lumbar X-ray; 3. Cauda equina syndrome",
-        "B) 1. Scoliosis; 2. Whole spine radiograph; 3. Restrictive lung disease",
-        "C) 1. Atlantoaxial joint instability / subluxation (C1-C2); 2. Cervical spine X-ray / CT; 3. Severe spinal cord compression and injury",
-        "D) 1. Spondylolysis; 2. Pelvic radiograph; 3. Hip dislocation"
-      ],
-      "correct": 2,
-      "hint": "C1-C2 subluxation causing upper motor neuron signs.",
-      "explanation": "Ligamentous laxity in Down syndrome predisposes to atlantoaxial joint instability (C1-C2 subluxation), risking cervical spinal cord compression. Immediate cervical spine imaging is required."
-    },
-    {
-      "pts": 50,
-      "q": "A newborn is diagnosed with Down syndrome. Karyotyping shows a Robertsonian translocation t(14;21). Parental testing reveals the mother is a balanced translocation carrier 45,XX,t(14;21), while the father has a normal 46,XY karyotype.\n1. What is the recurrence risk in their next pregnancy?\n2. How would the risk differ if the father were the carrier?\n3. What clinical service should be provided?",
-      "options": [
-        "A) 1. 100%; 2. Risk would be 0%; 3. Reassurance without counseling",
-        "B) 1. 1% to 2%; 2. Risk would be 50%; 3. Immediate IVF",
-        "C) 1. 50%; 2. Risk would be 100%; 3. Adoption referral",
-        "D) 1. 5% to 15%; 2. Risk is lower when transmitted by fathers (~2-5%); 3. Comprehensive genetic counseling and prenatal diagnostic options"
-      ],
-      "correct": 3,
-      "hint": "Maternal translocation carriage confers a 5-15% recurrence risk.",
-      "explanation": "Carrier mothers of t(14;21) translocations face a 5% to 15% recurrence risk in future pregnancies (higher than carrier fathers). Comprehensive genetic counseling and prenatal diagnostic options must be provided."
-    },
-    {
-      "pts": 50,
-      "q": "A couple whose child has Down syndrome undergo genetic testing. Karyotyping of the child reveals complete trisomy 21 (47,XX,+21). Karyotyping of both parents shows normal 46,XX and 46,XY complements.\n1. What was the biological origin of the extra chromosome?\n2. What is the recurrence risk in a subsequent pregnancy?\n3. How should the clinician counsel the parents?",
-      "options": [
-        "A) 1. Post-zygotic mitotic error; 2. 50%; 3. Advise against future pregnancies",
-        "B) 1. Sporadic maternal meiotic nondisjunction; 2. Low (1% to 2%); 3. Reassure that the event was sporadic and recurrence risk is low (~1-2%)",
-        "C) 1. Paternal translocation; 2. 100%; 3. Recommend donor sperm",
-        "D) 1. Environmental toxin exposure; 2. 25%; 3. Advise chelation therapy"
-      ],
-      "correct": 1,
-      "hint": "A chance non-disjunction event with normal parental chromosomes.",
-      "explanation": "Complete trisomy 21 with normal parental karyotypes indicates a sporadic meiotic nondisjunction event. The recurrence risk is low (1% to 2%), and parents should be reassured."
-    },
-    {
-      "pts": 50,
-      "q": "An 8-year-old child with Down syndrome presents for a health maintenance visit. Physical exam shows height below the 3rd percentile, dry skin, and conductive hearing loss. School reports show language delay.\n1. What routine screening evaluations are required?\n2. What specialists should be involved?\n3. What is the goal of management?",
-      "options": [
-        "A) 1. Annual TFTs, audiology, ophthalmology, cervical spine checks, growth tracking; 2. Multidisciplinary team (Endocrinology, Audiology, Speech therapy, Special education); 3. Maximize developmental potential and quality of life",
-        "B) 1. Monthly bone marrow biopsies only; 2. Oncologist alone; 3. Complete cure of genetic defect",
-        "C) 1. Daily CT scans of head; 2. Neurosurgeon alone; 3. Surgical removal of extra chromosome",
-        "D) 1. No screening required; 2. General practitioner only; 3. Isolation from peers"
-      ],
-      "correct": 0,
-      "hint": "Routine multidisciplinary surveillance targeting thyroid, sensory, and developmental needs.",
-      "explanation": "Comprehensive health maintenance in Down syndrome includes annual thyroid tests, audiological assessments, ophthalmological exams, cervical spine surveillance, growth monitoring, and team-based therapy to optimize developmental outcomes."
-    },
-    {
-      "pts": 50,
-      "q": "An adult with Down syndrome in her late 40s is brought by her family due to progressive memory loss, spatial disorientation, personality changes, and loss of self-care skills.\n1. What neurodegenerative complication has developed?\n2. What gene on chromosome 21 is implicated?\n3. At what age does this condition commonly manifest in Down syndrome?",
-      "options": [
-        "A) 1. Vascular dementia; 2. WT1 gene; 3. 80 years",
-        "B) 1. Creutzfeldt-Jakob disease; 2. SHOX gene; 3. 20 years",
-        "C) 1. Early-onset Alzheimer's disease; 2. Amyloid Precursor Protein (APP) gene; 3. 4th to 5th decade (starting in the 40s)",
-        "D) 1. Frontotemporal dementia; 2. PAX6 gene; 3. Childhood"
-      ],
-      "correct": 2,
-      "hint": "Amyloid plaque accumulation starting early in mid-adulthood due to APP gene dosage.",
-      "explanation": "Overexpression of the Amyloid Precursor Protein (APP) gene on chromosome 21 leads to early-onset Alzheimer's disease in adults with Down syndrome, typically manifesting in their 40s (4th to 5th decade)."
-    }
-  ]
+"topic": "Down Syndrome",
+"questions": [
+{
+"q": "Who first described the clinical syndrome now known as Down syndrome in 1886?",
+"options": [
+"A) Dr. Bertil Hall",
+"B) Dr. John Langdon Down",
+"C) Dr. Robert Edwards",
+"D) Dr. Jérôme Lejeune"
+],
+"correct": 1,
+"hint": "The syndrome bears the name of the British physician who first categorized its features.",
+"explanation": "Down syndrome was named after Dr. John Langdon Down, the British physician who first formally described the syndrome in 1886."
+},
+{
+"q": "What is the general population incidence of Down syndrome per live births across all economies and races?",
+"options": [
+"A) 1 in 800 to 1,000 live births",
+"B) 1 in 100 live births",
+"C) 1 in 5,000 to 7,500 live births",
+"D) 1 in 2,000 to 2,500 live births"
+],
+"correct": 0,
+"hint": "It is the most common autosomal chromosomal disorder in newborns.",
+"explanation": "Down syndrome is the most common autosomal chromosomal disorder, occurring in approximately 1 in 800 to 1,000 live births globally."
+},
+{
+"q": "What percentage of Down syndrome cases are caused by complete trisomy 21 resulting from meiotic nondisjunction?",
+"options": [
+"A) 50%",
+"B) 75%",
+"C) 95%",
+"D) 99%"
+],
+"correct": 2,
+"hint": "The vast majority of cases stem from non-separation of the 21st chromosome pair during maternal meiosis.",
+"explanation": "Complete trisomy 21 due to meiotic nondisjunction of the 21st chromosome accounts for approximately 95% of all Down syndrome cases."
+},
+{
+"q": "What percentage of Down syndrome cases are attributable to Robertsonian translocations?",
+"options": [
+"A) 1%",
+"B) 2%",
+"C) 12%",
+"D) 4%"
+],
+"correct": 3,
+"hint": "Translocations represent a minor fraction of cases and are often inherited from a carrier parent.",
+"explanation": "Robertsonian translocations account for approximately 4% of Down syndrome cases, whereas chromosomal mosaicism accounts for about 1%."
+},
+{
+"q": "Which single palmar physical finding on the hands is characteristic of Down syndrome?",
+"options": [
+"A) Heberden's nodes",
+"B) Simian crease (single transverse palmar crease)",
+"C) Dupuytren's contracture",
+"D) Janeway lesions"
+],
+"correct": 1,
+"hint": "A single continuous flexion crease extending horizontally across the palm.",
+"explanation": "A single transverse palmar crease (historically termed a simian crease) is a classic physical feature of Down syndrome."
+},
+{
+"q": "What is the term for the characteristic wide space between the first and second toes seen in infants with Down syndrome?",
+"options": [
+"A) Sandal gap",
+"B) Clinodactyly",
+"C) Kennedy's crease",
+"D) Syndactyly"
+],
+"correct": 0,
+"hint": "It creates a visible separation on the plantar surface between the big toe and second toe.",
+"explanation": "A prominent space between the first and second toes is clinically described as a sandal gap."
+},
+{
+"q": "What deep skin crease located on the sole of the foot is described among physical findings in Down syndrome?",
+"options": [
+"A) Simian crease",
+"B) Nuchal fold",
+"C) Epicanthal crease",
+"D) Kennedy's crease"
+],
+"correct": 3,
+"hint": "A deep vertical furrow running along the plantar surface of the foot.",
+"explanation": "Kennedy's crease is a deep vertical crease observed on the sole of the foot in children with Down syndrome."
+},
+{
+"q": "Under Bertil Hall's criteria (1966), how many physical features out of 10 must be present to establish a high clinical suspicion for Down syndrome in a newborn?",
+"options": [
+"A) More than 2 features",
+"B) More than 4 features",
+"C) More than 6 features",
+"D) Exactly 10 features"
+],
+"correct": 2,
+"hint": "A majority score out of the 10 classic criteria indicates high probability.",
+"explanation": "According to Dr. Bertil Hall's criteria, the presence of more than 6 out of 10 physical features indicates a high clinical suspicion for Down syndrome."
+},
+{
+"q": "What is the gold standard, definitive diagnostic test required to confirm Down syndrome?",
+"options": [
+"A) Quadruple serum screening",
+"B) Confirmatory blood Karyotyping",
+"C) Echocardiography",
+"D) Nuchal translucency ultrasound"
+],
+"correct": 1,
+"hint": "Cytogenetic analysis that counts and visualizes all 47 chromosomes.",
+"explanation": "Confirmatory diagnosis requires chromosomal karyotyping, demonstrating 47 chromosomes with trisomy of the 21st chromosome."
+},
+{
+"q": "What is the average reported life expectancy for an individual with Down syndrome?",
+"options": [
+"A) 50 to 55 years",
+"B) 10 to 15 years",
+"C) 20 to 25 years",
+"D) 70 to 75 years"
+],
+"correct": 0,
+"hint": "Advances in medical management have extended median survival into the fifth decade.",
+"explanation": "The overall life expectancy for a person with Down syndrome is reported as 50 to 55 years."
+},
+{
+"q": "What is the reported risk of delivering a child with Down syndrome for a mother at 35 years of age?",
+"options": [
+"A) 1 in 2,300",
+"B) 1 in 1,200",
+"C) 1 in 290",
+"D) 1 in 46"
+],
+"correct": 2,
+"hint": "Incidence increases non-linearly after 30 years, reaching approximately 0.35% at age 35.",
+"explanation": "According to maternal age risk tables, the incidence of Down syndrome at 35 years of age is 1 in 290 live births."
+},
+{
+"q": "What incidence of Down syndrome corresponds to a maternal delivery age of 45 years?",
+"options": [
+"A) 1 in 880",
+"B) 1 in 290",
+"C) 1 in 100",
+"D) 1 in 46"
+],
+"correct": 3,
+"hint": "Advanced maternal age at 45 confers a risk greater than 2%.",
+"explanation": "At maternal age 45 years, the incidence of Down syndrome escalates sharply to 1 in 46 live births."
+},
+{
+"q": "Which acrocentric chromosomes are most frequently involved in Robertsonian translocations leading to Down syndrome?",
+"options": [
+"A) Chromosomes 1, 2, 3, and 5",
+"B) Chromosomes 13, 14, 15, 21, and 22",
+"C) Chromosomes 8, 9, and 18",
+"D) Chromosomes X and Y"
+],
+"correct": 1,
+"hint": "Group D and G acrocentric chromosomes where centric fusion occurs.",
+"explanation": "Robertsonian translocations causing Down syndrome most commonly involve acrocentric chromosomes 13, 14, 15, 21, and 22."
+},
+{
+"q": "How does chromosomal mosaicism (1% of Down syndrome cases) arise biologically?",
+"options": [
+"A) Mitotic nondisjunction during early post-zygotic cell divisions",
+"B) Meiotic nondisjunction during maternal oogenesis",
+"C) Reciprocal translocation between two non-homologous autosomes",
+"D) Inversion of the long arm of chromosome 21"
+],
+"correct": 0,
+"hint": "It occurs after fertilization during mitosis, producing two distinct cell populations.",
+"explanation": "Mosaicism results from mitotic nondisjunction during early post-zygotic cleavage, leading to an individual with a mixture of normal (46) and trisomic (47) cell lines."
+},
+{
+"q": "Which constellation of facial dysmorphic features is classic for Down syndrome?",
+"options": [
+"A) Micrognathia, strawberry-shaped skull, and low-set dysplastic ears",
+"B) Webbed neck, low posterior hairline, and high arched palate",
+"C) Upward slanting palpebral fissures, epicanthal folds, flat nasal bridge with hypertelorism, and protruding tongue",
+"D) Long face, large prominent ears, and macro-orchidism"
+],
+"correct": 2,
+"hint": "Features involve the eyes, nose, and oral cavity.",
+"explanation": "Characteristic cranial and facial features of Down syndrome include upward slanting palpebral fissures, epicanthal folds, flat nasal bridge, hypertelorism, flat occiput, and a protruding tongue."
+},
+{
+"q": "What digit abnormality of the fifth finger is typically seen on physical examination of Down syndrome hands?",
+"options": [
+"A) Polydactyly",
+"B) Syndactyly",
+"C) Arachnodactyly",
+"D) Short 5th digit with clinodactyly"
+],
+"correct": 3,
+"hint": "An abbreviated finger displaying inward radial curvature toward the fourth digit.",
+"explanation": "Down syndrome hand dysmorphism includes short broad hands, hypoplasia of the 5th finger, and clinodactyly (inward curving of the fifth digit)."
+},
+{
+"q": "Which set of 10 physical features comprises Hall's criteria (1966) for Down syndrome screening in newborns?",
+"options": [
+"A) Poor Moro reflex, hypotonia, flat facial profile, upward slanting palpebral fissures, simple small round ears, redundant loose neck skin, single palmar crease, hyperextensible large joints, abnormal pelvis radiograph, and hypoplasia of 5th finger",
+"B) Microcephaly, rocker-bottom feet, clenched hands with overlapping digits, short sternum, low-set ears, cleft lip, omphalocele, VSD, hypoplastic nails, and renal agenesis",
+"C) Webbed neck, shield chest, cubitus valgus, short 4th metacarpal, lymphedema, coarctation of aorta, streak ovaries, high palate, low hairline, and nevi",
+"D) Tall stature, gynecomastia, small firm testes, sparse facial hair, long legs, eunuchoid proportions, high FSH, high LH, low testosterone, and azoospermia"
+],
+"correct": 0,
+"hint": "Look for neuromuscular tone, craniofacial, digital, and pelvic signs.",
+"explanation": "Hall's criteria includes: poor Moro reflex, hypotonia, flat facial profile, upward slanting palpebral fissures, simple small ears, redundant neck skin, single palmar crease, hyperextensible large joints, abnormal pelvis radiograph, and hypoplasia of the 5th finger."
+},
+{
+"q": "What gastrointestinal anomaly occurs in approximately 12% of infants with Down syndrome, presenting in the neonatal period with bilious vomiting?",
+"options": [
+"A) Meckel's diverticulum",
+"B) Duodenal atresia",
+"C) Pyloric stenosis",
+"D) Intussusception"
+],
+"correct": 1,
+"hint": "Congenital occlusion of the second part of the duodenum causing early upper GI obstruction.",
+"explanation": "Duodenal atresia occurs in 12% of infants with Down syndrome and presents with neonatal bilious vomiting and a 'double bubble' sign on abdominal radiography."
+},
+{
+"q": "What structural gastrointestinal disorder causes severe constipation in children with Down syndrome due to aganglionosis of the distal colon?",
+"options": [
+"A) Annular pancreas",
+"B) Celiac disease",
+"C) Biliary atresia",
+"D) Hirschsprung disease"
+],
+"correct": 3,
+"hint": "Failure of neural crest cells to migrate to the myenteric plexus of the rectum and distal colon.",
+"explanation": "Hirschsprung disease (congenital aganglionic megacolon) is significantly associated with Down syndrome, presenting as neonatal failure to pass meconium or severe constipation."
+},
+{
+"q": "Which musculoskeletal abnormality involving the upper cervical spine poses a risk of spinal cord compression in Down syndrome?",
+"options": [
+"A) Spondylolisthesis at L5-S1",
+"B) Scoliosis of the thoracic spine",
+"C) Instability / subluxation of the atlantoaxial joint (C1 & C2)",
+"D) Klippel-Feil syndrome"
+],
+"correct": 2,
+"hint": "Ligamentous laxity between the first and second cervical vertebrae.",
+"explanation": "Ligamentous laxity in Down syndrome predisposes patients to atlantoaxial subluxation (instability between C1 and C2), which can cause spinal cord compression."
+},
+{
+"q": "What represents the single primary cause of infant mortality in children born with Down syndrome?",
+"options": [
+"A) Congenital cardiac anomalies (e.g., AVSD / endocardial cushion defects)",
+"B) Duodenal atresia",
+"C) Acute leukemia",
+"D) Severe upper respiratory tract infections"
+],
+"correct": 0,
+"hint": "Structural heart malformations account for the highest infant mortality.",
+"explanation": "Congenital cardiac anomalies (particularly AVSD/endocardial cushion defects, VSD, and ASD) are the major cause of mortality in Down syndrome infants."
+},
+{
+"q": "What proportion of Down syndrome infants born with congenital heart defects die during infancy if the anomalies are unmanaged?",
+"options": [
+"A) 10%",
+"B) 50%",
+"C) 80%",
+"D) 100%"
+],
+"correct": 1,
+"hint": "Half of affected infants succumb during the first year of life without cardiac intervention.",
+"explanation": "Approximately 50% of Down syndrome infants born with cardiac anomalies succumb during infancy if the cardiac defects are unmanaged."
+},
+{
+"q": "What specific hematological malignancy or pre-malignant disorder is uniquely increased in neonates and young infants with Down syndrome?",
+"options": [
+"A) Acute Promyelocytic Leukemia (APL)",
+"B) Chronic Myelogenous Leukemia (CML)",
+"C) Transient Myeloproliferative Disorder (TMD) / Acute Megakaryoblastic Leukemia (AMKL)",
+"D) Adult T-cell Leukemia"
+],
+"correct": 2,
+"hint": "A blast proliferation involving megakaryocytic progenitor cells in young children.",
+"explanation": "Down syndrome children have an increased risk of leukemias, including Transient Myeloproliferative Disorder (TMD) in neonates and Acute Megakaryoblastic Leukemia (AML-M7) as well as ALL."
+},
+{
+"q": "What endocrine dysfunction is highly prevalent in Down syndrome, requiring routine clinical screening with thyroid function tests (TFTs)?",
+"options": [
+"A) Cushing's syndrome",
+"B) Type 1 Diabetes Mellitus",
+"C) Primary Adrenal Insufficiency",
+"D) Hypothyroidism"
+],
+"correct": 3,
+"hint": "Decreased production of thyroid hormones causing sluggishness, weight gain, and constipation.",
+"explanation": "Hypothyroidism is a common systemic endocrine complication in Down syndrome, requiring baseline and periodic TFT screening."
+},
+{
+"q": "What early neurodegenerative complication typically develops in adults with Down syndrome starting as early as their 4th decade of life?",
+"options": [
+"A) Early-onset Alzheimer's disease",
+"B) Amyotrophic Lateral Sclerosis (ALS)",
+"C) Parkinson's disease",
+"D) Huntington's disease"
+],
+"correct": 0,
+"hint": "Triplication of the APP gene on chromosome 21 leads to progressive cognitive decline in early mid-life.",
+"explanation": "Due to gene dosage effects of the Amyloid Precursor Protein (APP) gene on chromosome 21, adults with Down syndrome frequently develop early-onset Alzheimer's disease by their 40s."
+},
+{
+"q": "What characteristic radiological finding is demonstrated on erect abdominal X-ray in a newborn with Down syndrome and duodenal atresia?",
+"options": [
+"A) 'Football sign'",
+"B) 'Rigler's sign'",
+"C) 'Double bubble' sign",
+"D) 'Thumbprinting sign'"
+],
+"correct": 2,
+"hint": "Air-filled distension of the stomach and bulbous proximal duodenum.",
+"explanation": "Erect abdominal radiography in duodenal atresia shows gas filling the stomach and proximal duodenum with an absence of distal intestinal gas, known as the 'double bubble' sign."
+},
+{
+"q": "What ultrasonographic measurement performed at the 12th week of gestation serves as an early soft marker for Down syndrome?",
+"options": [
+"A) Oligohydramnios",
+"B) Increased nuchal fold thickness / nuchal translucency",
+"C) Absent renal bladders",
+"D) Femoral bowing"
+],
+"correct": 1,
+"hint": "Fluid collection behind the fetal neck measured in the late first trimester.",
+"explanation": "An increased nuchal fold thickness (nuchal translucency) on 12th-week fetal ultrasound is an established early screening marker for Down syndrome."
+},
+{
+"q": "Which four serum markers comprise the 2nd-trimester Quadruple Screen for Down syndrome?",
+"options": [
+"A) Serum ferritin, TSH, glucose, and bilirubin",
+"B) PAPP-A, Beta-hCG, Estriol, and Progesterone",
+"C) Uric acid, Calcium, LDH, and Potassium",
+"D) Free Beta-hCG, Unconjugated Estriol, Inhibin-A, and Alpha-Fetoprotein (AFP)"
+],
+"correct": 3,
+"hint": "Evaluates hCG, estriol, inhibin-A, and AFP to achieve an 80% detection rate.",
+"explanation": "The early 2nd-trimester Quadruple screen measures free Beta-hCG, unconjugated estriol, inhibin-A, and alpha-fetoprotein (AFP), achieving approximately 80% sensitivity."
+},
+{
+"q": "What is the reported accuracy of Cell-Free Fetal DNA testing (NIPT) in maternal blood for screening Down syndrome?",
+"options": [
+"A) 98%",
+"B) 50%",
+"C) 70%",
+"D) 100%"
+],
+"correct": 0,
+"hint": "Minimally invasive prenatal test with nearly 100% sensitivity.",
+"explanation": "Non-invasive prenatal testing (NIPT) analyzing cell-free fetal DNA in maternal blood provides approximately 98% accuracy for detecting Down syndrome."
+},
+{
+"q": "What audiological complication is frequently seen in children with Down syndrome due to Eustachian tube dysfunction and midfacial hypoplasia?",
+"options": [
+"A) Otosclerosis",
+"B) Acoustic neuroma",
+"C) Conductive hearing loss secondary to otitis media",
+"D) Pure sensorineural presbycusis"
+],
+"correct": 2,
+"hint": "Recurrent middle ear effusions impair sound conduction.",
+"explanation": "Recurrent upper respiratory tract infections and anatomic Eustachian tube dysfunction lead to chronic otitis media with effusion, causing conductive hearing loss."
+},
+{
+"q": "What percentage of individuals with Down syndrome experience behavioral or psychiatric disorders, such as aggression or autistic features?",
+"options": [
+"A) 1% to 2%",
+"B) 5% to 10%",
+"C) 10% to 15%",
+"D) 20% to 40%"
+],
+"correct": 3,
+"hint": "Up to two-fifths of patients exhibit behavioral challenges requiring therapy.",
+"explanation": "Behavioral disorders, aggression, and autistic features occur in approximately 20% to 40% of individuals with Down syndrome."
+},
+{
+"q": "What screening precaution is recommended before a child with Down syndrome participates in high-impact contact sports or gymnastics?",
+"options": [
+"A) Exercise stress testing",
+"B) Cervical spine imaging to rule out atlantoaxial subluxation",
+"C) Lumbar puncture",
+"D) DEXA scan"
+],
+"correct": 1,
+"hint": "Radiological evaluation of the C1-C2 joint space to prevent spinal cord compression.",
+"explanation": "Cervical spine radiography is recommended to screen for atlantoaxial joint instability before participation in contact sports to prevent traumatic cervical cord injury."
+},
+{
+"q": "In a family where both parents have normal karyotypes and have had one child with complete trisomy 21 due to meiotic nondisjunction, what is the recurrence risk for Down syndrome in a subsequent pregnancy?",
+"options": [
+"A) 1% to 2%",
+"B) 15%",
+"C) 50%",
+"D) 100%"
+],
+"correct": 0,
+"hint": "Recurrence risk following a sporadic nondisjunction event remains low.",
+"explanation": "When parental karyotypes are normal, the occurrence was a sporadic nondisjunction event, conferring a low recurrence risk of approximately 1% to 2% in subsequent pregnancies."
+},
+{
+"q": "What is the recurrence risk for Down syndrome in subsequent pregnancies if the MOTHER is a balanced carrier of a Robertsonian translocation t(14;21)?",
+"options": [
+"A) 1% to 2%",
+"B) 3% to 5%",
+"C) 5% to 15%",
+"D) 100%"
+],
+"correct": 2,
+"hint": "Transmission by carrier mothers carries a moderately elevated risk compared to carrier fathers.",
+"explanation": "In Robertsonian translocations such as t(14;21), the recurrence risk is 5% to 15% when the translocation is transmitted specifically by a carrier mother."
+},
+{
+"q": "What is the recurrence risk for Down syndrome in future pregnancies if a parent carries a homologous 21;21 translocation?",
+"options": [
+"A) 1% to 2%",
+"B) 25%",
+"C) 50%",
+"D) 100%"
+],
+"correct": 3,
+"hint": "Every gamete produced by a 21;21 translocation carrier will either contain two copies of chromosome 21 or none.",
+"explanation": "If a parent carries a 21;21 translocation, 100% of viable pregnancies will result in Down syndrome (as gametes contain either two copies of 21 or none)."
+},
+{
+"q": "What is the recurrence risk of Down syndrome in subsequent pregnancies for parents of a child diagnosed with mosaic Down syndrome?",
+"options": [
+"A) 0%",
+"B) 1% to 2%",
+"C) 25%",
+"D) 50%"
+],
+"correct": 1,
+"hint": "Post-zygotic mitotic errors carry a low recurrence baseline.",
+"explanation": "In mosaic Down syndrome (resulting from post-zygotic mitotic errors, typically in younger parents), the recurrence risk remains low at 1% to 2%."
+},
+{
+"q": "What initial surgical management is indicated for a neonate with Down syndrome who presents with persistent bilious vomiting and a 'double bubble' sign on abdominal X-ray?",
+"options": [
+"A) Surgical repair / duodenoduodenostomy for duodenal atresia",
+"B) Immediate Kasai procedure",
+"C) Pyloromyotomy",
+"D) Splenectomy"
+],
+"correct": 0,
+"hint": "Operative bypass of the obstructed duodenal segment.",
+"explanation": "Surgical repair (such as duodenoduodenostomy) is required to relieve the congenital upper intestinal obstruction in duodenal atresia."
+},
+{
+"q": "What is the primary treatment for a 5-year-old child with Down syndrome who is diagnosed with hypothyroidism on routine screening?",
+"options": [
+"A) Antithyroid therapy with Methimazole",
+"B) High-dose oral corticosteroids",
+"C) Thyroxine (L-thyroxine) supplementation",
+"D) Subtotal thyroidectomy"
+],
+"correct": 2,
+"hint": "Hormone replacement therapy to restore normal metabolic rate.",
+"explanation": "Hypothyroidism in Down syndrome is treated with L-thyroxine supplementation to prevent cognitive decline and growth retardation."
+},
+{
+"q": "Which supportive services should be integrated into the multidisciplinary care plan for a child with Down syndrome?",
+"options": [
+"A) Institutionalization at birth",
+"B) Monotherapy with growth hormone",
+"C) Complete restriction from physical activity",
+"D) Special schooling/arts, neurodevelopmental therapy, speech & language pathology, audiology, ophthalmology, and behavioral therapy"
+],
+"correct": 3,
+"hint": "Holistic developmental care involving multiple allied health specialties.",
+"explanation": "Optimal management requires multidisciplinary support including special schooling, neurodevelopmental therapy, speech and language therapy, audiological care, ophthalmology, and behavioral therapy."
+},
+{
+"q": "What diagnostic procedure should be offered for definitive karyotyping if antenatal Quadruple screening or NIPT indicates a high risk for Down syndrome?",
+"options": [
+"A) Immediate emergency cesarean section",
+"B) Amniocentesis or Chorionic Villus Sampling (CVS)",
+"C) Maternal liver biopsy",
+"D) Repeat maternal blood typing"
+],
+"correct": 1,
+"hint": "Invasive sampling of fetal amniotic fluid or placental villi for cytogenetic analysis.",
+"explanation": "High-risk antenatal screening results warrant invasive confirmatory diagnostic testing via Chorionic Villus Sampling (CVS) or amniocentesis for fetal karyotyping."
+},
+{
+"q": "A 40-year-old mother delivers a term infant with hypotonia, a flat facial profile, upward slanting palpebral fissures, a single transverse palmar crease, epicanthal folds, and a sandal gap between the 1st and 2nd toes.\n1. What is the clinical diagnosis?\n2. What test confirms it?\n3. What is the underlying genetic mechanism in 95% of cases?",
+"options": [
+"A) 1. Down syndrome; 2. Confirmatory blood Karyotyping; 3. Maternal meiotic nondisjunction of chromosome 21",
+"B) 1. Edwards syndrome; 2. Urine VMA assay; 3. Paternal mitotic error",
+"C) 1. Turner syndrome; 2. Chest X-ray; 3. SHOX gene deletion",
+"D) 1. Klinefelter syndrome; 2. Testosterone level; 3. Robertsonian translocation"
+],
+"correct": 0,
+"hint": "Classic trisomy 21 presentation linked to advanced maternal age.",
+"explanation": "The clinical findings describe Down syndrome. Confirmatory diagnosis requires peripheral blood karyotyping (47,XX,+21 or 47,XY,+21). Meiotic nondisjunction during maternal meiosis accounts for 95% of cases."
+},
+{
+"q": "A 4-month-old infant with confirmed Down syndrome presents with poor feeding, diaphoresis during feeds, poor weight gain, and tachypnea. Exam shows an active precordium and a loud holosystolic murmur at the lower left sternal border.\n1. What major cardiac defect is most strongly associated?\n2. What proportion of affected infants die in infancy if untreated?\n3. What test is required immediately?",
+"options": [
+"A) 1. Coarctation of aorta; 2. 10%; 3. Chest CT",
+"B) 1. Tetralogy of Fallot; 2. 25%; 3. ECG alone",
+"C) 1. Endocardial cushion defect (AVSD / VSD); 2. 50%; 3. Echocardiography",
+"D) 1. Bicuspid aortic valve; 2. 90%; 3. Cardiac catheterization"
+],
+"correct": 2,
+"hint": "An AV canal defect requiring echocardiogram evaluation.",
+"explanation": "Down syndrome is strongly associated with endocardial cushion defects (AVSD, VSD, ASD). Without management, 50% of affected infants succumb in infancy. Echocardiography provides immediate diagnosis."
+},
+{
+"q": "A newborn with Down syndrome develops persistent bilious vomiting and abdominal distension within 12 hours of birth. Erect abdominal X-ray shows gas in the stomach and proximal duodenum with no distal intestinal gas ('double bubble' sign).\n1. What gastrointestinal malformation is present?\n2. What percentage of Down syndrome cases have this anomaly?\n3. What is the required management?",
+"options": [
+"A) 1. Hirschsprung disease; 2. 1%; 3. High-fiber diet",
+"B) 1. Pyloric stenosis; 2. 50%; 3. Medical hydration alone",
+"C) 1. Annular pancreas; 2. 30%; 3. Oral enzyme replacement",
+"D) 1. Duodenal atresia; 2. 12%; 3. Surgical repair (duodenoduodenostomy)"
+],
+"correct": 3,
+"hint": "Upper congenital gut obstruction presenting with bilious emesis.",
+"explanation": "Bilious vomiting with a double-bubble sign indicates duodenal atresia, present in 12% of Down syndrome infants, requiring surgical repair (duodenoduodenostomy)."
+},
+{
+"q": "A 3-year-old child with Down syndrome presents with progressive constipation, weight gain, cold intolerance, dry skin, and sluggish physical reflexes.\n1. What endocrine complication has developed?\n2. What laboratory test confirms it?\n3. What is the appropriate treatment?",
+"options": [
+"A) 1. Cushing's syndrome; 2. Serum cortisol; 3. Adrenalectomy",
+"B) 1. Hypothyroidism; 2. Thyroid Function Tests (elevated TSH, low Free T4); 3. Oral L-thyroxine supplementation",
+"C) 1. Type 1 Diabetes; 2. Fasting glucose; 3. Insulin infusion",
+"D) 1. Hypoparathyroidism; 2. Serum calcium; 3. Vitamin D alone"
+],
+"correct": 1,
+"hint": "Underactive thyroid gland requiring daily hormone replacement.",
+"explanation": "Constipation, weight gain, cold intolerance, and sluggishness indicate hypothyroidism. Diagnosis is confirmed by elevated TSH and low Free T4, treated with oral L-thyroxine."
+},
+{
+"q": "A 2-year-old boy with Down syndrome presents with pallor, easy bruising, petechiae, fever, and fatigue. Blood tests reveal severe anemia, thrombocytopenia, and marked leukocytosis with circulating blast cells.\n1. What malignancy must be evaluated?\n2. What test is indicated next?\n3. What unique transient hematological disorder occurs in neonates with Down syndrome?",
+"options": [
+"A) 1. Acute Leukemia (ALL / AML / AMKL); 2. Bone marrow aspirate and biopsy; 3. Transient Myeloproliferative Disorder (TMD)",
+"B) 1. Hodgkin Lymphoma; 2. Lymph node biopsy; 3. Polycythemia vera",
+"C) 1. Multiple Myeloma; 2. Serum protein electrophoresis; 3. Aplastic anemia",
+"D) 1. Chronic Lymphocytic Leukemia; 2. Flow cytometry; 3. Thalassemia major"
+],
+"correct": 0,
+"hint": "Marrow replacement by leukemic blasts in a child with trisomy 21.",
+"explanation": "Down syndrome carries a heightened risk of acute leukemias (ALL, AML, megakaryoblastic leukemia) and neonatal Transient Myeloproliferative Disorder (TMD). Evaluation requires bone marrow aspirate and biopsy."
+},
+{
+"q": "A 6-year-old child with Down syndrome complains of neck pain, gait instability, torticollis, and hyperreflexia in the lower extremities after playing on a trampoline.\n1. What anatomical complication must be urgently suspected?\n2. What imaging study is indicated?\n3. What is the primary risk associated with this condition?",
+"options": [
+"A) 1. Lumbar disc herniation; 2. Lumbar X-ray; 3. Cauda equina syndrome",
+"B) 1. Scoliosis; 2. Whole spine radiograph; 3. Restrictive lung disease",
+"C) 1. Atlantoaxial joint instability / subluxation (C1-C2); 2. Cervical spine X-ray / CT; 3. Severe spinal cord compression and injury",
+"D) 1. Spondylolysis; 2. Pelvic radiograph; 3. Hip dislocation"
+],
+"correct": 2,
+"hint": "C1-C2 subluxation causing upper motor neuron signs.",
+"explanation": "Ligamentous laxity in Down syndrome predisposes to atlantoaxial joint instability (C1-C2 subluxation), risking cervical spinal cord compression. Immediate cervical spine imaging is required."
+},
+{
+"q": "A newborn is diagnosed with Down syndrome. Karyotyping shows a Robertsonian translocation t(14;21). Parental testing reveals the mother is a balanced translocation carrier 45,XX,t(14;21), while the father has a normal 46,XY karyotype.\n1. What is the recurrence risk in their next pregnancy?\n2. How would the risk differ if the father were the carrier?\n3. What clinical service should be provided?",
+"options": [
+"A) 1. 100%; 2. Risk would be 0%; 3. Reassurance without counseling",
+"B) 1. 1% to 2%; 2. Risk would be 50%; 3. Immediate IVF",
+"C) 1. 50%; 2. Risk would be 100%; 3. Adoption referral",
+"D) 1. 5% to 15%; 2. Risk is lower when transmitted by fathers (~2-5%); 3. Comprehensive genetic counseling and prenatal diagnostic options"
+],
+"correct": 3,
+"hint": "Maternal translocation carriage confers a 5-15% recurrence risk.",
+"explanation": "Carrier mothers of t(14;21) translocations face a 5% to 15% recurrence risk in future pregnancies (higher than carrier fathers). Comprehensive genetic counseling and prenatal diagnostic options must be provided."
+},
+{
+"q": "A couple whose child has Down syndrome undergo genetic testing. Karyotyping of the child reveals complete trisomy 21 (47,XX,+21). Karyotyping of both parents shows normal 46,XX and 46,XY complements.\n1. What was the biological origin of the extra chromosome?\n2. What is the recurrence risk in a subsequent pregnancy?\n3. How should the clinician counsel the parents?",
+"options": [
+"A) 1. Post-zygotic mitotic error; 2. 50%; 3. Advise against future pregnancies",
+"B) 1. Sporadic maternal meiotic nondisjunction; 2. Low (1% to 2%); 3. Reassure that the event was sporadic and recurrence risk is low (~1-2%)",
+"C) 1. Paternal translocation; 2. 100%; 3. Recommend donor sperm",
+"D) 1. Environmental toxin exposure; 2. 25%; 3. Advise chelation therapy"
+],
+"correct": 1,
+"hint": "A chance non-disjunction event with normal parental chromosomes.",
+"explanation": "Complete trisomy 21 with normal parental karyotypes indicates a sporadic meiotic nondisjunction event. The recurrence risk is low (1% to 2%), and parents should be reassured."
+},
+{
+"q": "An 8-year-old child with Down syndrome presents for a health maintenance visit. Physical exam shows height below the 3rd percentile, dry skin, and conductive hearing loss. School reports show language delay.\n1. What routine screening evaluations are required?\n2. What specialists should be involved?\n3. What is the goal of management?",
+"options": [
+"A) 1. Annual TFTs, audiology, ophthalmology, cervical spine checks, growth tracking; 2. Multidisciplinary team (Endocrinology, Audiology, Speech therapy, Special education); 3. Maximize developmental potential and quality of life",
+"B) 1. Monthly bone marrow biopsies only; 2. Oncologist alone; 3. Complete cure of genetic defect",
+"C) 1. Daily CT scans of head; 2. Neurosurgeon alone; 3. Surgical removal of extra chromosome",
+"D) 1. No screening required; 2. General practitioner only; 3. Isolation from peers"
+],
+"correct": 0,
+"hint": "Routine multidisciplinary surveillance targeting thyroid, sensory, and developmental needs.",
+"explanation": "Comprehensive health maintenance in Down syndrome includes annual thyroid tests, audiological assessments, ophthalmological exams, cervical spine surveillance, growth monitoring, and team-based therapy to optimize developmental outcomes."
+},
+{
+"q": "An adult with Down syndrome in her late 40s is brought by her family due to progressive memory loss, spatial disorientation, personality changes, and loss of self-care skills.\n1. What neurodegenerative complication has developed?\n2. What gene on chromosome 21 is implicated?\n3. At what age does this condition commonly manifest in Down syndrome?",
+"options": [
+"A) 1. Vascular dementia; 2. WT1 gene; 3. 80 years",
+"B) 1. Creutzfeldt-Jakob disease; 2. SHOX gene; 3. 20 years",
+"C) 1. Early-onset Alzheimer's disease; 2. Amyloid Precursor Protein (APP) gene; 3. 4th to 5th decade (starting in the 40s)",
+"D) 1. Frontotemporal dementia; 2. PAX6 gene; 3. Childhood"
+],
+"correct": 2,
+"hint": "Amyloid plaque accumulation starting early in mid-adulthood due to APP gene dosage.",
+"explanation": "Overexpression of the Amyloid Precursor Protein (APP) gene on chromosome 21 leads to early-onset Alzheimer's disease in adults with Down syndrome, typically manifesting in their 40s (4th to 5th decade)."
 }
+]
+}
+]
