@@ -318,7 +318,6 @@
       { id: "orthopedic", label: "Orthopedic" }
     ];
 
-    const MD3_IDS = new Set(MD3_DEFAULT_SUBJECTS.map((s) => s.id));
     const MD4_IDS = new Set(MD4_DEFAULT_SUBJECTS.map((s) => s.id));
 
     let SUBJECTS = [
@@ -343,6 +342,74 @@
       MD4: {},
       MD5: {}
     };
+
+    function createSessionToken() {
+      return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 9)}`;
+    }
+
+    function hashSeed(str) {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return h >>> 0;
+    }
+
+    function seededRandom(seed) {
+      let state = seed || 1;
+      return function () {
+        state = (state + 0x6d2b79f5) | 0;
+        let t = Math.imul(state ^ (state >>> 15), 1 | state);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    // Shuffles option text across A-D slots deterministically from syncKey while keeping A, B, C, D in alphabetical order
+    function getShuffledQuestion(question, syncKey) {
+      if (!question || !Array.isArray(question.options) || question.options.length === 0) {
+        return question;
+      }
+      const rand = seededRandom(hashSeed(String(syncKey || question.q || "")));
+      const indexed = question.options.map((text, originalIndex) => ({
+        text,
+        isCorrect: originalIndex === question.correct
+      }));
+
+      for (let i = indexed.length - 1; i > 0; i--) {
+        const j = Math.floor(rand() * (i + 1));
+        [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+      }
+
+      const labels = ["A", "B", "C", "D"];
+      const options = indexed.map((entry, idx) => {
+        const stripped = String(entry.text).replace(/^[A-D]\)\s*/, "");
+        return `${labels[idx]}) ${stripped}`;
+      });
+
+      const correct = indexed.findIndex((entry) => entry.isCorrect);
+
+      return {
+        ...question,
+        options,
+        correct: correct >= 0 ? correct : question.correct
+      };
+    }
+
+    function getBoardQuestionForLock(rawQuestion, lock) {
+      if (!rawQuestion || !lock) return rawQuestion;
+      const sessionToken = state.sessionId || "default-session";
+      const syncKey = `${sessionToken}:${state.selectedSubject}:${lock.rIdx}:${lock.cIdx}:${rawQuestion.q}`;
+      return getShuffledQuestion(rawQuestion, syncKey);
+    }
+
+    function getRevisionQuestionForDisplay(rawQuestion, questionIndex) {
+      if (!rawQuestion) return rawQuestion;
+      const revToken = revState.sessionId || "rev-session";
+      const syncKey = `${revToken}:${revState.year}:${revState.subjectId}:${revState.topicIndex}:${questionIndex}:${rawQuestion.q}`;
+      return getShuffledQuestion(rawQuestion, syncKey);
+    }
 
     function cleanTopicLabel(rawTitle, fallbackIndex = 0) {
       const base = String(rawTitle || "").trim();
@@ -428,7 +495,8 @@
       roomCode: "",
       gameOver: false,
       activeLock: null,
-      lastAdvancedLockId: null
+      lastAdvancedLockId: null,
+      sessionId: createSessionToken()
     };
 
     let mySeat = 1;
@@ -447,7 +515,8 @@
       questions: [],
       currentIndex: 0,
       answers: {},
-      hintOpen: false
+      hintOpen: false,
+      sessionId: createSessionToken()
     };
 
     try {
@@ -857,9 +926,10 @@
       const topics = getTopicsForSubject(state.selectedSubject);
       const { rIdx, cIdx, player, hintShown, selectedOption, answerSubmitted, chosenOption, openedAt } = state.activeLock;
       const topic = topics[rIdx];
-      const item = topic?.questions?.[cIdx];
-      if (!topic || !item) return;
+      const rawItem = topic?.questions?.[cIdx];
+      if (!topic || !rawItem) return;
 
+      const item = getBoardQuestionForLock(rawItem, state.activeLock);
       const pts = getQuestionPoints(item, cIdx);
       const canControl = isActivePlayerOnThisDevice();
       const turnPlayer = getPlayerByIndex(player);
@@ -1149,9 +1219,10 @@
       if (typeof chosen !== "number") return;
 
       const topics = getTopicsForSubject(state.selectedSubject);
-      const item = topics[state.activeLock.rIdx]?.questions?.[state.activeLock.cIdx];
-      if (!item) return;
+      const rawItem = topics[state.activeLock.rIdx]?.questions?.[state.activeLock.cIdx];
+      if (!rawItem) return;
 
+      const item = getBoardQuestionForLock(rawItem, state.activeLock);
       const pts = getQuestionPoints(item, state.activeLock.cIdx);
       stopTimer();
       state.activeLock.answerSubmitted = true;
@@ -1253,12 +1324,14 @@
         const qs = revState.questions || [];
         const total = Math.max(1, qs.length);
         const idx = Math.min(Math.max(0, revState.currentIndex), qs.length - 1);
-        const item = qs[idx];
+        const rawItem = qs[idx];
+        const item = getRevisionQuestionForDisplay(rawItem, idx);
 
         let rightCount = 0;
         let wrongCount = 0;
         Object.entries(revState.answers).forEach(([qIdxStr, chosenIdx]) => {
-          const qObj = qs[Number(qIdxStr)];
+          const qIdxNum = Number(qIdxStr);
+          const qObj = getRevisionQuestionForDisplay(qs[qIdxNum], qIdxNum);
           if (qObj && typeof chosenIdx === "number") {
             if (chosenIdx === qObj.correct) rightCount += 1;
             else wrongCount += 1;
@@ -1347,6 +1420,10 @@
         state.players = makePlayers(incomingCount, incoming.players);
       }
 
+      if (typeof incoming.sessionId === "string" && incoming.sessionId.length > 0) {
+        state.sessionId = incoming.sessionId;
+      }
+
       state.currentTurn = Number(incoming.currentTurn) || 1;
       state.roundPlays = Number(incoming.roundPlays) || 0;
       state.completedTurns = Number(incoming.completedTurns) || 0;
@@ -1386,6 +1463,7 @@
         gameOver: state.gameOver,
         lastAdvancedLockId: state.lastAdvancedLockId,
         activeLock: state.activeLock ? { ...state.activeLock } : null,
+        sessionId: state.sessionId,
         updatedAt: Date.now()
       };
     }
@@ -1466,6 +1544,7 @@
       state.allowOthersToAdd = false;
       state.currentTurn = 1;
       state.roundPlays = 0;
+      state.sessionId = createSessionToken();
       mySeat = 1;
       if (!state.roomCode || state.roomCode.length !== 4) {
         state.roomCode = random4DigitCode();
@@ -1486,6 +1565,7 @@
       state.used = {};
       state.gameOver = false;
       state.activeLock = null;
+      state.sessionId = createSessionToken();
       if (!keepRoom) {
         state.roomCode = "";
       }
@@ -1510,6 +1590,7 @@
       state.mode = "1p";
       state.currentTurn = 1;
       state.roundPlays = 0;
+      state.sessionId = createSessionToken();
       mySeat = 1;
       setDrawerOpen(false);
       updateUI();
@@ -1581,6 +1662,7 @@
       state.currentTurn = 1;
       state.lastAdvancedLockId = null;
       state.activeLock = null;
+      state.sessionId = createSessionToken();
       els.subjectConfirmModal.classList.remove("open");
       updateUI();
       syncOut();
@@ -1642,6 +1724,7 @@
       mySeat = 1;
       state.currentTurn = 1;
       state.roundPlays = 0;
+      state.sessionId = createSessionToken();
       state.roomCode = random4DigitCode();
       subscribeToRoom(state.roomCode, false);
       syncOut();
@@ -1722,6 +1805,7 @@
       revState.currentIndex = 0;
       revState.answers = {};
       revState.hintOpen = false;
+      revState.sessionId = createSessionToken();
       revState.step = "quiz";
       renderRevisionView();
     });
@@ -1794,10 +1878,9 @@
                 YEAR_SUBJECT_MAP.MD4 = explicitMd4.length > 0 ? explicitMd4 : [...MD4_DEFAULT_SUBJECTS];
                 YEAR_SUBJECT_MAP.MD5 = explicitMd5.length > 0 ? explicitMd5 : [...MD5_DEFAULT_SUBJECTS];
               } else {
-                const md3Fallback = valid.filter((item) => MD3_IDS.has(item.id));
                 const md4Fallback = valid.filter((item) => MD4_IDS.has(item.id));
                 const md5Fallback = valid.filter((item) => !MD4_IDS.has(item.id));
-                YEAR_SUBJECT_MAP.MD3 = md3Fallback.length > 0 ? md3Fallback : [...MD3_DEFAULT_SUBJECTS];
+                YEAR_SUBJECT_MAP.MD3 = [...MD3_DEFAULT_SUBJECTS];
                 YEAR_SUBJECT_MAP.MD4 = md4Fallback.length > 0 ? md4Fallback : [...MD4_DEFAULT_SUBJECTS];
                 YEAR_SUBJECT_MAP.MD5 = md5Fallback.length > 0 ? md5Fallback : [...MD5_DEFAULT_SUBJECTS];
               }
