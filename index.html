@@ -81,7 +81,28 @@
       <div class="drawer-stack">
         <button id="menuEndNowBtn" type="button" class="drawer-btn">Finish &amp; Show Winner</button>
         <button id="menuResetBtn" type="button" class="drawer-btn">Reset Board</button>
-        <button id="menuQuitBtn" type="button" class="drawer-btn danger-btn">Quit to Start</button>
+        <div
+          class="drawer-bottom-split"
+          style="display: grid; grid-template-columns: 1fr 2fr; gap: 8px; align-items: stretch;"
+        >
+          <button
+            id="menuQuitBtn"
+            type="button"
+            class="drawer-btn danger-btn drawer-quit-btn"
+            style="background: rgba(239, 68, 68, 0.18); border-color: rgba(239, 68, 68, 0.6); color: #fca5a5; text-align: center;"
+          >
+            Quit
+          </button>
+          <a
+            href="https://sites.google.com/view/six7-hub/directory-page-1"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="drawer-btn drawer-notes-link"
+            style="display: flex; align-items: center; justify-content: center; background: rgba(34, 197, 94, 0.22); border: 1px solid rgba(74, 222, 128, 0.6); color: #bbf7d0; border-radius: 10px; padding: 10px 12px; font-weight: 700; text-decoration: none; text-align: center;"
+          >
+            Notes &amp; Reference
+          </a>
+        </div>
       </div>
     </div>
   </nav>
