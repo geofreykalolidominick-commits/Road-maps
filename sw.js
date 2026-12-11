@@ -1,4 +1,4 @@
-const CACHE_NAME = "sixseven-game-v6";
+const CACHE_NAME = "sixseven-game-v7";
 const CORE_ASSETS = [
   "./",
   "./index.html",
