@@ -1,0 +1,51 @@
+/* Isolated Glassmorphism Theme — Active only in Premium / Trial / Admin Mode */
+body.premium-glass-active {
+  background:
+    radial-gradient(circle at 12% 15%, rgba(56, 189, 248, 0.22), transparent 42%),
+    radial-gradient(circle at 88% 20%, rgba(168, 85, 247, 0.22), transparent 45%),
+    radial-gradient(circle at 50% 95%, rgba(14, 165, 233, 0.16), transparent 50%),
+    #050b16;
+}
+
+body.premium-glass-active header,
+body.premium-glass-active .landing-card,
+body.premium-glass-active .subjects-panel,
+body.premium-glass-active .score-card,
+body.premium-glass-active .board-wrapper,
+body.premium-glass-active .board-banner,
+body.premium-glass-active .revision-shell,
+body.premium-glass-active .modal,
+body.premium-glass-active .nav-drawer {
+  background: rgba(13, 25, 46, 0.58);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(186, 230, 253, 0.28);
+  box-shadow:
+    0 12px 32px rgba(2, 6, 23, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+body.premium-glass-active .q-btn:not(.used):not(:disabled),
+body.premium-glass-active .subject-tile,
+body.premium-glass-active .rev-topic-item,
+body.premium-glass-active .rev-opt-btn,
+body.premium-glass-active .mcq-option-btn {
+  background: rgba(15, 29, 54, 0.52);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-color: rgba(125, 211, 252, 0.34);
+}
+
+body.premium-glass-active .q-btn:not(.used):not(:disabled):hover,
+body.premium-glass-active .subject-tile:hover {
+  border-color: rgba(125, 211, 252, 0.85);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.32);
+}
+
+body.premium-glass-active .mode-btn-premium {
+  border-color: rgba(240, 249, 255, 0.9);
+  box-shadow:
+    0 0 18px rgba(56, 189, 248, 0.55),
+    0 0 28px rgba(168, 85, 247, 0.35),
+    inset 0 0 14px rgba(255, 255, 255, 0.24);
+}
