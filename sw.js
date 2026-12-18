@@ -1,8 +1,14 @@
-const CACHE_NAME = "sixseven-game-v7";
+const CACHE_NAME = "sixseven-game-v8";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./style.css",
+  "./premium-glass.css",
+  "./config.js",
+  "./subscriptions.js",
+  "./premium-theme.js",
+  "./data.js",
+  "./app.js",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png",
@@ -47,6 +53,7 @@ function isFreshFirstRequest(request, url) {
   return (
     request.mode === "navigate" ||
     url.pathname.endsWith(".html") ||
+    url.pathname.endsWith(".js") ||
     url.pathname.endsWith(".json") ||
     url.pathname.includes("/revision/")
   );
