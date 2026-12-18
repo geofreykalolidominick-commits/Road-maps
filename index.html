@@ -10,6 +10,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Sixseven" />
   <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./premium-glass.css" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" href="./icon-192.png" />
   <link rel="icon" type="image/png" href="./icon-192.png" />
@@ -26,7 +27,10 @@
     <div class="drawer-section">
       <div class="drawer-label">Navigation &amp; Modes</div>
       <div class="drawer-stack">
-        <button id="menuHomeBtn" type="button" class="drawer-btn">Home (MD1–MD5)</button>
+        <div class="mode-split-row">
+          <button id="menuStandardBtn" type="button" class="drawer-btn mode-btn-standard active-mode">Standard</button>
+          <button id="menuPremiumBtn" type="button" class="drawer-btn mode-btn-premium">Premium</button>
+        </div>
         <button id="menu1pBtn" type="button" class="drawer-btn">Single Player</button>
         <button id="menuMultiBtn" type="button" class="drawer-btn">Multiple Player</button>
         <button id="menuRevisionBtn" type="button" class="drawer-btn">Deep Revision Mode</button>
@@ -295,7 +299,16 @@
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
-    import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-database.js";
+    import { getDatabase, ref, set, get, onValue } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-database.js";
+    import {
+      getAuth,
+      onAuthStateChanged,
+      signInAnonymously,
+      signInWithEmailAndPassword,
+      createUserWithEmailAndPassword,
+      linkWithCredential,
+      EmailAuthProvider
+    } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
 
     const FIREBASE_CONFIG = {
       apiKey: "AIzaSyBEWFSqAw3edzSJrLxPfreOkfwONfv8khc",
@@ -524,6 +537,9 @@
     let timerInterval = null;
     let secondsLeft = QUESTION_DURATION_SECONDS;
     let db = null;
+    let auth = null;
+    let subManager = null;
+    let applyThemeFn = null;
     let unsubscribeRoom = null;
     let suppressBroadcast = false;
     const channel = typeof BroadcastChannel !== "undefined" ? new BroadcastChannel("sixseven-game-room") : null;
@@ -540,19 +556,13 @@
       sessionId: createSessionToken()
     };
 
-    try {
-      const app = initializeApp(FIREBASE_CONFIG);
-      db = getDatabase(app);
-    } catch (err) {
-      console.warn("Firebase init fallback:", err);
-    }
-
     const els = {
       openDrawerBtn: document.getElementById("openDrawerBtn"),
       closeDrawerBtn: document.getElementById("closeDrawerBtn"),
       drawerBackdrop: document.getElementById("drawerBackdrop"),
       navDrawer: document.getElementById("navDrawer"),
-      menuHomeBtn: document.getElementById("menuHomeBtn"),
+      menuStandardBtn: document.getElementById("menuStandardBtn"),
+      menuPremiumBtn: document.getElementById("menuPremiumBtn"),
       menu1pBtn: document.getElementById("menu1pBtn"),
       menuMultiBtn: document.getElementById("menuMultiBtn"),
       menuRevisionBtn: document.getElementById("menuRevisionBtn"),
@@ -640,6 +650,49 @@
       revPrevBtn: document.getElementById("revPrevBtn"),
       revNextBtn: document.getElementById("revNextBtn")
     };
+
+    try {
+      const app = initializeApp(FIREBASE_CONFIG);
+      db = getDatabase(app);
+      auth = getAuth(app);
+    } catch (err) {
+      console.warn("Firebase init fallback:", err);
+    }
+
+    (async () => {
+      try {
+        const [{ SubscriptionManager }, { applyPremiumTheme }] = await Promise.all([
+          import("./subscriptions.js"),
+          import("./premium-theme.js")
+        ]);
+        applyThemeFn = applyPremiumTheme;
+        if (auth && db) {
+          subManager = new SubscriptionManager({
+            auth,
+            db,
+            authFns: {
+              onAuthStateChanged,
+              signInAnonymously,
+              signInWithEmailAndPassword,
+              createUserWithEmailAndPassword,
+              linkWithCredential,
+              EmailAuthProvider
+            },
+            dbFns: { ref, get, set },
+            onStateChange: (subState) => {
+              applyThemeFn(subState, {
+                standardBtn: els.menuStandardBtn,
+                premiumBtn: els.menuPremiumBtn
+              });
+              renderRevisionView();
+            }
+          });
+          await subManager.init();
+        }
+      } catch (err) {
+        console.warn("Subscription module fallback:", err);
+      }
+    })();
 
     function setDrawerOpen(open) {
       els.navDrawer.classList.toggle("open", open);
@@ -1040,7 +1093,9 @@
       els.revisionPage.classList.toggle("hidden", !isRevisionPage);
       els.backToHomeBtn.classList.toggle("hidden", isSetupPage);
 
-      els.menuHomeBtn.classList.toggle("active-mode", isSetupPage);
+      const isPremium = Boolean(subManager && subManager.getState().isPremium);
+      els.menuStandardBtn.classList.toggle("active-mode", !isPremium);
+      els.menuPremiumBtn.classList.toggle("active-mode", isPremium);
       els.menuRevisionBtn.classList.toggle("active-mode", isRevisionPage);
 
       if (isBoardPage) {
@@ -1308,11 +1363,21 @@
           els.revSubjectGrid.innerHTML = `<div class="status-line">${msg}</div>`;
         } else {
           subs.forEach((s) => {
+            const locked = Boolean(subManager && subManager.isRevisionSubjectLocked(s.id));
             const btn = document.createElement("button");
             btn.type = "button";
             btn.className = "subject-tile";
-            btn.innerHTML = `<span class="subject-tile-name">${s.label}</span>`;
+            btn.innerHTML = `<span class="subject-tile-name">${s.label}${locked ? " 🔒" : ""}</span>`;
             btn.addEventListener("click", () => {
+              if (locked && subManager) {
+                subManager.requestPremiumAccess(() => {
+                  revState.subjectId = s.id;
+                  revState.topicIndex = null;
+                  revState.step = "topic";
+                  renderRevisionView();
+                });
+                return;
+              }
               revState.subjectId = s.id;
               revState.topicIndex = null;
               revState.step = "topic";
@@ -1598,13 +1663,24 @@
     els.closeDrawerBtn.addEventListener("click", () => setDrawerOpen(false));
     els.drawerBackdrop.addEventListener("click", () => setDrawerOpen(false));
 
-    els.menuHomeBtn.addEventListener("click", () => {
+    els.menuStandardBtn.addEventListener("click", () => {
+      if (subManager) subManager.switchToStandard();
       stopTimer();
       els.questionModal.classList.remove("open");
       state.page = "setup";
       setDrawerOpen(false);
       updateUI();
       syncOut();
+    });
+
+    els.menuPremiumBtn.addEventListener("click", () => {
+      setDrawerOpen(false);
+      if (subManager) {
+        subManager.requestPremiumAccess(() => updateUI());
+      } else {
+        document.body.classList.toggle("premium-glass-active");
+        updateUI();
+      }
     });
 
     els.menu1pBtn.addEventListener("click", () => {
@@ -2024,4 +2100,4 @@
     initGame();
   </script>
 </body>
-  </html>
+</html>
