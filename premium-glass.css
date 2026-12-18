@@ -1,12 +1,33 @@
 /* Isolated Glassmorphism Theme — Active only in Premium / Trial / Admin Mode */
 body.premium-glass-active {
-  background:
-    radial-gradient(circle at 12% 15%, rgba(56, 189, 248, 0.22), transparent 42%),
-    radial-gradient(circle at 88% 20%, rgba(168, 85, 247, 0.22), transparent 45%),
-    radial-gradient(circle at 50% 95%, rgba(14, 165, 233, 0.16), transparent 50%),
-    #050b16;
+  position: relative;
+  background-color: #090c12;
+  background-image:
+    radial-gradient(circle at 18% 18%, rgba(251, 146, 60, 0.22), transparent 36%),
+    radial-gradient(circle at 78% 14%, rgba(56, 189, 248, 0.24), transparent 40%),
+    radial-gradient(circle at 52% 48%, rgba(192, 132, 252, 0.20), transparent 44%),
+    radial-gradient(circle at 22% 86%, rgba(34, 197, 94, 0.22), transparent 38%),
+    radial-gradient(circle at 84% 82%, rgba(244, 63, 94, 0.16), transparent 40%);
+  background-attachment: fixed;
+  color: #f8fafc;
 }
 
+/* Soft drifting ambient color orbs behind the frosted surfaces */
+body.premium-glass-active::before {
+  content: "";
+  position: fixed;
+  inset: -12%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(38% 32% at 24% 26%, rgba(249, 115, 22, 0.24), transparent 70%),
+    radial-gradient(40% 34% at 76% 24%, rgba(59, 130, 246, 0.25), transparent 70%),
+    radial-gradient(44% 38% at 62% 72%, rgba(168, 85, 247, 0.22), transparent 72%),
+    radial-gradient(34% 30% at 28% 78%, rgba(16, 185, 129, 0.22), transparent 70%);
+  filter: blur(42px) saturate(145%);
+}
+
+/* Outer shells: dark frosted slabs with thin specular rim */
 body.premium-glass-active header,
 body.premium-glass-active .landing-card,
 body.premium-glass-active .subjects-panel,
@@ -16,36 +37,87 @@ body.premium-glass-active .board-banner,
 body.premium-glass-active .revision-shell,
 body.premium-glass-active .modal,
 body.premium-glass-active .nav-drawer {
-  background: rgba(13, 25, 46, 0.58);
-  backdrop-filter: blur(16px) saturate(140%);
-  -webkit-backdrop-filter: blur(16px) saturate(140%);
-  border: 1px solid rgba(186, 230, 253, 0.28);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(148, 163, 184, 0.06) 100%
+  );
+  backdrop-filter: blur(24px) saturate(165%) contrast(105%);
+  -webkit-backdrop-filter: blur(24px) saturate(165%) contrast(105%);
+  border: 1px solid rgba(255, 255, 255, 0.20);
   box-shadow:
-    0 12px 32px rgba(2, 6, 23, 0.45),
-    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    0 18px 42px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.06);
 }
 
+/* Inner controls & tiles: iOS Control Center frosted capsules */
 body.premium-glass-active .q-btn:not(.used):not(:disabled),
 body.premium-glass-active .subject-tile,
 body.premium-glass-active .rev-topic-item,
 body.premium-glass-active .rev-opt-btn,
-body.premium-glass-active .mcq-option-btn {
-  background: rgba(15, 29, 54, 0.52);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-color: rgba(125, 211, 252, 0.34);
+body.premium-glass-active .mcq-option-btn,
+body.premium-glass-active .drawer-btn,
+body.premium-glass-active .md-btn {
+  background: rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 body.premium-glass-active .q-btn:not(.used):not(:disabled):hover,
-body.premium-glass-active .subject-tile:hover {
-  border-color: rgba(125, 211, 252, 0.85);
-  box-shadow: 0 0 18px rgba(56, 189, 248, 0.32);
+body.premium-glass-active .subject-tile:hover,
+body.premium-glass-active .rev-topic-item:hover,
+body.premium-glass-active .rev-opt-btn:hover,
+body.premium-glass-active .mcq-option-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.42);
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
 }
 
-body.premium-glass-active .mode-btn-premium {
-  border-color: rgba(240, 249, 255, 0.9);
+/* Active / selected state: crisp frosted-white pill like active control toggles */
+body.premium-glass-active .md-btn.selected-md,
+body.premium-glass-active .subject-tile.selected-subject,
+body.premium-glass-active .drawer-btn.active-mode:not(.mode-btn-premium) {
+  background: rgba(248, 250, 252, 0.86);
+  color: #090d16;
+  border-color: rgba(255, 255, 255, 0.95);
   box-shadow:
-    0 0 18px rgba(56, 189, 248, 0.55),
-    0 0 28px rgba(168, 85, 247, 0.35),
-    inset 0 0 14px rgba(255, 255, 255, 0.24);
+    0 6px 22px rgba(255, 255, 255, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+/* Premium button: emerald/aurora glass halo inspired by the reference */
+body.premium-glass-active .mode-btn-premium {
+  background: linear-gradient(
+    135deg,
+    rgba(34, 197, 94, 0.34),
+    rgba(56, 189, 248, 0.24) 55%,
+    rgba(168, 85, 247, 0.26)
+  );
+  border: 1px solid rgba(187, 247, 208, 0.65);
+  color: #f0fdf4;
+  box-shadow:
+    0 0 24px rgba(34, 197, 94, 0.32),
+    0 8px 22px rgba(0, 0, 0, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+/* Respect reduced motion & low-end mobile GPUs */
+@media (prefers-reduced-motion: reduce) {
+  body.premium-glass-active .q-btn,
+  body.premium-glass-active .subject-tile,
+  body.premium-glass-active .rev-topic-item,
+  body.premium-glass-active .rev-opt-btn,
+  body.premium-glass-active .mcq-option-btn,
+  body.premium-glass-active .drawer-btn,
+  body.premium-glass-active .md-btn {
+    transition: none;
+  }
 }
